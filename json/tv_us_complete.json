@@ -1,8 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T10:45:29+08:00",
+    "last_updated": "2026-11-30T14:43:05+08:00",
     "version": "1.0.0",
     "update_log": [
+      {
+        "time": "2026-11-30T14:43:05+08:00",
+        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 108 个链接，失败 11 个链接。正常完成。"
+      },
+      {
+        "time": "2026-11-30T13:07:53+08:00",
+        "summary": "从豆瓣搜索入口更新链接，本次更新40条，本次任务正常结束。"
+      },
       {
         "time": "2026-11-29T10:45:29+08:00",
         "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
@@ -34,14 +42,6 @@
       {
         "time": "2026-11-22T09:51:00+08:00",
         "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-11-21T10:56:53+08:00",
-        "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-11-20T10:46:58+08:00",
-        "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
       }
     ],
     "last_refreshed": "2026-11-29T10:45:29+08:00",
@@ -50,9 +50,9 @@
     "total_seasons": 9556,
     "earliest_show_date": "2000-01-01",
     "latest_show_date": "2026-11-27",
-    "total_douban_links": 8650,
-    "verified_douban_links": 7466,
-    "verified_no_rating_links": 2450
+    "total_douban_links": 8679,
+    "verified_douban_links": 7574,
+    "verified_no_rating_links": 2482
   },
   "shows": [
     {
@@ -122,7 +122,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36467841/",
           "overview": "方舟一号终于抵达目标星球，却发现这里远比预想中危险。幸存者一边建立新家园，一边面对未知生命、敌对势力与隐藏在殖民计划背后的秘密。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:15:49+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:45:16+08:00"
         },
         {
           "name": "第 3 季",
@@ -134,7 +134,8 @@
           "poster_path": "/xKciDV7Kbn5U7uoTVvwnz1OioCq.jpg",
           "douban_link_google": "https://movie.douban.com/subject/37303889/",
           "overview": "方舟一号继续执行太空任务，同时部分船员留在“家园基地1”建设新殖民地。",
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T13:45:25+08:00"
         }
       ]
     },
@@ -203,11 +204,11 @@
           "poster_path": "/yfaIbd8dqaafUKYaXMnQokpyAkd.jpg",
           "season_number": 2,
           "vote_average": 0.0,
-          "douban_rating": null,
+          "douban_rating": "8.6",
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37239408/",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:15:54+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:45:33+08:00"
         },
         {
           "air_date": "2027-01-07",
@@ -219,7 +220,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37916271/"
+          "douban_link_google": "https://movie.douban.com/subject/37916271/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -325,11 +328,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/ovdpvFZfKjEEv4afc0gzJysxd4q.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.9",
           "douban_link_google": "https://m.douban.com/movie/subject/37042226/",
           "overview": "罗马不是一天建成的！拥抱歧路人生，家的感动才会完整。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:01+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:45:39+08:00"
         },
         {
           "air_date": "2026-12-24",
@@ -341,7 +344,9 @@
           "season_number": 6,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38188333/"
+          "douban_link_google": "https://movie.douban.com/subject/38188333/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -412,11 +417,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/idVtkomygRv0CBUSaMnDyzdUgLl.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.2",
           "douban_link_google": "https://m.douban.com/movie/subject/36846801/",
           "overview": "第二季将延续第一季结局的故事，带领观众穿越莫哈韦荒原，到达世界末日后的城市新维加斯。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:09+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:45:46+08:00"
         }
       ]
     },
@@ -488,8 +493,8 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-09-07T01:00:16+08:00",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:16:17+08:00"
+          "douban_rating": "6.4",
+          "last_douban_rating_fetch": "2026-11-30T13:45:53+08:00"
         }
       ]
     },
@@ -570,11 +575,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/aQXOpqwym5mesoYIKl77zDtH6bZ.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.4",
           "douban_link_google": "https://m.douban.com/movie/subject/36768941/",
           "overview": "混血营地边界遭袭后，波西·杰克逊深入魔兽之海，踏上了一段史诗般的征程，寻找挚友格洛弗以及唯一可能拯救混血营地的宝物——金羊毛。在安娜贝丝、克拉丽丝和独眼巨人泰森的帮助下，波西必须生存下来，才能阻止卢克和泰坦巨人克洛诺斯，挫败他们企图推翻奥林匹斯的阴谋。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:24+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:45:59+08:00"
         },
         {
           "name": "第 3 季",
@@ -588,7 +593,8 @@
           "douban_link_google": "https://movie.douban.com/subject/37273884/",
           "overview": "安娜贝丝遭克洛诺斯势力俘获，波西为营救她而踏上险途。他必须解救被囚的女神，直面泰坦的诅咒，并阻止奥林匹斯陨落。波西与好友格洛弗，以及几位意想不到的伙伴联手，共同面对一个后果不堪设想的预言。",
           "douban_search_count": 2,
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T13:46:05+08:00"
         }
       ]
     },
@@ -663,7 +669,7 @@
           "douban_link_last_checked": "2025-08-09T01:12:41+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:12+08:00"
         },
         {
           "name": "第 4 季",
@@ -679,7 +685,7 @@
           "douban_link_last_checked": "2025-08-09T01:12:53+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:37+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:21+08:00"
         },
         {
           "name": "第 5 季",
@@ -692,7 +698,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37433733",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:29+08:00"
         },
         {
           "name": "第 6 季",
@@ -712,7 +718,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:38+08:00"
         }
       ]
     },
@@ -822,11 +828,11 @@
           "episode_count": 8,
           "vote_average": 0.0,
           "poster_path": "/5i5Fg549J27knMvhI5NRM2FT3Gn.jpg",
-          "douban_rating": null,
+          "douban_rating": "9.2",
           "douban_link_google": "https://m.douban.com/movie/subject/35774681/",
           "overview": "1987年秋天，裂缝开启让霍金斯小镇伤痕累累，而我们的英雄们团结起来，只为一个目标：找到维克纳并杀掉他。但维克纳彻底消失，他的行踪和计划皆成谜。更麻烦的是，政府将整个小镇列为军事隔离区，更加强搜捕伊莱雯，迫使她必须再度藏身。威尔失踪将届周年之际，再熟悉不过的恐惧感排山倒海袭来。最终战役将至，这次他们要面对的黑暗力量，比以往更强大而致命。为了彻底终结这场恶梦，必须凝聚所有人的力量，最后一搏。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:16:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:45+08:00"
         }
       ]
     },
@@ -908,7 +914,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36920053/",
           "overview": "新恐龙、新威胁、新盟友。为了找寻答案并揪出那个神出鬼没的恶棍，冒险营展开了跨越全球的历险旅程。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:46:53+08:00"
         },
         {
           "name": "第 3 季",
@@ -921,7 +927,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37282261/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:12+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:01+08:00"
         },
         {
           "name": "第 4 季",
@@ -937,7 +943,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:25:18+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:08+08:00"
         }
       ]
     },
@@ -1180,7 +1186,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36825423/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:16+08:00"
         },
         {
           "name": "第 10 季",
@@ -1194,7 +1200,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36991542/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:24+08:00"
         },
         {
           "name": "第 11 季",
@@ -1209,7 +1215,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:32+08:00"
         },
         {
           "name": "第 12 季",
@@ -1230,7 +1236,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:49+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:39+08:00"
         },
         {
           "air_date": "2026-03-02",
@@ -1242,7 +1248,9 @@
           "season_number": 13,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37456691/"
+          "douban_link_google": "https://movie.douban.com/subject/37456691/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": "2026-09-14",
@@ -1252,7 +1260,14 @@
           "overview": "",
           "poster_path": "/e863qSFDLv23AuC7CC6rbMkmMOy.jpg",
           "season_number": 14,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/37456691/"
+          ]
         }
       ]
     },
@@ -1332,7 +1347,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37898964/"
+          "douban_link_google": "https://movie.douban.com/subject/37898964/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -1398,14 +1415,14 @@
           "name": "第 2 季",
           "overview": "",
           "poster_path": "/dWBF0XJIqYrvE5wGneRWcPKYhlP.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.3",
           "douban_link_google": "https://m.douban.com/movie/subject/36916008/",
           "season_number": 2,
           "vote_average": 0.0,
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:25:38+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:17:56+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:46+08:00"
         }
       ]
     },
@@ -1490,7 +1507,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36929518/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:47:55+08:00"
         }
       ]
     },
@@ -1545,7 +1562,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36755139/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:12+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:03+08:00"
         },
         {
           "air_date": "2025-11-07",
@@ -1574,7 +1591,8 @@
           "overview": "",
           "poster_path": "/60G2Q5bA30hFM6uk9MddIjX7rcN.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -1642,7 +1660,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37200040/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:19+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:12+08:00"
         },
         {
           "air_date": "2026-11-02",
@@ -1652,7 +1670,11 @@
           "overview": "",
           "poster_path": "/4ftF2nKORoAutqbXyxfmDbC2Bf8.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38232861/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -1743,7 +1765,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36988758/"
+          "douban_link_google": "https://movie.douban.com/subject/36988758/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": null,
@@ -1755,7 +1779,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36988759/"
+          "douban_link_google": "https://movie.douban.com/subject/36988759/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": null,
@@ -1767,7 +1793,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38439085/"
+          "douban_link_google": "https://movie.douban.com/subject/38439085/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -1966,7 +1994,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38188305/"
+          "douban_link_google": "https://movie.douban.com/subject/38188305/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -2049,7 +2079,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37806552/"
+          "douban_link_google": "https://movie.douban.com/subject/37806552/",
+          "douban_link_verified": true,
+          "douban_rating": "7.2"
         }
       ]
     },
@@ -2121,7 +2153,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36796930/",
           "overview": "科尔特·肖继续凭借追踪本领寻找失踪者、领取悬赏。在过去经历的影响下，他与里妮、维尔玛和鲍比合作，调查各种危险案件。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:21+08:00"
         },
         {
           "name": "第 3 季",
@@ -2135,7 +2167,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37245784/",
           "overview": "科尔特在调查父亲死亡真相的过程中，逐渐发现隐藏多年的家庭秘密，并与哥哥拉塞尔联手追查真相，同时继续接受寻找失踪者的委托。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:33+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:29+08:00"
         },
         {
           "air_date": "2026-10-04",
@@ -2145,7 +2177,11 @@
           "overview": "",
           "poster_path": "/6CbUD6eAcMlGcIZOHulnb8PCCPl.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38215466/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -2217,7 +2253,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36173882/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:36+08:00"
         },
         {
           "name": "第 3 季",
@@ -2231,7 +2267,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36809574/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:43+08:00"
         },
         {
           "name": "第 4 季",
@@ -2245,7 +2281,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36173882/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:18:55+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:48:51+08:00"
         },
         {
           "air_date": "2026-10-09",
@@ -2255,7 +2291,11 @@
           "overview": "",
           "poster_path": "/vlnVdjJcs27rZGoC5QHfGfbJcrm.jpg",
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38215471/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -2319,11 +2359,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/bRsMeT23zQJlLHItDr2EmhwtPIX.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.3",
           "douban_link_google": "https://m.douban.com/movie/subject/37245790/",
           "overview": "乔治和曼迪继续平衡家庭与事业。乔治的生意面临竞争，曼迪的电视工作也带来新的挑战，两人还要应对育儿分歧及与双方家人的关系问题。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:02+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:00+08:00"
         },
         {
           "air_date": "2026-10-08",
@@ -2333,7 +2373,8 @@
           "overview": "",
           "poster_path": "/nrXCl82eFAiXZcXXmp7w42wmcwW.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -2444,7 +2485,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37245785/",
           "overview": "萨曼莎、杰伊和鬼魂们努力解决杰伊与伊莱亚斯达成的交易，同时应对庄园里的各种新状况。艾萨克帮助帕蒂恩丝走出困境，皮特与阿尔伯塔的关系也因一场意外之吻发生变化。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:08+08:00"
         },
         {
           "air_date": "2026-10-29",
@@ -2454,7 +2495,11 @@
           "overview": "",
           "poster_path": "/j2cWoyJ15e8xHSw4aWofIKiR7ic.jpg",
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37245786/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -2637,7 +2682,8 @@
           "overview": "",
           "poster_path": "/8XQIKwC4Fjw8Nq2TAoxkFk2i7bo.jpg",
           "season_number": 10,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -2961,11 +3007,11 @@
           "episode_count": 3,
           "vote_average": 0.0,
           "poster_path": "/hjJkrLXhWvGHpLeLBDFznpBTY1S.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.2",
           "douban_link_google": "https://m.douban.com/movie/subject/37304237/",
           "overview": "接续上季救恩医院爆炸后的废墟为起点，构建了一部关于创伤、救赎与传承的史诗级医疗剧终章。全季围绕‌梅雷迪斯·格蕾‌的自我崩解与精神重生展开，她身负长期未愈的心理创伤、隐匿的神经退行性疾病，以及对已故丈夫德里克·谢泼德的永恒愧疚，在一次次手术与沉默中走向终极告别。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:18+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:15+08:00"
         },
         {
           "air_date": "2026-10-15",
@@ -2975,7 +3021,8 @@
           "overview": "",
           "poster_path": "/y61GfXaZRScH7JRR6EYntsGnZPz.jpg",
           "season_number": 23,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -3069,7 +3116,11 @@
           "overview": "一场灾难性事件打破凯特努力维系的英美脆弱和平，也进一步撕裂她与哈尔的婚姻。与此同时，总统格蕾丝·佩恩与副总统哈尔密谋夺取俄罗斯最强大的武器，可能将美国推向战争。凯特与托德·佩恩联手，试图阻止这场阴谋颠覆国内外的权力平衡。",
           "poster_path": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37354420/",
+          "douban_link_verified": true,
+          "douban_rating": "8.2"
         }
       ]
     },
@@ -3166,8 +3217,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36989776/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:19:25+08:00"
+          "douban_rating": "8.0",
+          "last_douban_rating_fetch": "2026-11-30T13:49:24+08:00"
         }
       ]
     },
@@ -3239,7 +3290,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37245788/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:33+08:00"
         },
         {
           "air_date": "2026-10-06",
@@ -3249,7 +3300,11 @@
           "overview": "",
           "poster_path": "/37K25ujxFQB4tg0yzndtWuKKZXp.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38215468/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -3329,12 +3384,12 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36968876/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:40+08:00"
         }
       ]
     },
     {
-      "name": "海军罪案调查处：溯源",
+      "name": "海军罪案调查处",
       "original_name": "NCIS",
       "id": 4614,
       "imdb_id": "tt0364845",
@@ -3696,7 +3751,11 @@
           "overview": "",
           "poster_path": "/bPRU4y9fg6wBqoNdO8jAWLrW8yW.jpg",
           "season_number": 24,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38215467/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -3769,7 +3828,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37292285/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:47+08:00"
         }
       ]
     },
@@ -4039,11 +4098,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/fjMoQeMGmXZvWI817IsPsYp4oZN.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.5",
           "douban_link_google": "https://m.douban.com/movie/subject/37269149/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:19:55+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:49:54+08:00"
         }
       ]
     },
@@ -4194,11 +4253,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.3",
           "douban_link_google": "https://m.douban.com/movie/subject/37424618/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:03+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:02+08:00"
         },
         {
           "air_date": "2026-10-05",
@@ -4208,7 +4267,11 @@
           "overview": "",
           "poster_path": "/7M0z5Zhs7pVNMhIaCMwbaM4J5sr.jpg",
           "season_number": 9,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37424619/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -4389,7 +4452,11 @@
           "overview": "",
           "poster_path": "/xdPxjf1Nw0N0A9U3Ii2z2wgVvKM.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38215410/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -4474,12 +4541,12 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/t2VdrlO2vNSJ8onYGTsMl5dfbLm.jpg",
-          "douban_rating": null,
+          "douban_rating": "9.0",
           "douban_link_google": "https://movie.douban.com/subject/37464672/",
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:09+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:09+08:00"
         }
       ]
     },
@@ -4554,7 +4621,7 @@
           "douban_link_last_checked": "2025-08-31T09:25:16+08:00",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:20:18+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:16+08:00"
         },
         {
           "air_date": "2026-03-27",
@@ -4697,7 +4764,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:26+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:24+08:00"
         }
       ]
     },
@@ -4765,7 +4832,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37305709/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:32+08:00"
         },
         {
           "air_date": "2027-01-06",
@@ -4892,7 +4959,11 @@
           "overview": "雅培小学的教师们迎来新学年，在工作职责调整、校园事务与师生关系中继续应对各种挑战。",
           "poster_path": "/8HJWBKKGrSbteSrmFXH7FZL7enE.jpg",
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38351272/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -5051,7 +5122,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36353257/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:39+08:00"
         },
         {
           "name": "第 10 季",
@@ -5065,7 +5136,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36823420/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:47+08:00"
         },
         {
           "air_date": "2025-10-01",
@@ -5081,7 +5152,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:25:58+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:20:55+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:50:54+08:00"
         },
         {
           "air_date": "2026-10-07",
@@ -5091,7 +5162,11 @@
           "overview": "",
           "poster_path": "/9BtMTIbEQ1AXInEHBQ5AYviSSdV.jpg",
           "season_number": 12,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38399527/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -5308,7 +5383,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:26:05+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:03+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:02+08:00"
         },
         {
           "air_date": "2026-10-07",
@@ -5318,7 +5393,11 @@
           "overview": "",
           "poster_path": "/j9Jvkmj5QR6LCNXjRfcXUfgyrwJ.jpg",
           "season_number": 14,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38399526/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -5529,7 +5608,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36823419/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:10+08:00"
         },
         {
           "air_date": "2025-10-01",
@@ -5544,7 +5623,7 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37339942/",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:17+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:16+08:00"
         },
         {
           "air_date": "2026-10-07",
@@ -5554,7 +5633,11 @@
           "overview": "",
           "poster_path": "/aQX9liZ9ppjLfKM4rEzto15lCYd.jpg",
           "season_number": 15,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38399525/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -5799,7 +5882,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36220860/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:25+08:00"
         },
         {
           "name": "第 16 季",
@@ -5813,7 +5896,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37304376/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:33+08:00"
         }
       ]
     },
@@ -5888,7 +5971,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36290910/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:41+08:00"
         },
         {
           "air_date": "2025-09-28",
@@ -5904,7 +5987,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:26:15+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:21:53+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:50+08:00"
         }
       ]
     },
@@ -6293,7 +6376,7 @@
             "https://m.douban.com/movie/subject/35466905/"
           ],
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:00+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:51:57+08:00"
         },
         {
           "air_date": "2026-09-22",
@@ -6303,7 +6386,11 @@
           "overview": "",
           "poster_path": "/b8Vrkq5tHqgaqOIsqtN5ZSfh2XE.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38372558/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -6384,7 +6471,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:27:04+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:05+08:00"
         },
         {
           "air_date": "2027-02-01",
@@ -6452,7 +6539,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37295113/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:15+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:13+08:00"
         },
         {
           "air_date": "2025-09-22",
@@ -6473,7 +6560,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:20+08:00"
         }
       ]
     },
@@ -6541,7 +6628,7 @@
           "vote_average": 0.0,
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:22:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:34+08:00"
         }
       ]
     },
@@ -6644,7 +6731,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37292996/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": "7.7",
+          "last_douban_rating_fetch": "2026-11-30T13:52:41+08:00"
         }
       ]
     },
@@ -6712,7 +6800,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36961949/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:39+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:48+08:00"
         },
         {
           "name": "第 3 季",
@@ -6733,7 +6821,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:52:56+08:00"
         },
         {
           "air_date": "2026-10-06",
@@ -6743,7 +6831,11 @@
           "overview": "",
           "poster_path": "/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37841629/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -7009,7 +7101,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37207223/"
+          "douban_link_google": "https://movie.douban.com/subject/37207223/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -7100,7 +7194,7 @@
           "overview": "",
           "douban_search_count": 2,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:22:52+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:05+08:00"
         },
         {
           "air_date": "2025-09-15",
@@ -7130,7 +7224,14 @@
           "overview": "",
           "poster_path": "/7Och2ZNZTtZzn310bsA8fexqD3C.jpg",
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/38593485/"
+          ]
         }
       ]
     },
@@ -7193,7 +7294,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36741720/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:23:02+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:13+08:00"
         },
         {
           "air_date": "2025-09-12",
@@ -7207,7 +7308,7 @@
           "vote_average": 0.0,
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:23:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:20+08:00"
         },
         {
           "air_date": "2026-08-04",
@@ -7219,7 +7320,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38408183/"
+          "douban_link_google": "https://movie.douban.com/subject/38408183/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -7287,7 +7390,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37269944/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:23:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:26+08:00"
         },
         {
           "air_date": "2026-08-27",
@@ -7299,7 +7402,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37925459/"
+          "douban_link_google": "https://movie.douban.com/subject/37925459/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -7429,7 +7534,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -7522,11 +7628,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/bcrp2ovxirKH81XSMYQZ7eEunzX.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.9",
           "douban_link_google": "https://m.douban.com/movie/subject/37322148/",
           "overview": "迄今规模最大的一季。“急速杀人专业团”将应对危险的任务、破裂的人际关系，以及可能彻底改变他们未来的抉择。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:23:57+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:33+08:00"
         }
       ]
     },
@@ -8214,7 +8320,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 31,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -8389,7 +8496,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37861608/"
+          "douban_link_google": "https://movie.douban.com/subject/37861608/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -8447,7 +8556,7 @@
           "name": "第 1 季",
           "overview": "",
           "poster_path": "/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.7",
           "douban_link_google": "https://movie.douban.com/subject/36791560/",
           "season_number": 1,
           "vote_average": 10.0,
@@ -8458,7 +8567,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:24:03+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:42+08:00"
         }
       ]
     },
@@ -8525,7 +8634,11 @@
           "overview": "",
           "poster_path": "/zF4sAeYBPa1ezBfsS2tppseKidJ.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37508283/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -8618,7 +8731,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:27:28+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:24:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:49+08:00"
         },
         {
           "air_date": "2026-10-14",
@@ -8628,7 +8741,8 @@
           "overview": "",
           "poster_path": "/pqHJI3zIC3iWRMaKjVRfJt78hCt.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -8691,7 +8805,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36752072/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:24:17+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:53:56+08:00"
         }
       ]
     },
@@ -8770,7 +8884,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37354930/"
+          "douban_link_google": "https://movie.douban.com/subject/37354930/",
+          "douban_link_verified": true,
+          "douban_rating": "5.7"
         }
       ]
     },
@@ -8846,7 +8962,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:24:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:03+08:00"
         }
       ]
     },
@@ -8913,7 +9029,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37457356/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:24:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:12+08:00"
         },
         {
           "air_date": "2025-08-28",
@@ -8928,7 +9044,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37465226/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:24:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:21+08:00"
         }
       ]
     },
@@ -9001,7 +9117,14 @@
           "overview": "",
           "poster_path": null,
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/36227197/"
+          ]
         }
       ]
     },
@@ -9451,7 +9574,11 @@
           "overview": "鲁迪·贝勒律师的故事继续，他将面对新的案件和挑战，与利奥·德拉蒙德的较量也将继续升级。",
           "poster_path": "/sua1pBly3KQZeSs2LkZGn0p69Hc.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37806465/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -9711,7 +9838,7 @@
           "vote_average": 8.0,
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:24:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:29+08:00"
         }
       ]
     },
@@ -9775,7 +9902,7 @@
           "douban_rating": null,
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:24:49+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:36+08:00"
         }
       ]
     },
@@ -9917,7 +10044,11 @@
           "overview": "詹姆斯党起义爆发，艾伦与布莱恩被卷入战争。另一边，亨利与朱莉娅因时间旅行被迫分离，两人在不同年代寻找彼此，两段爱情再次面临命运考验。",
           "poster_path": "/2GAAeJfjHH7QBDVC35cu9RpD8nE.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37412571/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -10093,7 +10224,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37418539",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:24:56+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:44+08:00"
         },
         {
           "air_date": "2026-07-29",
@@ -10105,7 +10236,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37418543/"
+          "douban_link_google": "https://movie.douban.com/subject/37418543/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -10184,7 +10317,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37899667/"
+          "douban_link_google": "https://movie.douban.com/subject/37899667/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -10415,7 +10550,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37441988/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:54:52+08:00"
         },
         {
           "air_date": "2026-08-20",
@@ -10427,7 +10562,12 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38489007/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/38489007/"
+          ]
         }
       ]
     },
@@ -10482,7 +10622,7 @@
           "vote_average": 9.1,
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:01+08:00"
         },
         {
           "air_date": "2026-08-27",
@@ -10494,7 +10634,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37516151/"
+          "douban_link_google": "https://movie.douban.com/subject/37516151/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -10695,7 +10837,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35797539/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:07+08:00"
         },
         {
           "air_date": null,
@@ -10777,7 +10919,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37408219",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:17+08:00"
         }
       ]
     },
@@ -10833,7 +10975,7 @@
           "douban_link_google": "https://movie.douban.com/subject/35618421/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:25:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:24+08:00"
         }
       ]
     },
@@ -10917,7 +11059,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36224178/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:42+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:31+08:00"
         },
         {
           "name": "第 4 季",
@@ -10931,7 +11073,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37019478/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:25:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:55:40+08:00"
         }
       ]
     },
@@ -11002,7 +11144,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37515496/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-11-30T13:55:46+08:00"
         }
       ]
     },
@@ -11238,8 +11381,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36854102/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:25:56+08:00"
+          "douban_rating": "7.1",
+          "last_douban_rating_fetch": "2026-11-30T13:55:54+08:00"
         },
         {
           "air_date": null,
@@ -11249,7 +11392,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37388790/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -11675,7 +11822,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37412992/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": "9.1",
+          "last_douban_rating_fetch": "2026-11-30T13:56:03+08:00"
         }
       ]
     },
@@ -11753,7 +11901,8 @@
             "https://m.douban.com/movie/subject/34820937/"
           ],
           "douban_search_count": 1,
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T13:56:10+08:00"
         }
       ]
     },
@@ -11904,7 +12053,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37259351/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -11973,7 +12126,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37499597/"
+          "douban_link_google": "https://movie.douban.com/subject/37499597/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -12244,7 +12399,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35287015/",
           "overview": "众人在小学、急救工作和赛狗场等地方制造新的混乱。弗兰克假装昏迷，迪伊陷入崩溃，众人还试图通过企业公关和电视节目挽救自己的处境。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:56:18+08:00"
         },
         {
           "air_date": "2026-02-04",
@@ -12256,7 +12411,9 @@
           "season_number": 18,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/35287019/"
+          "douban_link_google": "https://movie.douban.com/subject/35287019/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -12400,7 +12557,7 @@
           "overview": "朵拉和布茨必须在大红公鸡掉下大瀑布前把他叫醒，他们必须要争分夺秒。朵拉和朋友们必须解开一连串的谜题，完成挑战，才能打开神秘的礼盒。",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:10+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:56:25+08:00"
         },
         {
           "name": "第 2 季",
@@ -12434,7 +12591,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:17+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:56:32+08:00"
         },
         {
           "air_date": "2025-08-31",
@@ -12461,7 +12618,8 @@
           "overview": "",
           "poster_path": "/Au7ddT7DPyhwpDcUCBOOEQpIIHv.jpg",
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -12685,7 +12843,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37415674/"
+          "douban_link_google": "https://movie.douban.com/subject/37415674/",
+          "douban_link_verified": true,
+          "douban_rating": "8.6"
         }
       ]
     },
@@ -12835,7 +12995,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37344496/"
+          "douban_link_google": "https://movie.douban.com/subject/37344496/",
+          "douban_link_verified": true,
+          "douban_rating": "8.7"
         },
         {
           "air_date": null,
@@ -12845,7 +13007,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/39068106/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -13072,7 +13238,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36733960/",
           "overview": "《小蜘蛛和他的神奇小伙伴们》（Spidey and His Amazing Friends）是一部面向学龄前儿童的漫威超级英雄动画系列，第 3 季已于 2024 年 1 月 08 日 首播。。该剧讲述彼得·帕克（小蜘蛛）、迈尔斯·莫拉莱斯（隐蛛）和格温·史黛西（幽灵蜘蛛）组成蜘蛛小队，利用各自的超能力和“Glow Tech”技术，共同对抗绿魔、电光人等反派，保护社区安全，强调团队协作与友谊。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:25+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:56:45+08:00"
         },
         {
           "name": "第 4 季",
@@ -13159,7 +13325,7 @@
           "vote_average": 10.0,
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:26:33+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:56:53+08:00"
         }
       ]
     },
@@ -13273,11 +13439,11 @@
           "episode_count": 8,
           "vote_average": 7.0,
           "poster_path": "/sbUoNv8g4tlWA9m8NT1uaggoz0Z.jpg",
-          "douban_rating": null,
+          "douban_rating": "9.1",
           "douban_link_google": "https://m.douban.com/movie/subject/36701854/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:39+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:02+08:00"
         },
         {
           "name": "第 5 季",
@@ -13307,7 +13473,11 @@
           "overview": "",
           "poster_path": "/qgJzrvYmpVBH6GYwnFT8N5sWhsB.jpg",
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37373923/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": "2028-03-31",
@@ -13516,7 +13686,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36123460/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:26:48+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:10+08:00"
         }
       ]
     },
@@ -13648,7 +13818,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:28:48+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:26:54+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:17+08:00"
         }
       ]
     },
@@ -13734,7 +13904,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:01+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:26+08:00"
         },
         {
           "name": "第 4 季",
@@ -13748,7 +13918,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37275249/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:33+08:00"
         }
       ]
     },
@@ -13902,7 +14072,7 @@
           "overview": "威尔接手经营不善的汽车维修店，为挽救生意尝试各种营销手段，却在尚恩等人的不断捣乱下频频陷入混乱。",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:15+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:41+08:00"
         },
         {
           "name": "第 2 季",
@@ -13916,7 +14086,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36901112/",
           "overview": "一次意外的营销成功让威尔和尚恩迎来事业转机，两人试图扩大生意并改变生活，却逐渐发现成功也带来新的麻烦。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:57:48+08:00"
         },
         {
           "air_date": "2026-08-13",
@@ -13928,7 +14098,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37571432/"
+          "douban_link_google": "https://movie.douban.com/subject/37571432/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14215,7 +14387,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37447622/"
+          "douban_link_google": "https://movie.douban.com/subject/37447622/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14289,7 +14463,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37484191/"
+          "douban_link_google": "https://movie.douban.com/subject/37484191/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14456,8 +14632,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37817695/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-26T01:00:46+08:00"
+          "douban_rating": "8.6",
+          "last_douban_rating_fetch": "2026-11-30T13:57:55+08:00"
         },
         {
           "air_date": null,
@@ -14467,7 +14643,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/39043176/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14739,7 +14919,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/36318018/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14798,7 +14982,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36474576/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:02+08:00"
         },
         {
           "air_date": "2026-08-02",
@@ -14810,7 +14994,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37315637/"
+          "douban_link_google": "https://movie.douban.com/subject/37315637/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -14885,7 +15071,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37386645/"
+          "douban_link_google": "https://movie.douban.com/subject/37386645/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -15054,7 +15242,9 @@
           "season_number": 9,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36508123/"
+          "douban_link_google": "https://movie.douban.com/subject/36508123/",
+          "douban_link_verified": true,
+          "douban_rating": "9.3"
         },
         {
           "air_date": null,
@@ -15064,7 +15254,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 10,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/36508124/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -15213,7 +15407,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36377252/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:37+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:11+08:00"
         }
       ]
     },
@@ -15460,7 +15654,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36654374/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:45+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:17+08:00"
         }
       ]
     },
@@ -15519,7 +15713,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37227484/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:27:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:24+08:00"
         }
       ]
     },
@@ -15659,7 +15853,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:00+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:31+08:00"
         },
         {
           "air_date": "2026-05-23",
@@ -15671,7 +15865,9 @@
           "season_number": 8,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37373925/"
+          "douban_link_google": "https://movie.douban.com/subject/37373925/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -15857,7 +16053,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35776111/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:40+08:00"
         }
       ]
     },
@@ -16018,7 +16214,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37398510/"
+          "douban_link_google": "https://movie.douban.com/subject/37398510/",
+          "douban_link_verified": true,
+          "douban_rating": "7.0"
         }
       ]
     },
@@ -16120,7 +16318,7 @@
           "douban_link_last_checked": "2025-08-09T01:21:14+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:14+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:58:54+08:00"
         },
         {
           "air_date": "2026-04-17",
@@ -16728,7 +16926,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36940768/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:23+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:03+08:00"
         },
         {
           "name": "第 2 季",
@@ -16854,11 +17052,11 @@
           "episode_count": 6,
           "vote_average": 4.9,
           "poster_path": "/9CAO4EPTUnQ8y1B9kpnhtA3Fs6L.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.0",
           "douban_link_google": "https://m.douban.com/movie/subject/36988757/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:10+08:00"
         },
         {
           "air_date": "2026-06-22",
@@ -16870,7 +17068,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37386785/"
+          "douban_link_google": "https://movie.douban.com/subject/37386785/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -16958,8 +17158,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37437665/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:28:37+08:00"
+          "douban_rating": "7.2",
+          "last_douban_rating_fetch": "2026-11-30T13:59:18+08:00"
         }
       ]
     },
@@ -17088,11 +17288,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/9Jz395MIUXyuglZQj8B98KGYUDs.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.7",
           "douban_link_google": "https://m.douban.com/movie/subject/37354666/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:46+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:26+08:00"
         }
       ]
     },
@@ -17240,7 +17440,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 7,
-          "vote_average": 10.0
+          "vote_average": 10.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -17306,7 +17507,7 @@
           ],
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:28:52+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:34+08:00"
         }
       ]
     },
@@ -17437,7 +17638,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36913562/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:00+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:43+08:00"
         },
         {
           "air_date": "2025-11-25",
@@ -17708,7 +17909,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37406292/"
+          "douban_link_google": "https://movie.douban.com/subject/37406292/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -17766,7 +17969,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36402951/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:52+08:00"
         }
       ]
     },
@@ -17866,7 +18069,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37327727/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T13:59:58+08:00"
         },
         {
           "air_date": "2026-04-02",
@@ -17955,7 +18158,7 @@
           "overview": "",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:29:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:08+08:00"
         },
         {
           "name": "第 3 季",
@@ -17970,7 +18173,7 @@
           "douban_rating": null,
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:26+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:17+08:00"
         }
       ]
     },
@@ -18070,7 +18273,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36678056/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:25+08:00"
         }
       ]
     },
@@ -18174,7 +18377,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36353269/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:34+08:00"
         },
         {
           "name": "第 5 季",
@@ -18188,7 +18391,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36877429/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:52+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:42+08:00"
         }
       ]
     },
@@ -18311,7 +18514,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36686192/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:29:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:49+08:00"
         }
       ]
     },
@@ -18415,7 +18618,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36666158/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:06+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:00:57+08:00"
         }
       ]
     },
@@ -18542,7 +18745,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36931002/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:30:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:04+08:00"
         },
         {
           "air_date": "2025-01-17",
@@ -18750,7 +18953,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37370438/"
+          "douban_link_google": "https://movie.douban.com/subject/37370438/",
+          "douban_link_verified": true,
+          "douban_rating": "9.7"
         }
       ]
     },
@@ -19042,7 +19247,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:29:28+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:11+08:00"
         },
         {
           "air_date": "2026-03-21",
@@ -19186,11 +19391,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/3aGkj1Kq0DUeN8xpryQsACBSDgR.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.4",
           "douban_link_google": "https://m.douban.com/movie/subject/37311681/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:19+08:00"
         }
       ]
     },
@@ -19379,7 +19584,11 @@
           "overview": "第二季中，哈里根家族在崛起的对手威胁下难以维持表面团结——他们街头智慧、令人生畏的'平事人'哈利·达苏沙必须走在危险的钢丝上，因为家族内部的紧张局势不断升级。暴力蔓延到生活的每个角落，忠诚断裂，安全转瞬即逝，权力之争不留任何怜悯。",
           "poster_path": "/rz7qkeYmDut4v4GoPekJFXM4Gmx.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37403692/",
+          "douban_link_verified": true,
+          "douban_rating": "7.8"
         },
         {
           "air_date": null,
@@ -19389,7 +19598,11 @@
           "overview": "",
           "poster_path": "/4H0gFRVzHMnS8cKOB6dpperXPBp.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38540847/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -19514,7 +19727,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37219330/",
           "overview": "造型品牌越来越火，爱情生活却摇摇欲坠 — 梅维斯大胆冒险，准备在高定时尚界大干一场。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:26+08:00"
         },
         {
           "air_date": "2026-07-02",
@@ -19526,7 +19739,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37354969/"
+          "douban_link_google": "https://movie.douban.com/subject/37354969/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -19902,7 +20117,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36710974/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:34+08:00"
         },
         {
           "name": "第 7 季",
@@ -19916,7 +20131,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36889403/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:43+08:00"
         }
       ]
     },
@@ -20053,7 +20268,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36328195/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:30:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:01:52+08:00"
         },
         {
           "name": "第 3 季",
@@ -20067,7 +20282,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36889396/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:02+08:00"
         }
       ]
     },
@@ -20148,11 +20363,11 @@
           "episode_count": 12,
           "vote_average": 7.9,
           "poster_path": "/aoTQhDKiuKpn599yNxp03wr2ZHu.jpg",
-          "douban_rating": null,
+          "douban_rating": "5.9",
           "douban_link_google": "https://m.douban.com/movie/subject/36228065/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:17+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:09+08:00"
         },
         {
           "name": "第 4 季",
@@ -20166,7 +20381,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36890763/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:24+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:17+08:00"
         }
       ]
     },
@@ -20221,7 +20436,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37119722/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:31:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:27+08:00"
         }
       ]
     },
@@ -20416,7 +20631,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37347643/",
           "overview": "剧情全面升级！新增特色建造、环保改造、小镇地标打造系列工程，同步应对极端天气灾后重建、老旧设施翻新等高难度任务。小队解锁全新专业装备，直面多重施工隐患与突发意外，在互帮互助中磨炼技术、提升领导力，守护家园更专业、更硬核。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:34+08:00"
         },
         {
           "name": "第 3 季",
@@ -20468,7 +20683,8 @@
           "overview": "",
           "poster_path": "/itoC4OjNQJsiHgLPTn7oz1kZRG8.jpg",
           "season_number": 6,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -20952,7 +21168,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36568362/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:48+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:41+08:00"
         },
         {
           "air_date": "2026-02-15",
@@ -20964,7 +21180,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37248287/"
+          "douban_link_google": "https://movie.douban.com/subject/37248287/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": "2027-02-07",
@@ -21055,11 +21273,11 @@
           "episode_count": 8,
           "vote_average": 10.0,
           "poster_path": "/8lXjCvK4cwllnb7xvJVZJ75m2cL.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.4",
           "douban_link_google": "https://m.douban.com/movie/subject/37191526/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:31:56+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:49+08:00"
         }
       ]
     },
@@ -21157,7 +21375,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36493953/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:02:59+08:00"
         }
       ]
     },
@@ -21255,7 +21473,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36929519/",
           "overview": "在第四季中，托马斯一家发现自己陷入了一个忠诚冲突、道德困境和个人危机的网中，这动摇了他们身份的根基。卡南在合作伙伴罗尼去世的打击下，决心寻求报复，同时开辟一条摆脱母亲操控的道路。著名人物低调行事，在危险的毒品游戏中周旋，而独立于女子组合的 Jukebox 开始了一段自我发现的旅程。随着他们的道路交汇和分离，每个家庭成员都面临着一场将塑造他们未来并考验他们关系的清算。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:07+08:00"
         },
         {
           "air_date": "2026-06-12",
@@ -21416,7 +21634,7 @@
           "douban_link_last_checked": "2025-08-09T10:12:45+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:19+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:14+08:00"
         }
       ]
     },
@@ -21475,7 +21693,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36911417/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:22+08:00"
         },
         {
           "air_date": "2026-05-28",
@@ -21487,7 +21705,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37496400/"
+          "douban_link_google": "https://movie.douban.com/subject/37496400/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -21553,7 +21773,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:32+08:00"
         },
         {
           "air_date": "2026-12-09",
@@ -21636,7 +21856,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36341343/"
+          "douban_link_google": "https://movie.douban.com/subject/36341343/",
+          "douban_link_verified": true,
+          "douban_rating": "8.3"
         }
       ]
     },
@@ -21697,7 +21919,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36788983/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:40+08:00"
         },
         {
           "name": "第 2 季",
@@ -21711,7 +21933,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37199396/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:48+08:00"
         },
         {
           "name": "第 3 季",
@@ -21724,7 +21946,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37259459/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:32:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:03:56+08:00"
         }
       ]
     },
@@ -21958,7 +22180,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37283814/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:03+08:00"
         },
         {
           "air_date": null,
@@ -21968,7 +22190,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 10,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37941547/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -22031,11 +22257,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/fSjcKZSs0abWzMlColec0wBgGvb.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.7",
           "douban_link_google": "https://m.douban.com/movie/subject/37268086/",
           "overview": "卡姆如今重返局中，新赛季也打得正酣，戈登一家这下可忙得不可开交。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:12+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:11+08:00"
         }
       ]
     },
@@ -22094,7 +22320,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37210684/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:21+08:00"
         },
         {
           "air_date": "2026-01-02",
@@ -22115,7 +22341,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -22481,7 +22708,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37067733/"
+          "douban_link_google": "https://movie.douban.com/subject/37067733/",
+          "douban_link_verified": true,
+          "douban_rating": "7.6"
         }
       ]
     },
@@ -22594,11 +22823,11 @@
           "episode_count": 8,
           "vote_average": 9.3,
           "poster_path": "/hTKVwlXuZLgWrfcqRd8IIqF7BEo.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.1",
           "douban_link_google": "https://m.douban.com/movie/subject/36809369/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:30+08:00"
         }
       ]
     },
@@ -22669,7 +22898,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36176421/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:39+08:00"
         }
       ]
     },
@@ -22797,7 +23026,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36006569/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:48+08:00"
         },
         {
           "name": "第 2 季",
@@ -22812,7 +23041,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:04:56+08:00"
         },
         {
           "air_date": "2026-09-27",
@@ -22826,7 +23055,8 @@
           "douban_rating": null,
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37349263/",
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T14:05:04+08:00"
         }
       ]
     },
@@ -22929,7 +23159,8 @@
           "douban_rating": null,
           "douban_link_google": "https://m.douban.com/movie/subject/37360976/",
           "overview": "救援逐渐临近，少女们即将迎来期待已久的获救时刻，但这也意味着她们最黑暗的秘密可能随之曝光。与此同时，成年后的幸存者努力掩埋过去的罪行，一位旧日恋人带着自己的秘密与目的重返故乡，再次打破她们的平静生活。",
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T14:05:15+08:00"
         }
       ]
     },
@@ -23029,7 +23260,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37212371/"
+          "douban_link_google": "https://movie.douban.com/subject/37212371/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -23083,7 +23316,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/34953703/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:33:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:05:22+08:00"
         }
       ]
     },
@@ -23184,8 +23417,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36857214/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:34:04+08:00"
+          "douban_rating": "9.0",
+          "last_douban_rating_fetch": "2026-11-30T14:05:30+08:00"
         },
         {
           "air_date": "2027-02-17",
@@ -23292,7 +23525,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36893924/",
           "overview": "在这个十分具有宁静镇特色的假期，甜木兰组合从万圣节到圣诞节的几周里经历了悲剧、小镇危机和大风暴。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:12+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:05:37+08:00"
         },
         {
           "air_date": "2026-06-11",
@@ -23304,7 +23537,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37331021/"
+          "douban_link_google": "https://movie.douban.com/subject/37331021/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -23924,7 +24159,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36774388/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:19+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:05:47+08:00"
         },
         {
           "name": "第 7 季",
@@ -23939,7 +24174,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:26+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:05:55+08:00"
         },
         {
           "air_date": "2026-07-13",
@@ -23951,7 +24186,9 @@
           "season_number": 8,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37386217/"
+          "douban_link_google": "https://movie.douban.com/subject/37386217/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -24352,7 +24589,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36460353/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:33+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:04+08:00"
         },
         {
           "name": "第 3 季",
@@ -24366,7 +24603,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37282259/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:41+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:13+08:00"
         },
         {
           "air_date": null,
@@ -24378,7 +24615,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38395045/"
+          "douban_link_google": "https://movie.douban.com/subject/38395045/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -24686,7 +24925,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35639928/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:20+08:00"
         }
       ]
     },
@@ -25218,11 +25457,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/76fD9Ho5zJWJD3WhcUiWwZpKTcb.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.7",
           "douban_link_google": "https://m.douban.com/movie/subject/37065415/",
           "overview": "在第二季的爆炸性事件之后，暗夜特工彼得·萨瑟兰接到一项新任务：追踪一名年轻的财政部特工。这名特工在杀害自己的上司后，携带敏感情报逃往伊斯坦布尔。由此引发了一系列事件：彼得一边调查一个黑金网络，一边躲避其雇佣的杀手，同时还与一名不屈不挠的记者狭路相逢。两人联手合作，揭开了被掩埋的秘密和积怨已久的恩怨——这些秘密足以让政府摇摇欲坠，也会让他们两人在这个过程中命悬一线。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:34:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:30+08:00"
         },
         {
           "air_date": null,
@@ -25232,7 +25471,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37862006/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -25312,7 +25555,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37194192",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:37+08:00"
         }
       ]
     },
@@ -25376,7 +25619,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:45+08:00"
         },
         {
           "name": "第 2 季",
@@ -25466,7 +25709,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37350878/"
+          "douban_link_google": "https://movie.douban.com/subject/37350878/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -25566,7 +25811,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37311295/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:06:54+08:00"
         },
         {
           "air_date": "2026-05-09",
@@ -25578,7 +25823,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38439175/"
+          "douban_link_google": "https://movie.douban.com/subject/38439175/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -25733,7 +25980,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37236914/"
+          "douban_link_google": "https://movie.douban.com/subject/37236914/",
+          "douban_link_verified": true,
+          "douban_rating": "7.0"
         }
       ]
     },
@@ -26117,7 +26366,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36519712/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:03+08:00"
         },
         {
           "air_date": "2026-01-15",
@@ -26338,7 +26587,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36841524/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:37+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:12+08:00"
         },
         {
           "air_date": "2026-01-06",
@@ -26350,7 +26599,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37305708/"
+          "douban_link_google": "https://movie.douban.com/subject/37305708/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": "2027-01-05",
@@ -26657,11 +26908,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/4DJJUh84DpVqLrn3bHgC8H98j2y.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.2",
           "douban_link_google": "https://m.douban.com/movie/subject/37305707/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:21+08:00"
         },
         {
           "air_date": "2027-01-01",
@@ -26673,7 +26924,9 @@
           "season_number": 9,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38424172/"
+          "douban_link_google": "https://movie.douban.com/subject/38424172/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -27058,7 +27311,7 @@
       ]
     },
     {
-      "name": "梅菲尔女巫",
+      "name": "梅菲尔女巫：塞勒姆女巫团",
       "original_name": "Mayfair Witches",
       "id": 207863,
       "imdb_id": "tt15428778",
@@ -27136,7 +27389,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37310874/"
+          "douban_link_google": "https://movie.douban.com/subject/37310874/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -27329,7 +27584,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36281058/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:31+08:00"
         },
         {
           "name": "第 12 季",
@@ -27343,7 +27598,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37168345",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:35:57+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:38+08:00"
         },
         {
           "air_date": "2026-01-04",
@@ -27360,7 +27615,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37293001/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:36:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:46+08:00"
         },
         {
           "air_date": "2027-01-03",
@@ -27565,7 +27820,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36788878/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:07:56+08:00"
         },
         {
           "name": "第 3 季",
@@ -27580,7 +27835,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:08:08+08:00"
         },
         {
           "air_date": "2026-01-03",
@@ -27592,7 +27847,9 @@
           "season_number": 4,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37269980/"
+          "douban_link_google": "https://movie.douban.com/subject/37269980/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -27647,7 +27904,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36741372/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:08:18+08:00"
         },
         {
           "air_date": "2026-01-15",
@@ -27662,7 +27919,7 @@
           "douban_rating": null,
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:36+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:08:27+08:00"
         }
       ]
     },
@@ -27754,11 +28011,11 @@
           "poster_path": "/98OUfRfeFGnmaL7IjaSuVHd4Bon.jpg",
           "season_number": 4,
           "vote_average": 0.0,
-          "douban_rating": null,
+          "douban_rating": "7.5",
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37345261/",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:08:36+08:00"
         },
         {
           "air_date": "2026-09-27",
@@ -27768,7 +28025,11 @@
           "overview": "",
           "poster_path": "/shMeXvl5JmQSjTVDEVuUpLPWrnJ.jpg",
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38364622/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -28564,7 +28825,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37465990/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:36:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:16+08:00"
         }
       ]
     },
@@ -28795,7 +29056,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36720732/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:36:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:23+08:00"
         },
         {
           "name": "第 5 季",
@@ -28809,7 +29070,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37033125",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:31+08:00"
         }
       ]
     },
@@ -29078,7 +29339,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37045511/",
           "overview": "整个世界仍处在毁灭和心碎的余波之中，此时卡勒姆、艾斯兰和朋友们直面最艰难的挑战：彻底阻止阿拉沃斯，以绝后患。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:11+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:40+08:00"
         }
       ]
     },
@@ -29197,7 +29458,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36413544/",
           "overview": "全新的开始、暴露的秘密、重重的顾虑：在筹备婚礼的过程中，梅尔和杰克加深了对彼此的了解，也对他们的亲人有了更多的认识。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:48+08:00"
         },
         {
           "air_date": "2026-03-12",
@@ -29209,7 +29470,9 @@
           "season_number": 7,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37089980/"
+          "douban_link_google": "https://movie.douban.com/subject/37089980/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -29743,7 +30006,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36832415/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:09:57+08:00"
         }
       ]
     },
@@ -29941,7 +30204,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37135394",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:07+08:00"
         },
         {
           "air_date": "2026-03-19",
@@ -30020,8 +30283,8 @@
           "douban_link_last_checked": "2025-08-30T20:50:59+08:00",
           "googlesearch_count": 1,
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:37:42+08:00"
+          "douban_rating": "8.0",
+          "last_douban_rating_fetch": "2026-11-30T14:10:15+08:00"
         }
       ]
     },
@@ -30281,7 +30544,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37170433/"
+          "douban_link_google": "https://movie.douban.com/subject/37170433/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -30412,7 +30677,7 @@
       ]
     },
     {
-      "name": "传奇办公室",
+      "name": "传奇办公室：中央情报",
       "original_name": "The Agency",
       "id": 219971,
       "imdb_id": "tt26656917",
@@ -30483,7 +30748,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37143222/"
+          "douban_link_google": "https://movie.douban.com/subject/37143222/",
+          "douban_link_verified": true,
+          "douban_rating": "8.0"
         }
       ]
     },
@@ -31075,7 +31342,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36878664/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:37:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:22+08:00"
         }
       ]
     },
@@ -31230,7 +31497,7 @@
           "vote_average": 0.0,
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:37:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:31+08:00"
         },
         {
           "air_date": "2026-09-15",
@@ -31240,12 +31507,16 @@
           "overview": "",
           "poster_path": "/1f4BNwkVtxaABEWOkvBKNGWJkNl.jpg",
           "season_number": 3,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37480021/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
     {
-      "name": "亚历克斯·克罗斯",
+      "name": "神探追缉令",
       "original_name": "Cross",
       "id": 213306,
       "imdb_id": "tt11794812",
@@ -31313,7 +31584,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36732501/"
+          "douban_link_google": "https://movie.douban.com/subject/36732501/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": null,
@@ -31325,7 +31598,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38038690/"
+          "douban_link_google": "https://movie.douban.com/subject/38038690/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -31408,7 +31683,8 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36857449/",
           "overview": "第三季讲述了一个设定在数百年前的起源故事，同时延续了关于一万人在神秘环境下生活于地下的反乌托邦社会的传奇。在当下，朱丽叶·尼科尔斯在被迫的“清洁”中幸存下来，但带着失忆返回，此时地堡正从叛乱中恢复，并面临一个危险的新威胁。与此同时，在“旧时代”，记者海伦·德鲁和国会议员丹尼尔·基恩发现了一个阴谋，将他们卷入一连串具有灾难性、不可逆转后果的事件中。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:06+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:38+08:00",
+          "douban_rating": "8.3"
         },
         {
           "name": "第 4 季",
@@ -31745,12 +32021,12 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36888740",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:14+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:45+08:00"
         }
       ]
     },
     {
-      "name": "特别行动：母狮",
+      "name": "母狮",
       "original_name": "Lioness",
       "id": 113962,
       "imdb_id": "tt13111078",
@@ -31834,7 +32110,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37483384/"
+          "douban_link_google": "https://movie.douban.com/subject/37483384/",
+          "douban_link_verified": true,
+          "douban_rating": "7.6"
         }
       ]
     },
@@ -32291,7 +32569,7 @@
           "googlesearch_count": 1,
           "douban_link_last_checked": "2025-08-30T20:32:01+08:00",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:10:53+08:00"
         }
       ]
     },
@@ -32375,7 +32653,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36893036/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:00+08:00"
         },
         {
           "name": "第 3 季",
@@ -32389,7 +32667,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37093661/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:37+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:08+08:00"
         },
         {
           "air_date": "2025-12-05",
@@ -32694,7 +32972,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36436422/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:44+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:16+08:00"
         }
       ]
     },
@@ -32780,7 +33058,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37418509/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:25+08:00"
         }
       ]
     },
@@ -33001,7 +33279,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36752836/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:38:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:33+08:00"
         },
         {
           "name": "第 5 季",
@@ -33015,7 +33293,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36877430/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:06+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:41+08:00"
         }
       ]
     },
@@ -33074,7 +33352,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36054395/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:14+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:50+08:00"
         }
       ]
     },
@@ -33221,7 +33499,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37348298/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:11:59+08:00"
         },
         {
           "name": "第 3 季",
@@ -33545,7 +33823,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36421552/",
           "overview": "一个印度家庭，以及他们抵达匹兹堡两年来发生的喧闹而又幽默的事件。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:29+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:08+08:00"
         }
       ]
     },
@@ -33627,7 +33905,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37078948/"
+          "douban_link_google": "https://movie.douban.com/subject/37078948/",
+          "douban_link_verified": true,
+          "douban_rating": "8.6"
         }
       ]
     },
@@ -33712,7 +33992,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35981716/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:38+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:17+08:00"
         },
         {
           "name": "第 4 季",
@@ -33726,7 +34006,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36850991/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:45+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:26+08:00"
         }
       ]
     },
@@ -33837,7 +34117,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35981606/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:39:54+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:35+08:00"
         },
         {
           "name": "第 6 季",
@@ -33851,7 +34131,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36850992/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:02+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:43+08:00"
         }
       ]
     },
@@ -33969,7 +34249,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36795324/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:40:08+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:12:57+08:00"
         }
       ]
     },
@@ -34193,7 +34473,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36893698/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:14+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:04+08:00"
         },
         {
           "name": "第3季",
@@ -34309,7 +34589,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36251204/",
           "overview": "小鱼儿回到家，过上了美好的生活。但没过多久，他们又回归老本行：寻宝。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:12+08:00"
         },
         {
           "name": "第 5 季",
@@ -34323,7 +34603,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37105057/",
           "overview": "为夺回未来并赢得自由，小鱼儿要对抗全世界，替最好的朋友报仇，在最后一次行动中凯旋而归。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:29+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:20+08:00"
         }
       ]
     },
@@ -34388,7 +34668,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36024667/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:40:36+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:29+08:00"
         }
       ]
     },
@@ -34682,7 +34962,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36932243/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:37+08:00"
         }
       ]
     },
@@ -34765,7 +35045,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37071621/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:46+08:00"
         }
       ]
     },
@@ -34836,7 +35116,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36930452/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:40:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:13:53+08:00"
         }
       ]
     },
@@ -35016,11 +35296,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/j9UJWzX6YiKspV9iiYU96EVAhcc.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.3",
           "douban_link_google": "https://m.douban.com/movie/subject/37089230/",
           "overview": "五色龙议会事件一年后，机械之声分开，各自寻找爱情、家庭和人生意义，但冒险的召唤始终萦绕在心头。当沉睡已久的邪恶势力苏醒，威胁着整个王国时，他们必须重聚，共同对抗这个史诗级的敌人。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:41:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:01+08:00"
         },
         {
           "name": "第 5 季",
@@ -35518,7 +35798,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36391160/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:41:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:10+08:00"
         }
       ]
     },
@@ -35622,12 +35902,12 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/1RdC0xql5PNZZGr71LzJ5Ipvn08.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.4",
           "douban_link_google": "https://movie.douban.com/subject/37126195/",
           "overview": "镇上居民离他们追寻的答案越近，他们的搜寻就变得越加恐怖。黄衣人是谁，他想要什么？杰德和塔比莎的发现是否会成为最终回家的关键？在身心俱疲的情况下，博伊德还能支撑这个小镇多久？而镇上最新的来客在即将发生的事件中又会扮演什么角色？第四季将会打开一些大门，而镇上的某些人最终会希望这些门从未被开启。",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:41:19+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:17+08:00"
         }
       ]
     },
@@ -36333,7 +36613,12 @@
           "season_number": 13,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36791178/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/36791178/"
+          ]
         },
         {
           "air_date": "2026-07-31",
@@ -36345,7 +36630,12 @@
           "season_number": 14,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36791178/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/36791178/"
+          ]
         }
       ]
     },
@@ -36691,7 +36981,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 13,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         },
         {
           "air_date": null,
@@ -36701,7 +36992,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 14,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         },
         {
           "air_date": null,
@@ -36711,7 +37003,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 15,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -36914,8 +37207,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36883482/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:41:25+08:00"
+          "douban_rating": "8.1",
+          "last_douban_rating_fetch": "2026-11-30T14:14:24+08:00"
         }
       ]
     },
@@ -37316,7 +37609,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36686188/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:41:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:31+08:00"
         }
       ]
     },
@@ -37384,11 +37677,11 @@
           "episode_count": 8,
           "vote_average": 8.3,
           "poster_path": "/74VRJJK6gspY9QLx0NZxThIWETL.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.3",
           "douban_link_google": "https://m.douban.com/movie/subject/36998785/",
           "overview": "露西回到贝尔德学院就读大二，准备重新开始，把过去的错误抛诸脑后。但斯蒂芬再次引诱她，众人的关系在新的学年中面临新的考验。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:41:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:39+08:00"
         },
         {
           "air_date": "2026-01-13",
@@ -37400,7 +37693,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37164607/"
+          "douban_link_google": "https://movie.douban.com/subject/37164607/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -37463,7 +37758,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37014222/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:41:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:48+08:00"
         }
       ]
     },
@@ -37523,7 +37818,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:41:53+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:14:56+08:00"
         }
       ]
     },
@@ -37760,7 +38055,7 @@
           "douban_link_last_checked": "2025-08-09T01:17:54+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:01+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:04+08:00"
         },
         {
           "air_date": "2026-01-17",
@@ -37772,7 +38067,12 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37936560/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/37936560/"
+          ]
         }
       ]
     },
@@ -37992,7 +38292,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36917987/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:09+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:12+08:00"
         },
         {
           "air_date": "2025-11-24",
@@ -38007,7 +38307,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37821637/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:42:15+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:19+08:00"
         }
       ]
     },
@@ -38092,7 +38392,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36970099/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:23+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:27+08:00"
         },
         {
           "name": "第 3 季",
@@ -38384,7 +38684,11 @@
           "overview": "",
           "poster_path": "/nvdT2ov7e0x0bRh8gKXuNeoGQtj.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37163239/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -38633,11 +38937,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.0",
           "douban_link_google": "https://m.douban.com/movie/subject/37046594/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:34+08:00"
         }
       ]
     },
@@ -39233,7 +39537,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36309216/"
+          "douban_link_google": "https://movie.douban.com/subject/36309216/",
+          "douban_link_verified": true,
+          "douban_rating": "7.6"
         }
       ]
     },
@@ -39304,7 +39610,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36650332/",
           "overview": "艾利斯推动儿子成为德雷根公司的核心人物，儿子却不情不愿。这家生物科技公司的成功意味着新血液和新竞争。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:39+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:41+08:00"
         }
       ]
     },
@@ -39735,7 +40041,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37043011",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:48+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:48+08:00"
         }
       ]
     },
@@ -39934,7 +40240,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36482962/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:42:56+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:15:56+08:00"
         }
       ]
     },
@@ -40380,7 +40686,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36926845/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:16:04+08:00"
         }
       ]
     },
@@ -40513,7 +40819,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36219302/",
           "overview": "世界锦标赛日益临近，丹尼尔和约翰尼一起努力重建他们的队伍。但旧敌和新威胁是他们走向胜利的拦路石。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:13+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:16:13+08:00"
         }
       ]
     },
@@ -40648,7 +40954,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36387541/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:16:21+08:00"
         }
       ]
     },
@@ -40830,7 +41136,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36929575/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:29+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:16:31+08:00"
         }
       ]
     },
@@ -40994,7 +41300,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37192385?from=rec",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:37+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:16:38+08:00"
         }
       ]
     },
@@ -41136,7 +41442,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36913520",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:45+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:17+08:00"
         }
       ]
     },
@@ -41322,7 +41628,7 @@
           "douban_link_last_checked": "2025-08-16T23:19:10+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:24+08:00"
         }
       ]
     },
@@ -41382,7 +41688,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:43:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:32+08:00"
         }
       ]
     },
@@ -41463,7 +41769,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36931155/",
           "overview": "现在星际舰队的学员，Dal 和他的朋友们开始了另一场冒险，以解决《原星号》的神秘面纱，并拯救一个星球免于毁灭。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:40+08:00"
         }
       ]
     },
@@ -41604,7 +41910,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36442258",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:16+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:49+08:00"
         },
         {
           "air_date": "2025-11-10",
@@ -41808,7 +42114,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36233769/",
           "overview": "1996 年的夏天，莉亚回到点域镇和伙伴们相聚，但青春期的冲动和烦恼带来了种种闹剧。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:24+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:17:58+08:00"
         }
       ]
     },
@@ -41933,7 +42239,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36316729/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:33+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:06+08:00"
         }
       ]
     },
@@ -42018,11 +42324,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/tbxfoIdRZgZ8QQmMquWHjT7vfTp.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.1",
           "douban_link_google": "https://m.douban.com/movie/subject/36666949/",
           "overview": "黑党与绿党为争夺铁王座展开了一场全面而无情的战争。当群龙与大军在王国各地激战时，维斯特洛见证了全面战争带来的毁灭性后果。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:15+08:00"
         },
         {
           "air_date": null,
@@ -42146,11 +42452,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/yk7BUgv3wLEtP8s9jJnUHCCDkDC.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.5",
           "douban_link_google": "https://m.douban.com/movie/subject/36343491/",
           "overview": "祖国人通过法西斯式的恐怖手段掌控美国，将持不同政见者关押在自由营里。而布彻尔、休伊、安妮和英雄克星则奋起反抗，尽管面临难以克服的重重困难，他们仍竭尽全力，试图阻止他的暴政统治。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:46+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:23+08:00"
         }
       ]
     },
@@ -42439,7 +42745,8 @@
           "overview": "",
           "poster_path": null,
           "season_number": 12,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -42595,7 +42902,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36814494/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:44:53+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:30+08:00"
         }
       ]
     },
@@ -42795,7 +43102,7 @@
           "douban_link_google": "https://movie.douban.com/subject/35858322/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:45:00+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:39+08:00"
         }
       ]
     },
@@ -43013,7 +43320,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36892509/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:09+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:47+08:00"
         }
       ]
     },
@@ -43100,7 +43407,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36937450/"
+          "douban_link_google": "https://movie.douban.com/subject/36937450/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -43195,7 +43504,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:16+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:18:55+08:00"
         },
         {
           "air_date": "2026-01-07",
@@ -43207,7 +43516,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38547543/"
+          "douban_link_google": "https://movie.douban.com/subject/38547543/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -43468,7 +43779,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:25+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:06+08:00"
         }
       ]
     },
@@ -43543,12 +43854,12 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36698350/",
           "overview": "围绕着阿博特家西牧场这个“洞”的谜团变得更加神秘，深刻而不可预见的情况可能会动摇时间这一概念的基础。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:32+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:16+08:00"
         }
       ]
     },
     {
-      "name": "布里杰顿家族",
+      "name": "布里奇顿",
       "original_name": "Bridgerton",
       "id": 91239,
       "imdb_id": "tt8740790",
@@ -43632,11 +43943,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/nmfeD2peJEgVHG30FdafSAmP8I9.jpg",
-          "douban_rating": null,
+          "douban_rating": "7.4",
           "douban_link_google": "https://m.douban.com/movie/subject/35431068/",
           "overview": "尽管家族女家长维奥莱特·布里杰顿夫人一再劝说，自由不羁的次子本尼迪克特·布里杰顿拒绝安定下来。然而，在维奥莱特举办的化装舞会上，本尼迪克特被一位神秘的银装淑女深深吸引。在妹妹埃洛伊斯不情愿的帮助下，本尼迪克特开始在社交圈中挖掘这位年轻女士的真实身份。然而，他的心上人并不在上流社会，她是一位聪明机智的女仆，名为索菲·白，效力于令人敬畏的女主人阿拉明塔·具。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:39+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:23+08:00"
         },
         {
           "air_date": null,
@@ -43648,7 +43959,9 @@
           "season_number": 5,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37354212/"
+          "douban_link_google": "https://movie.douban.com/subject/37354212/",
+          "douban_link_verified": true,
+          "douban_rating": null
         },
         {
           "air_date": null,
@@ -43660,7 +43973,9 @@
           "season_number": 6,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37354213/"
+          "douban_link_google": "https://movie.douban.com/subject/37354213/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -43715,7 +44030,7 @@
           "douban_link_google": "https://movie.douban.com/subject/24381569/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:45:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:31+08:00"
         }
       ]
     },
@@ -43774,7 +44089,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36674160/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:45:56+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:38+08:00"
         }
       ]
     },
@@ -44070,7 +44385,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36870244/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:04+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:19:47+08:00"
         }
       ]
     },
@@ -44139,7 +44454,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36850912/"
+          "douban_link_google": "https://movie.douban.com/subject/36850912/",
+          "douban_link_verified": true,
+          "douban_rating": "7.8"
         }
       ]
     },
@@ -44256,7 +44573,8 @@
           "overview": "",
           "poster_path": "/r6n06pahpg3xvMkrMTkdWrKccoe.jpg",
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -44430,7 +44748,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36513407/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:12+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:01+08:00"
         }
       ]
     },
@@ -45065,7 +45383,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36245499/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:19+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:11+08:00"
         }
       ]
     },
@@ -45134,7 +45452,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36347882/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:28+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:19+08:00"
         }
       ]
     },
@@ -45306,7 +45624,7 @@
           "overview": "",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:46:35+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:26+08:00"
         }
       ]
     },
@@ -45476,7 +45794,7 @@
           "overview": "",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:46:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:35+08:00"
         }
       ]
     },
@@ -45622,7 +45940,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37076760/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:44+08:00"
         }
       ]
     },
@@ -45769,7 +46087,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36692757/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:46:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:52+08:00"
         }
       ]
     },
@@ -45923,7 +46241,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37346682/",
           "overview": "在充满奇趣的猫猫镇里，住着四只天真烂漫、个性迥异的小猫——金妮、碧琪、斯帕克和巴迪，他们是最好的伙伴，共同守护猫猫镇的和谐与安宁！四只小猫各有所长：金妮勇敢，碧琪善良，斯帕克伶俐，巴迪强壮。当问题出现时，他们挺身而出，摇身一变为超级小猫战队，齐心协力施展各自的超级技能，帮助猫猫镇的小动物化解麻烦。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:20:59+08:00"
         },
         {
           "air_date": "2025-09-22",
@@ -46045,7 +46363,8 @@
           "overview": "",
           "poster_path": "/cenj2sZcunYO59iJaOCi7ZTeppc.jpg",
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -46200,7 +46519,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36851140/"
+          "douban_link_google": "https://movie.douban.com/subject/36851140/",
+          "douban_link_verified": true,
+          "douban_rating": "7.5"
         }
       ]
     },
@@ -46476,7 +46797,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36402102/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:15+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:07+08:00"
         }
       ]
     },
@@ -46868,7 +47189,7 @@
           "douban_rating": null,
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:23+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:17+08:00"
         }
       ]
     },
@@ -46943,7 +47264,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36768112/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:31+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:24+08:00"
         }
       ]
     },
@@ -47026,7 +47347,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36433296/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:40+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:32+08:00"
         }
       ]
     },
@@ -47082,7 +47403,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36350587/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:47:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:41+08:00"
         }
       ]
     },
@@ -47139,7 +47460,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/34935797/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:47:55+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:48+08:00"
         },
         {
           "name": "第 2 季",
@@ -47154,7 +47475,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:02+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:21:57+08:00"
         },
         {
           "name": "第 3 季",
@@ -47169,7 +47490,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:10+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:04+08:00"
         }
       ]
     },
@@ -47317,7 +47638,7 @@
           "overview": "跨越各大洲、历经数十年，五位杰出的好友有了震惊世界的发现。科学定律彻底瓦解，生存威胁浮上台面。",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:48:18+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:12+08:00"
         },
         {
           "air_date": "2027-01-14",
@@ -47390,7 +47711,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35284478/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:19+08:00"
         }
       ]
     },
@@ -47464,7 +47785,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:34+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:28+08:00"
         },
         {
           "name": "第 2 季",
@@ -47488,7 +47809,7 @@
       ]
     },
     {
-      "name": "X战警97",
+      "name": "X战警",
       "original_name": "X-Men '97",
       "id": 138502,
       "imdb_id": "tt16026746",
@@ -47556,7 +47877,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36010991/"
+          "douban_link_google": "https://movie.douban.com/subject/36010991/",
+          "douban_link_verified": true,
+          "douban_rating": "7.1"
         },
         {
           "air_date": null,
@@ -47568,7 +47891,12 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36838197/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/36838197/"
+          ]
         }
       ]
     },
@@ -47764,7 +48092,7 @@
           "douban_link_last_checked": "2025-08-09T10:56:04+08:00",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:42+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:37+08:00"
         }
       ]
     },
@@ -47909,7 +48237,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36138846/",
           "overview": "Girls5eva 组合开启了《回归》巡演，并在重回巅峰的路上遇到了新的朋友、粉丝和敌人。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:48:51+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:46+08:00"
         }
       ]
     },
@@ -48047,7 +48375,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/27666472/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:49:00+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:22:54+08:00"
         }
       ]
     },
@@ -48446,7 +48774,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36752945/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:49:24+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:06+08:00"
         }
       ]
     },
@@ -48513,7 +48841,7 @@
           "douban_link_google": "https://movie.douban.com/subject/35284543/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:49:30+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:16+08:00"
         }
       ]
     },
@@ -48802,11 +49130,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/c2OvujMHQNQR2yaiMYhrLVHYT4f.jpg",
-          "douban_rating": null,
+          "douban_rating": "6.1",
           "douban_link_google": "https://m.douban.com/movie/subject/36800343/",
           "overview": "阻止烈火国侵略北极善水王国、取得悲喜参半的胜利之后，降世神通安、凯塔拉、苏卡重整旗鼓，出发去寻找行踪飘忽的土强王，要拜托他一起齐力对抗可怕的烈火王傲赛。\n\n此行目的地是固若金汤的城市永固城，也就是土强王居住的地方，路途凶险，但也收获丰富：安遇见了年轻胆大的运土高手达芙，说服她传授运土神通，助他习得御气与截水之外的第三种力量。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:49:38+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:24+08:00"
         },
         {
           "air_date": null,
@@ -49380,7 +49708,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36739052/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:49:45+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:32+08:00"
         }
       ]
     },
@@ -49608,7 +49936,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36341643/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:49:53+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:40+08:00"
         }
       ]
     },
@@ -49805,7 +50133,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36229589/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:01+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:47+08:00"
         }
       ]
     },
@@ -50139,7 +50467,7 @@
           "douban_link_google": "https://movie.douban.com/subject/37139708/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:07+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:23:55+08:00"
         },
         {
           "air_date": "2025-12-05",
@@ -50341,7 +50669,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36220575/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:15+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:04+08:00"
         }
       ]
     },
@@ -50963,7 +51291,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/37237896/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:22+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:13+08:00"
         }
       ]
     },
@@ -51057,7 +51385,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35284475/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:31+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:20+08:00"
         }
       ]
     },
@@ -51200,7 +51528,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36448962/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:38+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:27+08:00"
         }
       ]
     },
@@ -51352,7 +51680,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/35789302/",
           "overview": "",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:47+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:37+08:00"
         }
       ]
     },
@@ -51471,7 +51799,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:50:52+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:44+08:00"
         }
       ]
     },
@@ -51592,7 +51920,7 @@
           "douban_link_google": "https://movie.douban.com/subject/36623604/",
           "douban_link_verified": true,
           "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:50:58+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:24:52+08:00"
         }
       ]
     },
@@ -51853,7 +52181,7 @@
           "overview": "",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:05+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:01+08:00"
         }
       ]
     },
@@ -52199,7 +52527,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 5,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/36783254/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -52328,7 +52660,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36888431/"
+          "douban_link_google": "https://movie.douban.com/subject/36888431/",
+          "douban_link_verified": true,
+          "douban_rating": "8.6"
         }
       ]
     },
@@ -52418,7 +52752,7 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36744478/",
           "overview": "偷走矛盾棱镜的奈恩想要创造一个只属于他自己的世界，索尼克必须与出人意料的盟友合作，才能守护这个碎裂宇宙。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:14+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:11+08:00"
         }
       ]
     },
@@ -52948,7 +53282,7 @@
           "overview": "第二季的故事发生在“猎巫”事件一年之后。当时，针对女巫的法律引发了仇恨犯罪，莎拉和哈珀不得不躲藏在苏格兰。当莎拉重返圣域时，一起新的谋杀案和日益紧张的局势将她卷入了一场危险的斗争，她必须竭力保护自己的女儿及自身的魔法力量。",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:20+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:18+08:00"
         }
       ]
     },
@@ -54561,7 +54895,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36850546/"
+          "douban_link_google": "https://movie.douban.com/subject/36850546/",
+          "douban_link_verified": true,
+          "douban_rating": "5.2"
         }
       ]
     },
@@ -55318,11 +55654,11 @@
           "poster_path": "/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
           "season_number": 5,
           "vote_average": 0.0,
-          "douban_rating": null,
+          "douban_rating": "7.5",
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36857617/",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:27+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:25+08:00"
         }
       ]
     },
@@ -57919,7 +58255,11 @@
           "overview": "精神病院、女巫集会、凶宅和畸形秀跨季梦幻联动，经典惊悚元素将重返第十三季的恐怖殿堂，新的诡计即将降临。",
           "poster_path": "/h60fRXaHdBCLmzTBlUYCbOTsRWT.jpg",
           "season_number": 13,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/34942479/",
+          "douban_link_verified": true,
+          "douban_rating": "4.0"
         }
       ]
     },
@@ -58637,13 +58977,13 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36678041/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:51:34+08:00"
+          "douban_rating": "8.1",
+          "last_douban_rating_fetch": "2026-11-30T14:25:34+08:00"
         }
       ]
     },
     {
-      "name": "海贼王",
+      "name": "海贼王(真人版",
       "original_name": "ONE PIECE",
       "id": 111110,
       "imdb_id": "tt11737520",
@@ -58708,7 +59048,8 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36559697/",
           "overview": "在第二季中，草帽一伙们将从罗格镇起航，穿越颠倒山抵达传说中的「伟大航路」，一路经过太古之岛小花园、永冬的磁鼓王国、沙漠之国阿拉巴斯塔。新的冒险，新的伙伴，新的敌人都在等待着他们！",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:43+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:42+08:00",
+          "douban_rating": "8.7"
         },
         {
           "air_date": null,
@@ -58720,7 +59061,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37248487/"
+          "douban_link_google": "https://movie.douban.com/subject/37248487/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -63827,11 +64170,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/50YhQUdmtNB6ET8SMyIkuEkaDn4.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.4",
           "douban_link_google": "https://m.douban.com/movie/subject/36218619/",
           "overview": "在第八季中，杰米和克莱尔很快发现，战火已经蔓延到了他们的家园——弗雷泽岭。在他们离开的这段时间里，这里已经发展成为一个繁荣兴旺的定居点。面对新成员的到来和这几年间发生的变化，弗雷泽一家不得不直面一个艰难的灵魂拷问：他们愿意为这个被称作“家”的地方牺牲什么？更重要的是，为了能继续相守在一起，他们又愿意牺牲什么？尽管弗雷泽一家在面对外来入侵者时保持着统一战线，但逐渐浮出水面的家族秘密却威胁着要从内部将他们撕裂。虽然他们已经告别了那场为美国争取自由的战争，但他们为保卫弗雷泽岭而战的征途才刚刚开始。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:50+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:50+08:00"
         }
       ]
     },
@@ -67028,7 +67371,8 @@
           "douban_link_google": "https://m.douban.com/movie/subject/36313992/",
           "overview": "梅森·凯恩、纳迪亚·辛格和伯纳德·奥立克等精英特工所属的传奇情报机构，遭到神秘组织摧毁。新威胁出现后，他们必须招募身手不凡的新特工，展开一场横跨全球的行动，以阻止一场可能颠覆人类命运的阴谋。任何人都可能是朋友，也可能是敌人。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:51:59+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:25:57+08:00",
+          "douban_rating": "6.0"
         }
       ]
     },
@@ -68327,7 +68671,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36828551/"
+          "douban_link_google": "https://movie.douban.com/subject/36828551/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -68845,7 +69191,12 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37447548/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/37447548/"
+          ]
         }
       ]
     },
@@ -68973,7 +69324,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36787498/"
+          "douban_link_google": "https://movie.douban.com/subject/36787498/",
+          "douban_link_verified": true,
+          "douban_rating": "6.3"
         }
       ]
     },
@@ -70996,11 +71349,11 @@
           "episode_count": 0,
           "vote_average": 0.0,
           "poster_path": "/nlm7qGw3nUv442TTmV5vxJG12C3.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.3",
           "douban_link_google": "https://m.douban.com/movie/subject/37018941/",
           "overview": "丽贝卡重新聘用泰德，执教里士满二线女子足球队灰狗女足。即便泰德已是资深教练，前路依旧充满挑战：全新队员、野心各异的球员、外界普遍不看好，他与比尔德教练将迎来全新征程。",
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:52:06+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:26:05+08:00"
         }
       ]
     },
@@ -79245,7 +79598,11 @@
           "overview": "",
           "poster_path": null,
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/36148970/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -86657,8 +87014,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36467414/",
           "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-08-28T01:52:15+08:00"
+          "douban_rating": "8.4",
+          "last_douban_rating_fetch": "2026-11-30T14:26:12+08:00"
         },
         {
           "air_date": null,
@@ -86668,7 +87025,14 @@
           "overview": "",
           "poster_path": null,
           "season_number": 4,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/35161949/"
+          ]
         }
       ]
     },
@@ -87778,10 +88142,11 @@
           "episode_count": 1,
           "vote_average": 0.0,
           "poster_path": "/kIiFRP7MblxsBioEVPHCCYAJ4n5.jpg",
-          "douban_rating": null,
+          "douban_rating": "8.0",
           "douban_link_google": "https://m.douban.com/movie/subject/36227197/",
           "overview": "詹姆斯·里斯在完成复仇清单之后，开始寻找新的人生目标。但中情局将他逼入绝境，里斯必须阻止一个死灰复燃的恐怖组织——该组织已经策反了一名盟友加入其阵营，以此洗清自己的冤屈。这部横跨全球的谍战惊悚作品中，里斯将揭开一场阴谋，其势力范围从莫斯科一直延伸至兰利，甚至牵扯到他自家的家族过往。",
-          "douban_link_verified": true
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-11-30T14:26:19+08:00"
         }
       ]
     },
@@ -97048,7 +97413,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/35758798/"
+          "douban_link_google": "https://movie.douban.com/subject/35758798/",
+          "douban_link_verified": true,
+          "douban_rating": "6.2"
         }
       ]
     },
@@ -98862,7 +99229,12 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37647516/"
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/37647516/"
+          ]
         }
       ]
     },
@@ -101925,7 +102297,11 @@
           "overview": "",
           "poster_path": "/pm6QlxOBm6moMhA7y0Q0S6Thx2j.jpg",
           "season_number": 2,
-          "vote_average": 0.0
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/39069055/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -117453,7 +117829,9 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36236943/"
+          "douban_link_google": "https://movie.douban.com/subject/36236943/",
+          "douban_link_verified": true,
+          "douban_rating": null
         }
       ]
     },
@@ -142898,7 +143276,9 @@
           "season_number": 3,
           "vote_average": 0.0,
           "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36768839/"
+          "douban_link_google": "https://movie.douban.com/subject/36768839/",
+          "douban_link_verified": true,
+          "douban_rating": "5.4"
         }
       ]
     },
@@ -212922,7 +213302,7 @@
           "overview": "第三季于2026年3月22日开播，是《喜开二度》的最终季。\n\n故事从2023年好莱坞编剧和演员罢工开始，随后跳跃到近未来的2026年。瓦莱丽获得了新情景喜剧《How's That?!》的主演和执行制片人职位，然而她震惊地发现——这部剧的剧本完全由人工智能（AI） 撰写。制片厂要求她保守这个秘密，而她必须在新的行业变革中继续维持自己的事业。\n\n第三季将讽刺的矛头指向了AI对影视行业的冲击。瓦莱丽有了更多实权，她可以保护自己的演员和工作人员，对抗冷酷无情、推崇AI的制片厂负责人（由安德鲁·斯科特饰演）。与此同时，她的丈夫马克因失业也踏入了真人秀领域，她的公关比利也开始追求自己的个人项目——“在这个困境中，每个人都成了瓦莱丽”。\n\n这一季以瓦莱丽获得圆满结局收尾，被媒体评价为“给角色和好莱坞的一封告别情书”。",
           "douban_search_count": 1,
           "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-08-28T01:52:21+08:00"
+          "last_douban_rating_fetch": "2026-11-30T14:26:27+08:00"
         }
       ]
     },
