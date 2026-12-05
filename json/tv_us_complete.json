@@ -1,8 +1,20 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T18:53:22+08:00",
+    "last_updated": "2026-12-06T02:19:59+08:00",
     "version": "1.0.0",
     "update_log": [
+      {
+        "time": "2026-12-06T02:19:59+08:00",
+        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
+      },
+      {
+        "time": "2026-12-06T02:05:36+08:00",
+        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
+      },
+      {
+        "time": "2026-12-06T02:05:05+08:00",
+        "summary": "数据更新完成：更新了 726 部正在制作中的剧集信息"
+      },
       {
         "time": "2026-12-05T18:53:22+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 204 个链接，失败 18 个链接。正常完成。"
@@ -30,21 +42,9 @@
       {
         "time": "2026-11-30T13:07:53+08:00",
         "summary": "从豆瓣搜索入口更新链接，本次更新40条，本次任务正常结束。"
-      },
-      {
-        "time": "2026-11-29T10:45:29+08:00",
-        "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-11-28T11:40:53+08:00",
-        "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-11-27T11:53:46+08:00",
-        "summary": "数据更新完成：更新了 590 部正在制作中的剧集信息"
       }
     ],
-    "last_refreshed": "2026-12-05T17:04:57+08:00",
+    "last_refreshed": "2026-12-06T02:05:07+08:00",
     "last_fetched": "2026-12-05T17:05:03+08:00",
     "total_shows": 4136,
     "total_seasons": 9825,
@@ -276,7 +276,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37262465/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:09:40+08:00"
         },
         {
           "air_date": "2027-11-19",
@@ -307,7 +308,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.23,
-      "vote_count": 2964,
+      "vote_count": 2966,
       "origin_country": [
         "US"
       ],
@@ -968,7 +969,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.82,
-      "vote_count": 738,
+      "vote_count": 739,
       "origin_country": [
         "US"
       ],
@@ -1105,8 +1106,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.6,
-      "vote_count": 6193,
+      "vote_average": 8.62,
+      "vote_count": 6194,
       "origin_country": [
         "US"
       ],
@@ -1222,7 +1223,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.47,
-      "vote_count": 228,
+      "vote_count": 229,
       "origin_country": [
         "US"
       ],
@@ -1635,8 +1636,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.91,
-      "vote_count": 176,
+      "vote_average": 6.9,
+      "vote_count": 177,
       "origin_country": [
         "US"
       ],
@@ -1941,7 +1942,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.5,
-      "vote_count": 902,
+      "vote_count": 904,
       "origin_country": [
         "US"
       ],
@@ -2097,7 +2098,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.94,
-      "vote_count": 720,
+      "vote_count": 722,
       "origin_country": [
         "US"
       ],
@@ -2213,7 +2214,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.5,
-      "vote_count": 1785,
+      "vote_count": 1787,
       "origin_country": [
         "US"
       ],
@@ -2953,7 +2954,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.53,
-      "vote_count": 3650,
+      "vote_count": 3652,
       "origin_country": [
         "US"
       ],
@@ -3973,8 +3974,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.6,
-      "vote_count": 256,
+      "vote_average": 7.54,
+      "vote_count": 257,
       "origin_country": [
         "US"
       ],
@@ -4067,8 +4068,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.74,
-      "vote_count": 41,
+      "vote_average": 5.7,
+      "vote_count": 45,
       "origin_country": [
         "GB",
         "US"
@@ -4106,7 +4107,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37404933/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:09:48+08:00"
         }
       ]
     },
@@ -4350,7 +4352,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.9,
+      "vote_average": 5.98,
       "vote_count": 24,
       "origin_country": [
         "US"
@@ -4389,7 +4391,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37345256/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:09:56+08:00"
         }
       ]
     },
@@ -4651,7 +4654,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37337880/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:03+08:00"
         }
       ]
     },
@@ -4794,7 +4798,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.23,
-      "vote_count": 4191,
+      "vote_count": 4192,
       "origin_country": [
         "US"
       ],
@@ -5075,7 +5079,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37868502/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:10+08:00"
         }
       ]
     },
@@ -5130,7 +5135,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36963098/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:16+08:00"
         }
       ]
     },
@@ -5336,7 +5342,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38351300/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:23+08:00"
         }
       ]
     },
@@ -5609,7 +5616,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38450920/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:30+08:00"
         }
       ]
     },
@@ -6024,8 +6032,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.53,
-      "vote_count": 799,
+      "vote_average": 8.54,
+      "vote_count": 800,
       "origin_country": [
         "US"
       ],
@@ -6098,7 +6106,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.12,
-      "vote_count": 525,
+      "vote_count": 526,
       "origin_country": [
         "US"
       ],
@@ -6333,7 +6341,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37490000/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:36+08:00"
         },
         {
           "air_date": "2026-10-29",
@@ -6415,7 +6424,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38451505/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:43+08:00"
         }
       ]
     },
@@ -6555,7 +6565,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38230560/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:50+08:00"
         }
       ]
     },
@@ -6886,7 +6897,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37090323/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:10:57+08:00"
         }
       ]
     },
@@ -6963,7 +6975,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38432213/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:03+08:00"
         }
       ]
     },
@@ -7732,7 +7745,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38369502/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:11+08:00"
         }
       ]
     },
@@ -7752,8 +7766,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.49,
-      "vote_count": 409,
+      "vote_average": 8.48,
+      "vote_count": 410,
       "origin_country": [
         "US"
       ],
@@ -7853,7 +7867,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37228523/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:19+08:00"
         }
       ]
     },
@@ -8034,7 +8049,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38191497/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:27+08:00"
         }
       ]
     },
@@ -8283,7 +8299,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38368248/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:35+08:00"
         }
       ]
     },
@@ -8457,7 +8474,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36883591/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:42+08:00"
         },
         {
           "air_date": "2026-10-09",
@@ -8471,7 +8489,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37895429/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:49+08:00"
         }
       ]
     },
@@ -8530,7 +8549,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37239443/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:11:55+08:00"
         },
         {
           "air_date": "2026-10-09",
@@ -8544,7 +8564,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37895219/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:01+08:00"
         }
       ]
     },
@@ -8823,8 +8844,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.8,
-      "vote_count": 36,
+      "vote_average": 5.91,
+      "vote_count": 37,
       "origin_country": [
         "US"
       ],
@@ -8921,7 +8942,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36995374/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:09+08:00"
         }
       ]
     },
@@ -8983,7 +9005,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38368803/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:18+08:00"
         },
         {
           "air_date": "2026-10-08",
@@ -8997,7 +9020,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38674620/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:25+08:00"
         }
       ]
     },
@@ -9014,7 +9038,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.52,
-      "vote_count": 371,
+      "vote_count": 373,
       "origin_country": [
         "US"
       ],
@@ -9821,7 +9845,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.22,
-      "vote_count": 651,
+      "vote_count": 652,
       "origin_country": [
         "CA",
         "US"
@@ -10638,7 +10662,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37254332/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:31+08:00"
         },
         {
           "air_date": "2026-10-06",
@@ -10652,7 +10677,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38636301/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:38+08:00"
         }
       ]
     },
@@ -10711,7 +10737,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38427001/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:46+08:00"
         }
       ]
     },
@@ -10736,7 +10763,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.91,
-      "vote_count": 979,
+      "vote_count": 980,
       "origin_country": [
         "US"
       ],
@@ -11035,7 +11062,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38392288/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:12:53+08:00"
         }
       ]
     },
@@ -11160,8 +11188,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.98,
-      "vote_count": 452,
+      "vote_average": 7.97,
+      "vote_count": 453,
       "origin_country": [
         "US"
       ],
@@ -11213,7 +11241,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38377058/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:00+08:00"
         }
       ]
     },
@@ -11276,7 +11305,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36937276/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:09+08:00"
         }
       ]
     },
@@ -11488,7 +11518,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36936560/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:15+08:00"
         },
         {
           "air_date": "2026-10-02",
@@ -11502,7 +11533,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38635448/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:23+08:00"
         }
       ]
     },
@@ -11619,7 +11651,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37269322/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:31+08:00"
         }
       ]
     },
@@ -11681,7 +11714,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37509035/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:38+08:00"
         },
         {
           "air_date": "2026-10-01",
@@ -11751,7 +11785,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38241003/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:46+08:00"
         },
         {
           "air_date": "2026-10-01",
@@ -11956,7 +11991,7 @@
         }
       ],
       "homepage": "https://disneynow.com/show/122c3976-2dfb-4183-abd1-8ee5e1f2fb49",
-      "popularity": 14.8491,
+      "popularity": 14.8019,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2025-07-21",
@@ -11991,7 +12026,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/39010972/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:13:53+08:00"
         }
       ]
     },
@@ -12061,7 +12097,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38412738/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:00+08:00"
         }
       ]
     },
@@ -12414,7 +12451,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37359296/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:06+08:00"
         }
       ]
     },
@@ -12472,7 +12510,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37301372/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:13+08:00"
         }
       ]
     },
@@ -12640,7 +12679,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.32,
-      "vote_count": 2991,
+      "vote_count": 2993,
       "origin_country": [
         "US"
       ],
@@ -13110,7 +13149,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38362974/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:20+08:00"
         }
       ]
     },
@@ -13591,7 +13631,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36864548/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:26+08:00"
         }
       ]
     },
@@ -13650,7 +13691,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36929327/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:33+08:00"
         }
       ]
     },
@@ -13836,8 +13878,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.4,
-      "vote_count": 70,
+      "vote_average": 7.38,
+      "vote_count": 71,
       "origin_country": [
         "US"
       ],
@@ -13889,7 +13931,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38456407/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:40+08:00"
         }
       ]
     },
@@ -14251,7 +14294,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37659173/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:49+08:00"
         }
       ]
     },
@@ -14527,7 +14571,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37275328/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:14:57+08:00"
         },
         {
           "air_date": null,
@@ -15466,7 +15511,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37895233/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:04+08:00"
         }
       ]
     },
@@ -16232,7 +16278,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.15,
-      "vote_count": 909,
+      "vote_count": 910,
       "origin_country": [
         "US"
       ],
@@ -17441,7 +17487,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37369264/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:13+08:00"
         }
       ]
     },
@@ -18239,7 +18286,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36895551/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:20+08:00"
         }
       ]
     },
@@ -19788,7 +19836,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37430807/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:29+08:00"
         }
       ]
     },
@@ -19858,7 +19907,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37454240/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:37+08:00"
         }
       ]
     },
@@ -20209,7 +20259,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.29,
+      "vote_average": 7.3,
       "vote_count": 326,
       "origin_country": [
         "US"
@@ -20292,7 +20342,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.37,
-      "vote_count": 7366,
+      "vote_count": 7367,
       "origin_country": [
         "US"
       ],
@@ -20390,8 +20440,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.13,
-      "vote_count": 418,
+      "vote_average": 7.14,
+      "vote_count": 419,
       "origin_country": [
         "US"
       ],
@@ -21182,7 +21232,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37454242/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:46+08:00"
         },
         {
           "air_date": null,
@@ -21374,7 +21425,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.94,
-      "vote_count": 219,
+      "vote_count": 220,
       "origin_country": [
         "US"
       ],
@@ -21412,7 +21463,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36462898/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:52+08:00"
         }
       ]
     },
@@ -21665,7 +21717,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.3,
-      "vote_count": 4239,
+      "vote_count": 4241,
       "origin_country": [
         "US"
       ],
@@ -22275,7 +22327,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37454286/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:15:59+08:00"
         }
       ]
     },
@@ -22304,7 +22357,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.68,
-      "vote_count": 11649,
+      "vote_count": 11650,
       "origin_country": [
         "US"
       ],
@@ -23326,7 +23379,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37075541/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:07+08:00"
         }
       ]
     },
@@ -23466,7 +23520,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.37,
-      "vote_count": 1081,
+      "vote_count": 1082,
       "origin_country": [
         "US"
       ],
@@ -23589,7 +23643,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37022015/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:15+08:00"
         }
       ]
     },
@@ -23674,8 +23729,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.9,
-      "vote_count": 605,
+      "vote_average": 6.86,
+      "vote_count": 606,
       "origin_country": [
         "US"
       ],
@@ -23939,7 +23994,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.01,
-      "vote_count": 634,
+      "vote_count": 635,
       "origin_country": [
         "US"
       ],
@@ -24152,7 +24207,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38536485/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:21+08:00"
         }
       ]
     },
@@ -24321,7 +24377,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.49,
-      "vote_count": 4501,
+      "vote_count": 4502,
       "origin_country": [
         "US"
       ],
@@ -25155,7 +25211,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.27,
-      "vote_count": 11187,
+      "vote_count": 11188,
       "origin_country": [
         "US"
       ],
@@ -25536,7 +25592,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.42,
-      "vote_count": 13741,
+      "vote_count": 13743,
       "origin_country": [
         "US"
       ],
@@ -25914,7 +25970,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36948387/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:27+08:00"
         }
       ]
     },
@@ -26291,8 +26348,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.73,
-      "vote_count": 380,
+      "vote_average": 7.74,
+      "vote_count": 381,
       "origin_country": [
         "US"
       ],
@@ -26508,7 +26565,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.75,
-      "vote_count": 1099,
+      "vote_count": 1100,
       "origin_country": [
         "US"
       ],
@@ -26979,7 +27036,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37929642/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:34+08:00"
         }
       ]
     },
@@ -27959,7 +28017,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.96,
-      "vote_count": 793,
+      "vote_count": 794,
       "origin_country": [
         "US"
       ],
@@ -28045,7 +28103,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0G2BVD2YT",
-      "popularity": 18.6301,
+      "popularity": 19.5561,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-03-04",
@@ -28301,7 +28359,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36877425/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:41+08:00"
         }
       ]
     },
@@ -28648,7 +28707,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.71,
-      "vote_count": 1447,
+      "vote_count": 1448,
       "origin_country": [
         "US"
       ],
@@ -29208,7 +29267,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37480008/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:16:50+08:00"
         }
       ]
     },
@@ -29330,8 +29390,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.04,
-      "vote_count": 208,
+      "vote_average": 7.05,
+      "vote_count": 209,
       "origin_country": [
         "US"
       ],
@@ -29598,7 +29658,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38351714/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:01+08:00"
         }
       ]
     },
@@ -30074,7 +30135,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.25,
+      "vote_average": 8.2,
       "vote_count": 1484,
       "origin_country": [
         "US"
@@ -31232,7 +31293,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36428256/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:09+08:00"
         }
       ]
     },
@@ -31286,7 +31348,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37409031/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:16+08:00"
         },
         {
           "air_date": null,
@@ -31387,7 +31450,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.41,
-      "vote_count": 1314,
+      "vote_count": 1315,
       "origin_country": [
         "US"
       ],
@@ -32278,7 +32341,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36341642/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:25+08:00"
         }
       ]
     },
@@ -32440,7 +32504,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.84,
+      "vote_average": 6.8,
       "vote_count": 291,
       "origin_country": [
         "GB"
@@ -32581,7 +32645,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37379767/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:33+08:00"
         },
         {
           "air_date": "2026-01-09",
@@ -32595,7 +32660,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38935706/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:41+08:00"
         }
       ]
     },
@@ -34207,7 +34273,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.1,
-      "vote_count": 3303,
+      "vote_count": 3304,
       "origin_country": [
         "US"
       ],
@@ -34989,7 +35055,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37089848/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:49+08:00"
         }
       ]
     },
@@ -35491,7 +35558,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.21,
-      "vote_count": 688,
+      "vote_count": 689,
       "origin_country": [
         "US"
       ],
@@ -35623,7 +35690,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37806763/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:17:58+08:00"
         }
       ]
     },
@@ -35643,8 +35711,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.06,
-      "vote_count": 349,
+      "vote_average": 7.07,
+      "vote_count": 350,
       "origin_country": [
         "US"
       ],
@@ -35898,7 +35966,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36392927/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:06+08:00"
         }
       ]
     },
@@ -36038,7 +36107,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37275252/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:12+08:00"
         }
       ]
     },
@@ -36059,7 +36129,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.93,
-      "vote_count": 1249,
+      "vote_count": 1250,
       "origin_country": [
         "US"
       ],
@@ -36268,7 +36338,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36884246/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:19+08:00"
         }
       ]
     },
@@ -36339,7 +36410,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38681333/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:26+08:00"
         }
       ]
     },
@@ -36667,7 +36739,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.26,
-      "vote_count": 1827,
+      "vote_count": 1829,
       "origin_country": [
         "US"
       ],
@@ -37163,7 +37235,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36520146/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:34+08:00"
         }
       ]
     },
@@ -37229,7 +37302,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37564406/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:43+08:00"
         }
       ]
     },
@@ -37386,7 +37460,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/36777479/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:52+08:00"
         }
       ]
     },
@@ -38070,7 +38145,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37645670/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:18:58+08:00"
         }
       ]
     },
@@ -38660,7 +38736,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37656609/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:06+08:00"
         }
       ]
     },
@@ -39362,7 +39439,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37380077/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:13+08:00"
         }
       ]
     },
@@ -39665,7 +39743,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37415858/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:22+08:00"
         }
       ]
     },
@@ -40105,7 +40184,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38240994/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:29+08:00"
         }
       ]
     },
@@ -40126,7 +40206,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.01,
-      "vote_count": 431,
+      "vote_count": 432,
       "origin_country": [
         "US"
       ],
@@ -41143,7 +41223,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.17,
-      "vote_count": 156,
+      "vote_count": 157,
       "origin_country": [
         "US"
       ],
@@ -41534,7 +41614,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.32,
-      "vote_count": 11014,
+      "vote_count": 11013,
       "origin_country": [
         "US"
       ],
@@ -41737,7 +41817,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37386765/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:37+08:00"
         }
       ]
     },
@@ -41887,8 +41968,8 @@
         }
       ],
       "type": "Miniseries",
-      "vote_average": 7.4,
-      "vote_count": 283,
+      "vote_average": 7.38,
+      "vote_count": 284,
       "origin_country": [
         "US"
       ],
@@ -42882,7 +42963,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/37254333/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:44+08:00"
         }
       ]
     },
@@ -42907,7 +42989,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.83,
-      "vote_count": 2824,
+      "vote_count": 2825,
       "origin_country": [
         "US"
       ],
@@ -43845,7 +43927,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.86,
-      "vote_count": 541,
+      "vote_count": 542,
       "origin_country": [
         "GB",
         "US"
@@ -44109,7 +44191,8 @@
           "douban_search_count": 1,
           "douban_link_google": "https://movie.douban.com/subject/38522418/",
           "douban_link_verified": true,
-          "douban_rating": null
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-06T02:19:51+08:00"
         }
       ]
     },
@@ -44840,7 +44923,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.29,
-      "vote_count": 584,
+      "vote_count": 585,
       "origin_country": [
         "US"
       ],
@@ -46322,7 +46405,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.39,
-      "vote_count": 7558,
+      "vote_count": 7561,
       "origin_country": [
         "US"
       ],
@@ -49091,7 +49174,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.6,
-      "vote_count": 1642,
+      "vote_count": 1643,
       "origin_country": [
         "US"
       ],
@@ -50341,8 +50424,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.38,
-      "vote_count": 3183,
+      "vote_average": 8.4,
+      "vote_count": 3186,
       "origin_country": [
         "US"
       ],
@@ -51541,8 +51624,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.09,
-      "vote_count": 558,
+      "vote_average": 8.08,
+      "vote_count": 559,
       "origin_country": [
         "US"
       ],
@@ -51961,8 +52044,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.39,
-      "vote_count": 624,
+      "vote_average": 7.4,
+      "vote_count": 625,
       "origin_country": [
         "US"
       ],
@@ -52081,8 +52164,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.79,
-      "vote_count": 411,
+      "vote_average": 7.8,
+      "vote_count": 412,
       "origin_country": [
         "US"
       ],
@@ -65342,8 +65425,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.43,
-      "vote_count": 2014,
+      "vote_average": 8.42,
+      "vote_count": 2015,
       "origin_country": [
         "US"
       ],
@@ -68740,7 +68823,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.3,
-      "vote_count": 4532,
+      "vote_count": 4533,
       "origin_country": [
         "US"
       ],
@@ -70724,7 +70807,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.29,
-      "vote_count": 3570,
+      "vote_count": 3572,
       "origin_country": [
         "US"
       ],
@@ -80129,7 +80212,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.04,
+      "vote_average": 7.0,
       "vote_count": 189,
       "origin_country": [
         "US"
