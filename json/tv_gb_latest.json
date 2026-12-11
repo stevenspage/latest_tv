@@ -1,8 +1,20 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T06:04:52+08:00",
+    "last_updated": "2026-12-12T06:05:42+08:00",
     "version": "1.0.0",
     "update_log": [
+      {
+        "time": "2026-12-12T06:05:42+08:00",
+        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
+      },
+      {
+        "time": "2026-12-12T06:04:59+08:00",
+        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
+      },
+      {
+        "time": "2026-12-12T06:01:22+08:00",
+        "summary": "数据更新完成：更新了 290 部正在制作中的剧集信息"
+      },
       {
         "time": "2026-12-11T06:04:52+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
@@ -30,25 +42,13 @@
       {
         "time": "2026-12-09T06:05:15+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
-      },
-      {
-        "time": "2026-12-09T06:04:56+08:00",
-        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
-      },
-      {
-        "time": "2026-12-09T06:01:26+08:00",
-        "summary": "数据更新完成：更新了 290 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-12-08T06:21:18+08:00",
-        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
       }
     ],
-    "last_refreshed": "2026-12-11T06:01:25+08:00",
+    "last_refreshed": "2026-12-12T06:01:24+08:00",
     "total_shows": 1559,
     "total_seasons": 3301,
     "earliest_show_date": "2000-01-09",
-    "latest_show_date": "2026-12-07",
+    "latest_show_date": "2026-12-10",
     "total_douban_links": 2585,
     "verified_douban_links": 2585,
     "verified_no_rating_links": 922,
@@ -82,7 +82,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/b007r3n8",
-      "popularity": 56.136,
+      "popularity": 51.2211,
       "number_of_seasons": 20,
       "number_of_episodes": 184,
       "first_air_date": "2007-06-16",
@@ -397,9 +397,9 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001c3f9",
-      "popularity": 3.4125,
+      "popularity": 3.1743,
       "number_of_seasons": 3,
-      "number_of_episodes": 14,
+      "number_of_episodes": 18,
       "first_air_date": "2022-09-23",
       "last_air_date": "2025-03-12",
       "in_production": true,
@@ -478,7 +478,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/patience/",
-      "popularity": 12.0657,
+      "popularity": 12.4365,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2025-01-08",
@@ -549,8 +549,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.52,
-      "vote_count": 208,
+      "vote_average": 7.53,
+      "vote_count": 209,
       "origin_country": [
         "GB"
       ],
@@ -564,7 +564,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/unforgotten/2a3372/",
-      "popularity": 29.788,
+      "popularity": 29.4058,
       "number_of_seasons": 7,
       "number_of_episodes": 36,
       "first_air_date": "2015-10-08",
@@ -703,7 +703,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001ybcl",
-      "popularity": 2.5668,
+      "popularity": 2.8391,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-04-14",
@@ -753,8 +753,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.4,
-      "vote_count": 79,
+      "vote_average": 7.38,
+      "vote_count": 80,
       "origin_country": [
         "GB"
       ],
@@ -780,7 +780,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/channel/sky-one/the-trip-to",
-      "popularity": 10.4697,
+      "popularity": 9.9645,
       "number_of_seasons": 5,
       "number_of_episodes": 30,
       "first_air_date": "2010-11-01",
@@ -889,8 +889,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.2,
-      "vote_count": 296,
+      "vote_average": 7.3,
+      "vote_count": 297,
       "origin_country": [
         "GB"
       ],
@@ -904,7 +904,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "popularity": 50.4418,
+      "popularity": 48.672,
       "number_of_seasons": 7,
       "number_of_episodes": 24,
       "first_air_date": "2017-08-27",
@@ -1045,7 +1045,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0B5NPSW6C",
-      "popularity": 38.5193,
+      "popularity": 34.0624,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2022-10-28",
@@ -1175,8 +1175,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.03,
-      "vote_count": 64,
+      "vote_average": 5.96,
+      "vote_count": 67,
       "origin_country": [
         "GB",
         "US"
@@ -1190,7 +1190,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81696435",
-      "popularity": 64.0751,
+      "popularity": 55.9452,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2026-12-01",
@@ -1254,7 +1254,7 @@
         }
       ],
       "homepage": "https://www.nowtv.com/ie/online/i-jack-wright/iYEQZ1fR3ZWGiW74iw3wCh/iYsxVPHCfSwksS9HN77iWh/seasons/1",
-      "popularity": 6.2614,
+      "popularity": 6.6424,
       "number_of_seasons": 2,
       "number_of_episodes": 6,
       "first_air_date": "2025-04-23",
@@ -1333,7 +1333,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/miss-scarlet/watch-online",
-      "popularity": 71.3941,
+      "popularity": 37.8492,
       "number_of_seasons": 7,
       "number_of_episodes": 42,
       "first_air_date": "2020-03-31",
@@ -1502,7 +1502,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b01pvmf6",
-      "popularity": 89.3725,
+      "popularity": 81.6805,
       "number_of_seasons": 15,
       "number_of_episodes": 120,
       "first_air_date": "2011-10-25",
@@ -1813,7 +1813,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0032s6v",
-      "popularity": 4.5624,
+      "popularity": 3.7161,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-11-20",
@@ -1869,7 +1869,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 8.1088,
+      "popularity": 7.4864,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-11-14",
@@ -1938,7 +1938,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/p01s711r",
-      "popularity": 57.7564,
+      "popularity": 56.2558,
       "number_of_seasons": 11,
       "number_of_episodes": 62,
       "first_air_date": "2013-03-10",
@@ -2129,7 +2129,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/gp/video/detail/B0F8LWL532",
-      "popularity": 14.3257,
+      "popularity": 14.2128,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-07-25",
@@ -2195,8 +2195,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.07,
-      "vote_count": 524,
+      "vote_average": 7.06,
+      "vote_count": 526,
       "origin_country": [
         "GB"
       ],
@@ -2209,7 +2209,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81682935",
-      "popularity": 29.3241,
+      "popularity": 29.7203,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-12-05",
@@ -2287,11 +2287,11 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/sweetpea",
-      "popularity": 25.7391,
+      "popularity": 24.2365,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-10-10",
-      "last_air_date": "2026-12-03",
+      "last_air_date": "2026-12-10",
       "in_production": true,
       "status": "Returning Series",
       "adult": false,
@@ -2359,7 +2359,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0028mhs",
-      "popularity": 16.0946,
+      "popularity": 14.8318,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-03-23",
@@ -2418,8 +2418,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 3.83,
-      "vote_count": 6,
+      "vote_average": 4.0,
+      "vote_count": 7,
       "origin_country": [
         "GB"
       ],
@@ -2433,7 +2433,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0030tpd",
-      "popularity": 4.9782,
+      "popularity": 5.1816,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-23",
@@ -2489,7 +2489,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/the-forsytes",
-      "popularity": 8.5219,
+      "popularity": 8.7404,
       "number_of_seasons": 3,
       "number_of_episodes": 15,
       "first_air_date": "2025-10-20",
@@ -2632,7 +2632,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0c99012",
-      "popularity": 5.6216,
+      "popularity": 5.1536,
       "number_of_seasons": 2,
       "number_of_episodes": 9,
       "first_air_date": "2022-06-21",
@@ -2768,7 +2768,7 @@
         }
       ],
       "homepage": "https://acorn.tv/signoravolpe/",
-      "popularity": 7.8967,
+      "popularity": 7.7917,
       "number_of_seasons": 3,
       "number_of_episodes": 9,
       "first_air_date": "2022-05-02",
@@ -2854,7 +2854,7 @@
         }
       ],
       "homepage": "https://www.sphere-abacus.com/programme/4440/pierre",
-      "popularity": 3.4596,
+      "popularity": 3.1074,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-10-05",
@@ -2910,7 +2910,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stm3",
-      "popularity": 4.6471,
+      "popularity": 4.3732,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-10-04",
@@ -2966,7 +2966,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/war",
-      "popularity": 23.9708,
+      "popularity": 22.0961,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-02",
@@ -3048,7 +3048,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 11.3925,
+      "popularity": 11.8932,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-02",
@@ -3107,7 +3107,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.9147,
+      "popularity": 5.0227,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-30",
@@ -3166,7 +3166,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0f2cxpr",
-      "popularity": 21.2514,
+      "popularity": 21.3352,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2023-03-27",
@@ -3277,7 +3277,7 @@
         }
       ],
       "homepage": "https://www.rte.ie/player/series/tall-tales-and-murder/10014528-00-0000",
-      "popularity": 5.0437,
+      "popularity": 4.7676,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-27",
@@ -3333,7 +3333,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b006mw70",
-      "popularity": 37.4244,
+      "popularity": 33.6772,
       "number_of_seasons": 15,
       "number_of_episodes": 104,
       "first_air_date": "2006-10-06",
@@ -3611,7 +3611,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b09trrn9",
-      "popularity": 21.6212,
+      "popularity": 20.2397,
       "number_of_seasons": 6,
       "number_of_episodes": 60,
       "first_air_date": "2018-02-26",
@@ -3735,7 +3735,7 @@
         }
       ],
       "homepage": "https://www.hbomax.com/gb/en/show/e8d516df-be68-42a3-8180-82a4b56ff589",
-      "popularity": 9.1065,
+      "popularity": 8.3755,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-21",
@@ -3794,7 +3794,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/the-blame/10a3705",
-      "popularity": 6.5878,
+      "popularity": 6.3202,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-20",
@@ -3849,7 +3849,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002y5lq",
-      "popularity": 3.8038,
+      "popularity": 3.5795,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-20",
@@ -3895,7 +3895,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.68,
-      "vote_count": 1371,
+      "vote_count": 1374,
       "origin_country": [
         "GB",
         "US"
@@ -3916,7 +3916,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/mobland",
-      "popularity": 179.663,
+      "popularity": 165.9178,
       "number_of_seasons": 3,
       "number_of_episodes": 21,
       "first_air_date": "2025-03-30",
@@ -4002,7 +4002,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/all-creatures-great-and-small/",
-      "popularity": 36.3878,
+      "popularity": 34.2693,
       "number_of_seasons": 7,
       "number_of_episodes": 49,
       "first_air_date": "2020-09-01",
@@ -4124,7 +4124,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.09,
-      "vote_count": 1187,
+      "vote_count": 1189,
       "origin_country": [
         "GB"
       ],
@@ -4137,7 +4137,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
-      "popularity": 348.494,
+      "popularity": 198.4668,
       "number_of_seasons": 6,
       "number_of_episodes": 36,
       "first_air_date": "2022-04-01",
@@ -4257,7 +4257,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.8224,
+      "popularity": 3.8145,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-15",
@@ -4312,7 +4312,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/saturday-night-live-uk",
-      "popularity": 9.7569,
+      "popularity": 8.9606,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2026-03-21",
@@ -4453,7 +4453,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/iplayer/episodes/b08bzfnh/numberblocks?seriesId=m000t16j",
-      "popularity": 24.1455,
+      "popularity": 23.6229,
       "number_of_seasons": 14,
       "number_of_episodes": 185,
       "first_air_date": "2017-01-23",
@@ -4783,7 +4783,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.9,
-      "vote_count": 1110,
+      "vote_count": 1113,
       "origin_country": [
         "GB"
       ],
@@ -4796,7 +4796,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81437051",
-      "popularity": 44.6189,
+      "popularity": 41.605,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2024-03-07",
@@ -4882,7 +4882,7 @@
         }
       ],
       "homepage": "https://www.itv.com/hub/trigger-point/10a0591",
-      "popularity": 13.0786,
+      "popularity": 12.2313,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2022-01-23",
@@ -4982,7 +4982,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p09pm77q",
-      "popularity": 15.8166,
+      "popularity": 15.5379,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2021-08-29",
@@ -5093,7 +5093,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/the-undeclared-war",
-      "popularity": 10.0831,
+      "popularity": 8.8583,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-06-30",
@@ -5170,7 +5170,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 13.8951,
+      "popularity": 12.5794,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-07-16",
@@ -5236,7 +5236,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.78,
-      "vote_count": 172,
+      "vote_count": 173,
       "origin_country": [
         "GB"
       ],
@@ -5250,7 +5250,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0022wvz",
-      "popularity": 18.9189,
+      "popularity": 18.4715,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-09-25",
@@ -5323,7 +5323,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/hit-point/watch-online",
-      "popularity": 2.0776,
+      "popularity": 2.3363,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-08-13",
@@ -5381,7 +5381,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81658840",
-      "popularity": 7.3056,
+      "popularity": 6.4507,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-08-07",
@@ -5503,7 +5503,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/the-chelsea-detective/watch-online",
-      "popularity": 18.454,
+      "popularity": 17.5663,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2022-02-07",
@@ -5611,7 +5611,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/benidorm-is-murder",
-      "popularity": 2.2077,
+      "popularity": 2.0832,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-30",
@@ -5723,7 +5723,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0db975h",
-      "popularity": 4.5916,
+      "popularity": 4.2453,
       "number_of_seasons": 3,
       "number_of_episodes": 9,
       "first_air_date": "2022-12-01",
@@ -5810,7 +5810,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/the-crow-girl",
-      "popularity": 7.9667,
+      "popularity": 7.653,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-01-16",
@@ -5879,7 +5879,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002xhy2",
-      "popularity": 3.9866,
+      "popularity": 4.1121,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-17",
@@ -5919,8 +5919,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.2,
-      "vote_count": 5,
+      "vote_average": 6.0,
+      "vote_count": 6,
       "origin_country": [
         "GB"
       ],
@@ -5934,7 +5934,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002xxgf",
-      "popularity": 3.4176,
+      "popularity": 3.5317,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-17",
@@ -5993,7 +5993,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/insomnia/",
-      "popularity": 4.8496,
+      "popularity": 4.7673,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-05-23",
@@ -6072,7 +6072,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.0459,
+      "popularity": 3.8841,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-12",
@@ -6126,7 +6126,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.6muy4la7lj1omu5nci4bt2m66",
-      "popularity": 25.3739,
+      "popularity": 22.4238,
       "number_of_seasons": 5,
       "number_of_episodes": 40,
       "first_air_date": "2020-05-01",
@@ -6244,7 +6244,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/browse/entity-e878689c-487f-4041-bd45-cc4551f0a2e5",
-      "popularity": 3.329,
+      "popularity": 2.9204,
       "number_of_seasons": 1,
       "number_of_episodes": 9,
       "first_air_date": "2026-07-02",
@@ -6304,7 +6304,7 @@
         }
       ],
       "homepage": "https://www.itv.com/itvplayer/grantchester",
-      "popularity": 32.0642,
+      "popularity": 29.935,
       "number_of_seasons": 11,
       "number_of_episodes": 74,
       "first_air_date": "2014-10-06",
@@ -6499,7 +6499,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/gwed/10a1909",
-      "popularity": 5.0212,
+      "popularity": 5.5206,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-02-05",
@@ -6587,7 +6587,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/alice-and-steve-3110807c-3d09-4ab8-9644-a4147b5dad92?dl",
-      "popularity": 4.3543,
+      "popularity": 4.1814,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-06-08",
@@ -6771,7 +6771,7 @@
         }
       ],
       "homepage": "https://www.sonypicturestelevision-kids.com/brand/octonauts",
-      "popularity": 48.4231,
+      "popularity": 47.0824,
       "number_of_seasons": 11,
       "number_of_episodes": 258,
       "first_air_date": "2010-10-05",
@@ -7012,7 +7012,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81154899",
-      "popularity": 9.914,
+      "popularity": 9.8903,
       "number_of_seasons": 6,
       "number_of_episodes": 148,
       "first_air_date": "2021-09-07",
@@ -7148,7 +7148,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0020bv6",
-      "popularity": 15.399,
+      "popularity": 13.9332,
       "number_of_seasons": 3,
       "number_of_episodes": 12,
       "first_air_date": "2024-07-10",
@@ -7285,7 +7285,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stj0",
-      "popularity": 3.959,
+      "popularity": 4.0185,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-05-23",
@@ -7404,7 +7404,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0029db3",
-      "popularity": 8.4053,
+      "popularity": 8.4882,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-05-25",
@@ -7459,8 +7459,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.41,
-      "vote_count": 106,
+      "vote_average": 7.42,
+      "vote_count": 107,
       "origin_country": [
         "GB"
       ],
@@ -7473,7 +7473,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/rivals/4MoVqX2aLYpm",
-      "popularity": 50.9793,
+      "popularity": 45.8593,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2024-10-18",
@@ -7542,7 +7542,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-hardacres",
-      "popularity": 8.4201,
+      "popularity": 8.5664,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-10-07",
@@ -7604,7 +7604,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.01,
-      "vote_count": 2492,
+      "vote_count": 2493,
       "origin_country": [
         "GB"
       ],
@@ -7617,7 +7617,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0H3KLZ761",
-      "popularity": 29.3223,
+      "popularity": 25.5809,
       "number_of_seasons": 3,
       "number_of_episodes": 13,
       "first_air_date": "2019-05-31",
@@ -7750,8 +7750,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.6,
-      "vote_count": 139,
+      "vote_average": 7.59,
+      "vote_count": 140,
       "origin_country": [
         "GB"
       ],
@@ -7764,7 +7764,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81708404",
-      "popularity": 10.3733,
+      "popularity": 10.7308,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-05-07",
@@ -7819,7 +7819,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0024pyy",
-      "popularity": 7.2382,
+      "popularity": 6.7306,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-05",
@@ -7892,7 +7892,7 @@
         }
       ],
       "homepage": "http://www.channel5.com/show/peppa-pig",
-      "popularity": 132.7353,
+      "popularity": 120.8852,
       "number_of_seasons": 9,
       "number_of_episodes": 492,
       "first_air_date": "2004-05-31",
@@ -8100,7 +8100,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/prisoner",
-      "popularity": 8.6222,
+      "popularity": 8.4461,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-04-30",
@@ -8221,7 +8221,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/secret-service/10a3104",
-      "popularity": 10.1258,
+      "popularity": 9.1799,
       "number_of_seasons": 1,
       "number_of_episodes": 5,
       "first_air_date": "2026-04-27",
@@ -8348,7 +8348,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2xp2k3if93s921ariv5tlhr1p",
-      "popularity": 6.1465,
+      "popularity": 5.3426,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-24",
@@ -8407,7 +8407,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1sbjeoma6tvxgda6l0h4bb0x3",
-      "popularity": 14.192,
+      "popularity": 12.7468,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-01-10",
@@ -8533,7 +8533,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stld",
-      "popularity": 3.1289,
+      "popularity": 3.1217,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-04-20",
@@ -8593,7 +8593,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/bergerac/watch-online",
-      "popularity": 9.9692,
+      "popularity": 9.0959,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-27",
@@ -8663,7 +8663,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/big-mood",
-      "popularity": 3.7278,
+      "popularity": 3.4109,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-03-28",
@@ -8802,7 +8802,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.5087,
+      "popularity": 4.4558,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-04-07",
@@ -8864,7 +8864,7 @@
         }
       ],
       "homepage": "https://neiloseman.com/showcase/showcase-ren",
-      "popularity": 5.2416,
+      "popularity": 4.8946,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2016-03-01",
@@ -8967,7 +8967,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/the-teacher/",
-      "popularity": 7.3318,
+      "popularity": 6.9123,
       "number_of_seasons": 3,
       "number_of_episodes": 12,
       "first_air_date": "2022-01-31",
@@ -9110,7 +9110,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/grace/2a7610/2a7610a0001",
-      "popularity": 24.673,
+      "popularity": 22.731,
       "number_of_seasons": 6,
       "number_of_episodes": 20,
       "first_air_date": "2021-03-14",
@@ -9237,7 +9237,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001jg5h",
-      "popularity": 21.4057,
+      "popularity": 19.4349,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2023-02-24",
@@ -9342,7 +9342,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002s5zy",
-      "popularity": 7.9127,
+      "popularity": 7.6403,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-22",
@@ -9402,7 +9402,7 @@
         }
       ],
       "homepage": "https://uktvplay.co.uk/shows/the-marlow-murder-club/watch-online",
-      "popularity": 17.1689,
+      "popularity": 15.9057,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2024-03-06",
@@ -9487,7 +9487,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001wjyk",
-      "popularity": 7.382,
+      "popularity": 6.996,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-02-20",
@@ -9575,7 +9575,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002qkp1",
-      "popularity": 10.5196,
+      "popularity": 9.6514,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-03-15",
@@ -9630,7 +9630,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/a-woman-of-substance",
-      "popularity": 7.1615,
+      "popularity": 6.9928,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-11",
@@ -9689,7 +9689,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/ellis",
-      "popularity": 9.1506,
+      "popularity": 8.7811,
       "number_of_seasons": 2,
       "number_of_episodes": 7,
       "first_air_date": "2024-10-31",
@@ -9766,7 +9766,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m00085sx",
-      "popularity": 21.2974,
+      "popularity": 20.4327,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2019-09-03",
@@ -9851,7 +9851,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/gone/10a6279/upcoming",
-      "popularity": 8.779,
+      "popularity": 8.2985,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-03-08",
@@ -9910,7 +9910,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0G2BVD2YT",
-      "popularity": 21.1029,
+      "popularity": 19.2983,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-03-04",
@@ -9997,7 +9997,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 54.1287,
+      "popularity": 51.8952,
       "number_of_seasons": 7,
       "number_of_episodes": 182,
       "first_air_date": "2002-01-05",
@@ -10094,7 +10094,7 @@
           "id": 505423,
           "name": "第 7 季",
           "overview": "",
-          "poster_path": null,
+          "poster_path": "/g6SJRpo7XKDoiCwS8Gz1kXR4bSJ.jpg",
           "season_number": 7,
           "vote_average": 6.0,
           "douban_search_count": 1
@@ -10145,7 +10145,7 @@
         }
       ],
       "homepage": "https://www.nick.com/shows/loud-house",
-      "popularity": 94.8077,
+      "popularity": 88.9326,
       "number_of_seasons": 10,
       "number_of_episodes": 407,
       "first_air_date": "2016-05-02",
@@ -10366,7 +10366,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0021ctf",
-      "popularity": 4.2442,
+      "popularity": 4.1204,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2024-08-19",
@@ -10449,7 +10449,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/professor-t/7a0171",
-      "popularity": 18.8575,
+      "popularity": 17.7838,
       "number_of_seasons": 5,
       "number_of_episodes": 30,
       "first_air_date": "2021-07-18",
@@ -10745,7 +10745,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81014532",
-      "popularity": 17.2472,
+      "popularity": 16.4571,
       "number_of_seasons": 7,
       "number_of_episodes": 77,
       "first_air_date": "2022-04-12",
@@ -10895,7 +10895,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.95,
-      "vote_count": 93,
+      "vote_count": 94,
       "origin_country": [
         "GB"
       ],
@@ -10914,7 +10914,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002q765",
-      "popularity": 9.5654,
+      "popularity": 9.4117,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-02-09",
@@ -11090,7 +11090,7 @@
         }
       ],
       "homepage": "https://simonscat.com/",
-      "popularity": 7.6639,
+      "popularity": 7.27,
       "number_of_seasons": 19,
       "number_of_episodes": 147,
       "first_air_date": "2008-03-04",
@@ -11545,7 +11545,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 21.536,
+      "popularity": 21.1448,
       "number_of_seasons": 14,
       "number_of_episodes": 243,
       "first_air_date": "2013-01-04",
@@ -11897,7 +11897,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/after-the-flood/10a1446",
-      "popularity": 7.2188,
+      "popularity": 6.6614,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-01-10",
@@ -11978,7 +11978,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/piglets/10a4958",
-      "popularity": 4.2467,
+      "popularity": 4.021,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-07-20",
@@ -12102,7 +12102,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1dg08zn0g3zx52hs8npoj5qe3",
-      "popularity": 29.0538,
+      "popularity": 25.927,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2023-06-28",
@@ -12170,7 +12170,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/p0118t80",
-      "popularity": 243.4453,
+      "popularity": 93.0495,
       "number_of_seasons": 15,
       "number_of_episodes": 117,
       "first_air_date": "2012-01-15",
@@ -12409,7 +12409,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/a-thousand-blows/u6avjk5gAMtM",
-      "popularity": 11.5387,
+      "popularity": 10.4826,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-21",
@@ -12487,7 +12487,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/b03pmw4m",
-      "popularity": 67.9018,
+      "popularity": 62.1804,
       "number_of_seasons": 13,
       "number_of_episodes": 140,
       "first_air_date": "2013-01-14",
@@ -12704,7 +12704,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0ff7v49",
-      "popularity": 6.2286,
+      "popularity": 6.4626,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2023-05-05",
@@ -12839,7 +12839,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002hzgb",
-      "popularity": 3.494,
+      "popularity": 3.0869,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-01-07",
@@ -12894,7 +12894,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/b006t1p7",
-      "popularity": 65.0493,
+      "popularity": 58.39,
       "number_of_seasons": 17,
       "number_of_episodes": 254,
       "first_air_date": "2006-03-09",
@@ -13204,7 +13204,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002hzc3",
-      "popularity": 4.299,
+      "popularity": 3.5454,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-01-03",
@@ -13272,7 +13272,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/red-eye/10a4437",
-      "popularity": 18.3012,
+      "popularity": 16.1208,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-04-21",
@@ -13394,7 +13394,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.73,
-      "vote_count": 1453,
+      "vote_count": 1454,
       "origin_country": [
         "GB"
       ],
@@ -13408,7 +13408,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0fty7vj",
-      "popularity": 27.202,
+      "popularity": 24.5354,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2016-02-21",
@@ -13481,7 +13481,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-good-ship-murder",
-      "popularity": 10.351,
+      "popularity": 9.6576,
       "number_of_seasons": 3,
       "number_of_episodes": 23,
       "first_air_date": "2023-10-13",
@@ -13576,7 +13576,7 @@
         }
       ],
       "homepage": "https://www.warnerbros.com/tv/wonderfully-weird-world-gumball",
-      "popularity": 15.8179,
+      "popularity": 14.6814,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2025-10-06",
@@ -13702,7 +13702,7 @@
         }
       ],
       "homepage": "https://www.my5.tv/the-madame-blanc-mysteries/",
-      "popularity": 15.8864,
+      "popularity": 17.8543,
       "number_of_seasons": 5,
       "number_of_episodes": 35,
       "first_air_date": "2021-10-16",
@@ -13902,65 +13902,6 @@
           "douban_link_google": "https://movie.douban.com/subject/37159371/",
           "douban_link_verified": true,
           "douban_rating": "7.0"
-        }
-      ]
-    },
-    {
-      "name": "陆海之战",
-      "original_name": "The War Between the Land and the Sea",
-      "id": 259886,
-      "imdb_id": "tt30645193",
-      "genres": [
-        {
-          "id": 10765,
-          "name": "Sci-Fi & Fantasy"
-        },
-        {
-          "id": 18,
-          "name": "剧情"
-        }
-      ],
-      "type": "Miniseries",
-      "vote_average": 7.6,
-      "vote_count": 210,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 4,
-          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
-          "name": "BBC One",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.bbc.co.uk/programmes/m002dr53",
-      "popularity": 9.967,
-      "number_of_seasons": 1,
-      "number_of_episodes": 5,
-      "first_air_date": "2025-12-07",
-      "last_air_date": "2025-12-21",
-      "in_production": false,
-      "status": "Ended",
-      "adult": false,
-      "poster_path": "/fmlam3xNaZOx9XJTo5SoQctkwOv.jpg",
-      "backdrop_path": "/9OUDNZjZOgJiFTjXfOtUBy90FUH.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "air_date": "2025-12-07",
-          "episode_count": 5,
-          "id": 403731,
-          "name": "迷你剧",
-          "overview": "",
-          "poster_path": "/mleIeTJ6LMmpyVcNEpZ6qIpzRfT.jpg",
-          "season_number": 1,
-          "vote_average": 5.8,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/36715762/",
-          "douban_link_verified": true,
-          "douban_rating": "5.1"
         }
       ]
     }
