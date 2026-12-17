@@ -1,8 +1,20 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T06:06:01+08:00",
+    "last_updated": "2026-12-18T06:08:25+08:00",
     "version": "1.0.0",
     "update_log": [
+      {
+        "time": "2026-12-18T06:08:25+08:00",
+        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
+      },
+      {
+        "time": "2026-12-18T06:08:17+08:00",
+        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
+      },
+      {
+        "time": "2026-12-18T06:07:55+08:00",
+        "summary": "数据更新完成：更新了 728 部正在制作中的剧集信息；添加了 1 部新剧集，搜索范围: 2026-09-12 至 2026-12-31"
+      },
       {
         "time": "2026-12-17T06:06:01+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
@@ -30,24 +42,12 @@
       {
         "time": "2026-12-15T06:04:33+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
-      },
-      {
-        "time": "2026-12-15T06:04:18+08:00",
-        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
-      },
-      {
-        "time": "2026-12-15T06:04:11+08:00",
-        "summary": "数据更新完成：更新了 727 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-12-14T06:04:34+08:00",
-        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
       }
     ],
-    "last_refreshed": "2026-12-17T06:05:43+08:00",
-    "last_fetched": "2026-12-16T06:04:52+08:00",
-    "total_shows": 4140,
-    "total_seasons": 9845,
+    "last_refreshed": "2026-12-18T06:07:48+08:00",
+    "last_fetched": "2026-12-18T06:07:55+08:00",
+    "total_shows": 4141,
+    "total_seasons": 9847,
     "earliest_show_date": "2000-01-01",
     "latest_show_date": "2026-12-15",
     "total_douban_links": 8891,
@@ -106,7 +106,7 @@
         }
       ],
       "homepage": "https://watch.thechosen.tv",
-      "popularity": 94.489,
+      "popularity": 92.4964,
       "number_of_seasons": 7,
       "number_of_episodes": 47,
       "first_air_date": "2019-04-21",
@@ -252,7 +252,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81737397",
-      "popularity": 9.442,
+      "popularity": 9.6721,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2026-05-14",
@@ -307,8 +307,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.23,
-      "vote_count": 2992,
+      "vote_average": 8.2,
+      "vote_count": 2997,
       "origin_country": [
         "US"
       ],
@@ -321,7 +321,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.3yksgc857px0k0rqe5zd4jice",
-      "popularity": 80.1988,
+      "popularity": 76.3672,
       "number_of_seasons": 4,
       "number_of_episodes": 31,
       "first_air_date": "2023-05-04",
@@ -409,7 +409,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.1,
-      "vote_count": 3336,
+      "vote_count": 3337,
       "origin_country": [
         "US"
       ],
@@ -422,7 +422,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0CN4HV16N",
-      "popularity": 42.6348,
+      "popularity": 44.4554,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2024-04-10",
@@ -501,8 +501,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.79,
-      "vote_count": 225,
+      "vote_average": 8.8,
+      "vote_count": 226,
       "origin_country": [
         "US"
       ],
@@ -516,7 +516,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/avatar-seven-havens",
-      "popularity": 20.5222,
+      "popularity": 19.1968,
       "number_of_seasons": 2,
       "number_of_episodes": 26,
       "first_air_date": "2026-10-09",
@@ -580,7 +580,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0GN8NL4Q1",
-      "popularity": 35.1026,
+      "popularity": 35.0323,
       "number_of_seasons": 2,
       "number_of_episodes": 9,
       "first_air_date": "2026-05-13",
@@ -649,7 +649,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/2b4b8988-50c9-4097-bf93-bc34a99a5b4f",
-      "popularity": 26.7356,
+      "popularity": 26.7081,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2025-01-26",
@@ -715,7 +715,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.68,
+      "vote_average": 7.7,
       "vote_count": 989,
       "origin_country": [
         "US"
@@ -729,7 +729,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.25tn3v8ku4b39tr6ccgb8nl6m",
-      "popularity": 41.2868,
+      "popularity": 41.8688,
       "number_of_seasons": 5,
       "number_of_episodes": 50,
       "first_air_date": "2019-11-01",
@@ -826,8 +826,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.8,
-      "vote_count": 471,
+      "vote_average": 7.78,
+      "vote_count": 474,
       "origin_country": [
         "US"
       ],
@@ -840,7 +840,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.7518algxc4lsoobtsx30dqb52",
-      "popularity": 17.5331,
+      "popularity": 18.784,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-03-25",
@@ -914,7 +914,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/gp/video/detail/B0F5MLKWX5",
-      "popularity": 11.3561,
+      "popularity": 12.1627,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-11-19",
@@ -982,7 +982,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0F58T7KW7",
-      "popularity": 11.7293,
+      "popularity": 12.3778,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2025-07-09",
@@ -1043,8 +1043,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.0,
-      "vote_count": 955,
+      "vote_average": 7.99,
+      "vote_count": 956,
       "origin_country": [
         "US"
       ],
@@ -1058,7 +1058,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/the-walking-dead-daryl-dixon--1060742",
-      "popularity": 23.526,
+      "popularity": 23.423,
       "number_of_seasons": 4,
       "number_of_episodes": 20,
       "first_air_date": "2023-09-10",
@@ -1147,7 +1147,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.4,
-      "vote_count": 1340,
+      "vote_count": 1342,
       "origin_country": [
         "US"
       ],
@@ -1161,7 +1161,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/a-knight-of-the-seven-kingdoms",
-      "popularity": 29.6296,
+      "popularity": 29.5563,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2026-01-18",
@@ -1215,8 +1215,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.82,
-      "vote_count": 746,
+      "vote_average": 7.81,
+      "vote_count": 748,
       "origin_country": [
         "US"
       ],
@@ -1229,7 +1229,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.5hnqrhwtzt3esr7rb1wq2ppvn",
-      "popularity": 16.8952,
+      "popularity": 18.5188,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-06-11",
@@ -1292,7 +1292,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0DJ1YBFMM",
-      "popularity": 12.2906,
+      "popularity": 12.5982,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-05-15",
@@ -1353,8 +1353,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.62,
-      "vote_count": 6210,
+      "vote_average": 8.6,
+      "vote_count": 6211,
       "origin_country": [
         "US"
       ],
@@ -1367,7 +1367,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B08WJP55PR",
-      "popularity": 53.0336,
+      "popularity": 55.4687,
       "number_of_seasons": 5,
       "number_of_episodes": 40,
       "first_air_date": "2021-03-25",
@@ -1450,6 +1450,114 @@
       ]
     },
     {
+      "name": "林肯律师",
+      "original_name": "The Lincoln Lawyer",
+      "id": 116799,
+      "imdb_id": "tt13833978",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 80,
+          "name": "犯罪"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.7,
+      "vote_count": 606,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 213,
+          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+          "name": "Netflix"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/81303831",
+      "popularity": 39.7506,
+      "number_of_seasons": 5,
+      "number_of_episodes": 40,
+      "first_air_date": "2022-05-13",
+      "last_air_date": "2026-02-05",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/pq7Cx3HzSB1f64Zm3rLHZgZAxmT.jpg",
+      "backdrop_path": "/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 176809,
+          "air_date": "2022-05-12",
+          "episode_count": 10,
+          "vote_average": 7.2,
+          "poster_path": "/4jSaIqEU8CPBBNn4iVCK6wzPjSx.jpg",
+          "douban_rating": "8.1",
+          "douban_link_google": "https://m.douban.com/movie/subject/34444385/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 344148,
+          "air_date": "2023-07-06",
+          "episode_count": 10,
+          "vote_average": 7.1,
+          "poster_path": "/9TaupczRcEkOaYbsiQuLg3kXPLq.jpg",
+          "douban_rating": "7.7",
+          "douban_link_google": "https://m.douban.com/movie/subject/35932237/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 3 季",
+          "season_number": 3,
+          "id": 354873,
+          "air_date": "2024-10-17",
+          "episode_count": 10,
+          "vote_average": 7.4,
+          "poster_path": "/usO2yEaxF7XzqNQly91Bk9NCA9X.jpg",
+          "douban_rating": "8.5",
+          "douban_link_google": "https://m.douban.com/movie/subject/36537419/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "air_date": "2025-10-16",
+          "episode_count": 1,
+          "id": 474694,
+          "name": "第 4 季",
+          "overview": "",
+          "poster_path": "/fFAWn02ieRC7PhN3R4rrHcnM7mJ.jpg",
+          "season_number": 4,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/36989776/",
+          "douban_link_verified": true,
+          "douban_rating": "8.0",
+          "last_douban_rating_fetch": "2026-11-30T13:49:24+08:00"
+        },
+        {
+          "air_date": "2027-02-11",
+          "episode_count": 10,
+          "id": 565054,
+          "name": "第 5 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 5,
+          "vote_average": 0.0
+        }
+      ]
+    },
+    {
       "name": "黑暗之风",
       "original_name": "Dark Winds",
       "id": 128904,
@@ -1469,8 +1577,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.47,
-      "vote_count": 230,
+      "vote_average": 7.48,
+      "vote_count": 231,
       "origin_country": [
         "US"
       ],
@@ -1484,7 +1592,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/dark-winds--1053387",
-      "popularity": 21.8343,
+      "popularity": 21.8673,
       "number_of_seasons": 5,
       "number_of_episodes": 36,
       "first_air_date": "2022-06-12",
@@ -1590,7 +1698,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/i-love-la",
-      "popularity": 8.5215,
+      "popularity": 8.8972,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2025-11-02",
@@ -1666,7 +1774,7 @@
         }
       ],
       "homepage": "https://www.fox.com/murder-in-a-small-town",
-      "popularity": 20.2019,
+      "popularity": 20.4833,
       "number_of_seasons": 3,
       "number_of_episodes": 19,
       "first_air_date": "2024-09-24",
@@ -1750,7 +1858,7 @@
         }
       ],
       "homepage": "https://www.fox.com/detail/series/SER262496WWGI/memory-of-a-killer",
-      "popularity": 14.7511,
+      "popularity": 14.8488,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-01-25",
@@ -1826,7 +1934,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81009946",
-      "popularity": 20.4834,
+      "popularity": 19.0149,
       "number_of_seasons": 15,
       "number_of_episodes": 91,
       "first_air_date": "2021-01-05",
@@ -2051,6 +2159,72 @@
       ]
     },
     {
+      "name": "放飞吧伯特",
+      "original_name": "Free Bert",
+      "id": 307534,
+      "imdb_id": "tt37449205",
+      "genres": [
+        {
+          "id": 35,
+          "name": "喜剧"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.44,
+      "vote_count": 32,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 213,
+          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+          "name": "Netflix"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/81696123",
+      "popularity": 5.4789,
+      "number_of_seasons": 2,
+      "number_of_episodes": 6,
+      "first_air_date": "2026-01-22",
+      "last_air_date": "2026-01-22",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
+      "backdrop_path": "/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "air_date": "2026-01-22",
+          "episode_count": 6,
+          "id": 488060,
+          "name": "第 1 季",
+          "overview": "",
+          "poster_path": "/hzENDSDp5QxqArnnuxL6YTJVzu6.jpg",
+          "season_number": 1,
+          "vote_average": 7.6,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37409031/",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-13T06:19:15+08:00"
+        },
+        {
+          "air_date": "2027-01-28",
+          "episode_count": 0,
+          "id": 536538,
+          "name": "第 2 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 2,
+          "vote_average": 0.0,
+          "douban_search_count": 1
+        }
+      ]
+    },
+    {
       "name": "常见副作用",
       "original_name": "Common Side Effects",
       "id": 228878,
@@ -2074,8 +2248,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.5,
-      "vote_count": 381,
+      "vote_average": 8.47,
+      "vote_count": 382,
       "origin_country": [
         "US"
       ],
@@ -2089,7 +2263,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/common-side-effects",
-      "popularity": 13.5671,
+      "popularity": 13.2945,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2025-02-02",
@@ -2145,8 +2319,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.86,
-      "vote_count": 179,
+      "vote_average": 6.83,
+      "vote_count": 180,
       "origin_country": [
         "US"
       ],
@@ -2160,7 +2334,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/matlock/",
-      "popularity": 28.0042,
+      "popularity": 29.3045,
       "number_of_seasons": 3,
       "number_of_episodes": 36,
       "first_air_date": "2024-09-22",
@@ -2241,7 +2415,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81025696",
-      "popularity": 30.3026,
+      "popularity": 30.4052,
       "number_of_seasons": 4,
       "number_of_episodes": 40,
       "first_air_date": "2021-02-24",
@@ -2341,7 +2515,7 @@
         }
       ],
       "homepage": "https://www.bet.plus/shows/the-ms-pat-show",
-      "popularity": 8.6697,
+      "popularity": 8.5438,
       "number_of_seasons": 6,
       "number_of_episodes": 46,
       "first_air_date": "2021-08-12",
@@ -2464,7 +2638,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81144203",
-      "popularity": 49.2882,
+      "popularity": 40.2354,
       "number_of_seasons": 2,
       "number_of_episodes": 14,
       "first_air_date": "2023-11-03",
@@ -2540,8 +2714,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.38,
-      "vote_count": 1388,
+      "vote_average": 7.37,
+      "vote_count": 1391,
       "origin_country": [
         "US"
       ],
@@ -2554,7 +2728,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/ahsoka/pdpjs2TO4zJ4",
-      "popularity": 17.4164,
+      "popularity": 17.9501,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2023-08-22",
@@ -2606,8 +2780,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.8,
-      "vote_count": 36,
+      "vote_average": 5.82,
+      "vote_count": 37,
       "origin_country": [
         "US"
       ],
@@ -2620,7 +2794,7 @@
         }
       ],
       "homepage": "https://www.britbox.com/us/show/Lynley_157834",
-      "popularity": 5.1079,
+      "popularity": 5.0005,
       "number_of_seasons": 2,
       "number_of_episodes": 4,
       "first_air_date": "2025-09-04",
@@ -2689,7 +2863,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.4651,
+      "popularity": 4.6409,
       "number_of_seasons": 2,
       "number_of_episodes": 6,
       "first_air_date": "2025-08-11",
@@ -2758,7 +2932,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/mayor-of-kingstown/",
-      "popularity": 46.9964,
+      "popularity": 50.0677,
       "number_of_seasons": 5,
       "number_of_episodes": 48,
       "first_air_date": "2021-11-14",
@@ -2860,7 +3034,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.5,
-      "vote_count": 1802,
+      "vote_count": 1803,
       "origin_country": [
         "US"
       ],
@@ -2873,7 +3047,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81024821",
-      "popularity": 25.1751,
+      "popularity": 25.2806,
       "number_of_seasons": 2,
       "number_of_episodes": 14,
       "first_air_date": "2024-03-21",
@@ -2932,7 +3106,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.76,
-      "vote_count": 320,
+      "vote_count": 321,
       "origin_country": [
         "US"
       ],
@@ -2945,7 +3119,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
-      "popularity": 19.8533,
+      "popularity": 19.6469,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-01-29",
@@ -2983,6 +3157,136 @@
       ]
     },
     {
+      "name": "Q版宇宙",
+      "original_name": "Chibiverse",
+      "id": 205683,
+      "imdb_id": "tt21248600",
+      "genres": [
+        {
+          "id": 35,
+          "name": "喜剧"
+        },
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 10751,
+          "name": "家庭"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi & Fantasy"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 6.7,
+      "vote_count": 11,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 44,
+          "logo_path": "/nKM9EnV7jTpt3MKRbhBusJ03lAY.png",
+          "name": "Disney XD",
+          "origin_country": "US"
+        },
+        {
+          "id": 54,
+          "logo_path": "/9AxUB1RdRnm0r5ki8Thb69Jo9Ma.png",
+          "name": "Disney Channel",
+          "origin_country": "US"
+        }
+      ],
+      "homepage": "https://disneynow.com/shows/chibiverse",
+      "popularity": 11.1904,
+      "number_of_seasons": 5,
+      "number_of_episodes": 32,
+      "first_air_date": "2022-07-30",
+      "last_air_date": "2026-08-08",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/n7yxY2PuaoqGURpQEApaCfclE6s.jpg",
+      "backdrop_path": "/s6BO9QBSJE2lMcUPjVJmyJeRxSY.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 300266,
+          "air_date": "2022-07-30",
+          "episode_count": 4,
+          "vote_average": 0.0,
+          "poster_path": "/t1NyoQgzl5drilHzTR0g7fHSm66.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37311293/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 339629,
+          "air_date": "2023-09-23",
+          "episode_count": 3,
+          "vote_average": 0.0,
+          "poster_path": null,
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37311294/",
+          "overview": "",
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 3 季",
+          "season_number": 3,
+          "id": 444302,
+          "air_date": "2025-01-18",
+          "episode_count": 12,
+          "vote_average": 0.0,
+          "poster_path": null,
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37311295/",
+          "overview": "",
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-12-16T06:35:42+08:00"
+        },
+        {
+          "air_date": "2026-05-09",
+          "episode_count": 3,
+          "id": 509773,
+          "name": "第 4 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 4,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38439175/",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-16T06:35:49+08:00"
+        },
+        {
+          "air_date": "2027-01-09",
+          "episode_count": 0,
+          "id": 564701,
+          "name": "第 5 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 5,
+          "vote_average": 0.0,
+          "douban_search_count": 1
+        }
+      ]
+    },
+    {
       "name": "匹兹堡医护前线",
       "original_name": "The Pitt",
       "id": 250307,
@@ -2995,7 +3299,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.71,
-      "vote_count": 1125,
+      "vote_count": 1127,
       "origin_country": [
         "US"
       ],
@@ -3013,9 +3317,9 @@
         }
       ],
       "homepage": "https://www.hbomax.com/shows/pitt-2024/e6e7bad9-d48d-4434-b334-7c651ffc4bdf",
-      "popularity": 59.7625,
+      "popularity": 62.1472,
       "number_of_seasons": 3,
-      "number_of_episodes": 40,
+      "number_of_episodes": 45,
       "first_air_date": "2025-01-09",
       "last_air_date": "2026-04-16",
       "in_production": true,
@@ -3163,7 +3467,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/tna-impact--1073900",
-      "popularity": 39.7761,
+      "popularity": 39.4796,
       "number_of_seasons": 24,
       "number_of_episodes": 1178,
       "first_air_date": "2004-06-04",
@@ -3559,7 +3863,7 @@
         }
       ],
       "homepage": "https://abc.com/show/0b64a2a5-a111-450a-a3c3-b0f8e69a2124",
-      "popularity": 13.2748,
+      "popularity": 13.3173,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2025-01-08",
@@ -3630,8 +3934,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.2,
-      "vote_count": 740,
+      "vote_average": 8.24,
+      "vote_count": 741,
       "origin_country": [
         "US"
       ],
@@ -3645,7 +3949,7 @@
         }
       ],
       "homepage": "https://abc.com/show/a9a37c58-9d88-452f-9ac6-0a95e5a4176e",
-      "popularity": 42.9016,
+      "popularity": 48.9432,
       "number_of_seasons": 3,
       "number_of_episodes": 40,
       "first_air_date": "2024-09-17",
@@ -3731,7 +4035,7 @@
         }
       ],
       "homepage": "https://abc.com/shows/will-trent",
-      "popularity": 65.8919,
+      "popularity": 65.8868,
       "number_of_seasons": 5,
       "number_of_episodes": 60,
       "first_air_date": "2023-01-03",
@@ -3879,7 +4183,7 @@
         }
       ],
       "homepage": "https://www.cwtv.com/shows/wwe-nxt",
-      "popularity": 112.8592,
+      "popularity": 110.079,
       "number_of_seasons": 21,
       "number_of_episodes": 909,
       "first_air_date": "2010-02-23",
@@ -4229,7 +4533,7 @@
         }
       ],
       "homepage": "http://www.hallmarkchannel.com/when-calls-the-heart",
-      "popularity": 53.7806,
+      "popularity": 53.7597,
       "number_of_seasons": 14,
       "number_of_episodes": 149,
       "first_air_date": "2014-01-11",
@@ -4453,7 +4757,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.53,
-      "vote_count": 3676,
+      "vote_count": 3677,
       "origin_country": [
         "US"
       ],
@@ -4467,7 +4771,7 @@
         }
       ],
       "homepage": "https://abc.com/show/ada4e644-ce0b-4590-9dac-b04ce0a446e8",
-      "popularity": 190.8815,
+      "popularity": 197.3237,
       "number_of_seasons": 9,
       "number_of_episodes": 145,
       "first_air_date": "2018-10-16",
@@ -4631,7 +4935,7 @@
         }
       ],
       "homepage": "https://www.tntdrama.com/shows/all-elite-wrestling-collision",
-      "popularity": 39.7812,
+      "popularity": 39.8295,
       "number_of_seasons": 5,
       "number_of_episodes": 196,
       "first_air_date": "2023-06-17",
@@ -4757,7 +5061,7 @@
         }
       ],
       "homepage": "https://www.tbs.com/allelitewrestling",
-      "popularity": 105.7045,
+      "popularity": 105.753,
       "number_of_seasons": 9,
       "number_of_episodes": 384,
       "first_air_date": "2019-10-02",
@@ -4930,7 +5234,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/mayfair-witches--1059404",
-      "popularity": 18.0687,
+      "popularity": 19.0366,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2023-01-08",
@@ -5014,7 +5318,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81037371",
-      "popularity": 40.3915,
+      "popularity": 40.8127,
       "number_of_seasons": 6,
       "number_of_episodes": 60,
       "first_air_date": "2020-10-02",
@@ -5237,7 +5541,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/garfield/",
-      "popularity": 15.8533,
+      "popularity": 14.3079,
       "number_of_seasons": 1,
       "number_of_episodes": 17,
       "first_air_date": "2026-12-11",
@@ -5363,7 +5667,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 12.7676,
+      "popularity": 11.4502,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-12-10",
@@ -5429,7 +5733,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/lil-kev",
-      "popularity": 5.0947,
+      "popularity": 4.6151,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-03-06",
@@ -5489,8 +5793,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.4,
-      "vote_count": 2385,
+      "vote_average": 8.39,
+      "vote_count": 2388,
       "origin_country": [
         "US"
       ],
@@ -5504,7 +5808,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/only-murders-in-the-building-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
-      "popularity": 174.7974,
+      "popularity": 209.881,
       "number_of_seasons": 6,
       "number_of_episodes": 60,
       "first_air_date": "2021-08-31",
@@ -5626,7 +5930,7 @@
         }
       ],
       "homepage": "https://acorn.tv/artdetectives",
-      "popularity": 13.0602,
+      "popularity": 12.1132,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2025-06-09",
@@ -5695,7 +5999,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/its-florida-man",
-      "popularity": 16.134,
+      "popularity": 16.1653,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-10-18",
@@ -5760,8 +6064,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.53,
-      "vote_count": 261,
+      "vote_average": 7.52,
+      "vote_count": 263,
       "origin_country": [
         "US"
       ],
@@ -5775,7 +6079,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/p-valley/46156",
-      "popularity": 29.3269,
+      "popularity": 28.1373,
       "number_of_seasons": 3,
       "number_of_episodes": 27,
       "first_air_date": "2020-07-12",
@@ -5854,8 +6158,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.1,
-      "vote_count": 82,
+      "vote_average": 6.12,
+      "vote_count": 83,
       "origin_country": [
         "GB",
         "US"
@@ -5869,7 +6173,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81696435",
-      "popularity": 36.6311,
+      "popularity": 34.2373,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2026-12-01",
@@ -5914,8 +6218,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.2,
-      "vote_count": 254,
+      "vote_average": 7.18,
+      "vote_count": 255,
       "origin_country": [
         "US"
       ],
@@ -5928,7 +6232,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2qoep59s6qukjonprttysfs8x",
-      "popularity": 76.8694,
+      "popularity": 101.9412,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2024-08-13",
@@ -6005,7 +6309,7 @@
         }
       ],
       "homepage": "https://www.max.com/show/452d85bb-bb46-4f16-bc58-26e5391d200d",
-      "popularity": 32.0069,
+      "popularity": 32.3554,
       "number_of_seasons": 4,
       "number_of_episodes": 111,
       "first_air_date": "2022-10-15",
@@ -6153,7 +6457,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/stream-tv/dig",
-      "popularity": 17.9565,
+      "popularity": 16.993,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-11-23",
@@ -6207,7 +6511,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.28,
-      "vote_count": 914,
+      "vote_count": 918,
       "origin_country": [
         "US"
       ],
@@ -6226,7 +6530,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4",
-      "popularity": 85.7964,
+      "popularity": 81.5063,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2023-12-19",
@@ -6299,7 +6603,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.4,
-      "vote_count": 1100,
+      "vote_count": 1101,
       "origin_country": [
         "US"
       ],
@@ -6319,7 +6623,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/yellowjackets/",
-      "popularity": 68.5677,
+      "popularity": 67.2908,
       "number_of_seasons": 4,
       "number_of_episodes": 39,
       "first_air_date": "2021-11-14",
@@ -6479,7 +6783,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2xeasogpeiwbaegczytrdg1uh",
-      "popularity": 36.0653,
+      "popularity": 33.5066,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-11-12",
@@ -6584,7 +6888,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.22,
-      "vote_count": 4238,
+      "vote_count": 4240,
       "origin_country": [
         "US"
       ],
@@ -6597,7 +6901,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B09QHC2LZM",
-      "popularity": 123.8246,
+      "popularity": 120.0898,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2022-09-01",
@@ -6675,8 +6979,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.03,
-      "vote_count": 240,
+      "vote_average": 8.0,
+      "vote_count": 243,
       "origin_country": [
         "US"
       ],
@@ -6689,7 +6993,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81983578",
-      "popularity": 66.0185,
+      "popularity": 63.6901,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-11-11",
@@ -6734,7 +7038,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.49,
-      "vote_count": 236,
+      "vote_count": 238,
       "origin_country": [
         "US"
       ],
@@ -6748,7 +7052,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/the-institute",
-      "popularity": 21.1526,
+      "popularity": 20.6633,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-07-13",
@@ -6827,7 +7131,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/alls-fair-65e808bd-2703-452d-bf62-d941d9d799fd",
-      "popularity": 16.8962,
+      "popularity": 15.694,
       "number_of_seasons": 2,
       "number_of_episodes": 17,
       "first_air_date": "2025-11-04",
@@ -6942,8 +7246,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.4,
-      "vote_count": 159,
+      "vote_average": 7.38,
+      "vote_count": 160,
       "origin_country": [
         "US"
       ],
@@ -6956,7 +7260,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-      "popularity": 35.9563,
+      "popularity": 45.1384,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-06-03",
@@ -7033,7 +7337,7 @@
         }
       ],
       "homepage": "https://www.angel.com/watch/homestead-series",
-      "popularity": 8.5991,
+      "popularity": 9.5642,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-12-22",
@@ -7160,7 +7464,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/st-denis-medical",
-      "popularity": 20.9647,
+      "popularity": 21.1715,
       "number_of_seasons": 3,
       "number_of_episodes": 44,
       "first_air_date": "2024-11-12",
@@ -7251,7 +7555,7 @@
         }
       ],
       "homepage": "https://tuttletwins.com/",
-      "popularity": 9.5073,
+      "popularity": 8.0362,
       "number_of_seasons": 5,
       "number_of_episodes": 44,
       "first_air_date": "2021-10-13",
@@ -7361,7 +7665,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/the-fall-and-rise-of-reggie-dinkins",
-      "popularity": 11.9467,
+      "popularity": 11.1544,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2026-01-18",
@@ -7433,7 +7737,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/82182322",
-      "popularity": 1.2585,
+      "popularity": 1.4463,
       "number_of_seasons": 2,
       "number_of_episodes": 4,
       "first_air_date": "2026-03-06",
@@ -7496,7 +7800,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/the-gilded-age",
-      "popularity": 94.2493,
+      "popularity": 92.5829,
       "number_of_seasons": 5,
       "number_of_episodes": 33,
       "first_air_date": "2022-01-24",
@@ -7598,7 +7902,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.07,
-      "vote_count": 6350,
+      "vote_count": 6351,
       "origin_country": [
         "US"
       ],
@@ -7612,7 +7916,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/american-horror-story",
-      "popularity": 112.7703,
+      "popularity": 126.1715,
       "number_of_seasons": 13,
       "number_of_episodes": 145,
       "first_air_date": "2011-10-05",
@@ -7799,6 +8103,70 @@
       ]
     },
     {
+      "name": "Calling All Villains",
+      "original_name": "Calling All Villains",
+      "id": 340659,
+      "imdb_id": "tt43714804",
+      "genres": [
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 35,
+          "name": "喜剧"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi & Fantasy"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 8.2,
+      "vote_count": 5,
+      "origin_country": [
+        "AU",
+        "US"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 247,
+          "logo_path": "/i9YpTodhXMOAYo0TZrP0UrHeunc.png",
+          "name": "YouTube"
+        }
+      ],
+      "homepage": "",
+      "popularity": 1.4245,
+      "number_of_seasons": 1,
+      "number_of_episodes": 1,
+      "first_air_date": "2026-10-31",
+      "last_air_date": "2026-10-31",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/gNsrQJ1LX6F4bIJuGzoPSwS6uzv.jpg",
+      "backdrop_path": "/8eS4h6ZaZkxANtcUGYc6aQgyBdV.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "air_date": "2026-10-31",
+          "episode_count": 1,
+          "id": 554595,
+          "name": "第 1 季",
+          "overview": "",
+          "poster_path": "/ckHxqdgPXZsFtqENMbMzPRvsuQX.jpg",
+          "season_number": 1,
+          "vote_average": 8.3,
+          "douban_search_count": 1
+        }
+      ]
+    },
+    {
       "name": "嗜血法医：杀魔复生",
       "original_name": "Dexter: Resurrection",
       "id": 259909,
@@ -7819,7 +8187,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.55,
-      "vote_count": 823,
+      "vote_count": 824,
       "origin_country": [
         "US"
       ],
@@ -7833,7 +8201,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/dexter-resurrection/",
-      "popularity": 92.4623,
+      "popularity": 89.2821,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-07-13",
@@ -7891,8 +8259,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.1,
-      "vote_count": 531,
+      "vote_average": 8.12,
+      "vote_count": 532,
       "origin_country": [
         "US"
       ],
@@ -7906,7 +8274,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/ghosts/",
-      "popularity": 69.534,
+      "popularity": 71.1678,
       "number_of_seasons": 6,
       "number_of_episodes": 101,
       "first_air_date": "2021-10-07",
@@ -8021,8 +8389,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.61,
-      "vote_count": 92,
+      "vote_average": 7.57,
+      "vote_count": 93,
       "origin_country": [
         "US"
       ],
@@ -8035,7 +8403,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
-      "popularity": 49.5035,
+      "popularity": 48.1448,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-10-29",
@@ -8103,7 +8471,7 @@
         }
       ],
       "homepage": "https://watch.passionflix.com/watch/23217f3d-070f-40f8-b95f-00f0cab97492",
-      "popularity": 0.0947,
+      "popularity": 0.088,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2025-06-05",
@@ -8172,8 +8540,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.6,
-      "vote_count": 23,
+      "vote_average": 7.54,
+      "vote_count": 24,
       "origin_country": [
         "US"
       ],
@@ -8186,7 +8554,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/82193667",
-      "popularity": 4.8678,
+      "popularity": 4.5595,
       "number_of_seasons": 1,
       "number_of_episodes": 14,
       "first_air_date": "2026-10-26",
@@ -8242,7 +8610,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/happys-place",
-      "popularity": 11.3826,
+      "popularity": 11.7299,
       "number_of_seasons": 3,
       "number_of_episodes": 42,
       "first_air_date": "2024-10-18",
@@ -8327,7 +8695,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/newlyweds",
-      "popularity": 7.7233,
+      "popularity": 7.2496,
       "number_of_seasons": 1,
       "number_of_episodes": 13,
       "first_air_date": "2026-10-23",
@@ -8386,7 +8754,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81591296",
-      "popularity": 21.4976,
+      "popularity": 21.6815,
       "number_of_seasons": 3,
       "number_of_episodes": 30,
       "first_air_date": "2024-09-26",
@@ -8476,7 +8844,7 @@
         }
       ],
       "homepage": "https://www.wingfeathersaga.com/",
-      "popularity": 7.429,
+      "popularity": 7.6293,
       "number_of_seasons": 4,
       "number_of_episodes": 26,
       "first_air_date": "2022-12-02",
@@ -8569,7 +8937,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.99,
+      "vote_average": 7.98,
       "vote_count": 1373,
       "origin_country": [
         "US"
@@ -8583,7 +8951,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B09HZ4BV5X",
-      "popularity": 48.2726,
+      "popularity": 49.8086,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2022-06-30",
@@ -8659,7 +9027,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/phony-2840c159-ed3f-4aa2-954e-7bedf79efa45",
-      "popularity": 10.4769,
+      "popularity": 9.0906,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-20",
@@ -8723,7 +9091,7 @@
         }
       ],
       "homepage": "https://www.pbs.org/wgbh/masterpiece/shows/maigret/",
-      "popularity": 6.8346,
+      "popularity": 6.5912,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-10-05",
@@ -8782,7 +9150,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.78,
+      "vote_average": 7.8,
       "vote_count": 71,
       "origin_country": [
         "US"
@@ -8797,11 +9165,11 @@
         }
       ],
       "homepage": "https://www.usanetwork.com/series/the-rainmaker-1755512388051",
-      "popularity": 38.4188,
+      "popularity": 37.3617,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-08-15",
-      "last_air_date": "2026-12-04",
+      "last_air_date": "2026-12-11",
       "in_production": true,
       "status": "Returning Series",
       "adult": false,
@@ -8882,7 +9250,7 @@
         }
       ],
       "homepage": "https://abc.com/shows/911",
-      "popularity": 95.7062,
+      "popularity": 102.3153,
       "number_of_seasons": 10,
       "number_of_episodes": 150,
       "first_air_date": "2018-01-03",
@@ -9052,7 +9420,7 @@
         }
       ],
       "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-      "popularity": 247.1082,
+      "popularity": 244.0645,
       "number_of_seasons": 23,
       "number_of_episodes": 467,
       "first_air_date": "2005-03-27",
@@ -9380,8 +9748,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.66,
-      "vote_count": 563,
+      "vote_average": 7.67,
+      "vote_count": 564,
       "origin_country": [
         "US"
       ],
@@ -9394,7 +9762,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81288983",
-      "popularity": 45.4074,
+      "popularity": 45.7741,
       "number_of_seasons": 4,
       "number_of_episodes": 30,
       "first_air_date": "2023-04-20",
@@ -9493,7 +9861,7 @@
         }
       ],
       "homepage": "https://abc.com/show/44708d60-70c7-4afc-96ad-90bd698246be",
-      "popularity": 20.1016,
+      "popularity": 20.7407,
       "number_of_seasons": 2,
       "number_of_episodes": 26,
       "first_air_date": "2025-10-09",
@@ -9552,8 +9920,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.44,
-      "vote_count": 427,
+      "vote_average": 8.45,
+      "vote_count": 429,
       "origin_country": [
         "US"
       ],
@@ -9567,7 +9935,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/watch-online/tv/crystal-lake/4833097449942740112",
-      "popularity": 18.5236,
+      "popularity": 17.0128,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-15",
@@ -9643,7 +10011,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/82077926",
-      "popularity": 8.555,
+      "popularity": 7.9907,
       "number_of_seasons": 1,
       "number_of_episodes": 12,
       "first_air_date": "2026-10-15",
@@ -9709,7 +10077,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/mike-judges-beavis-and-butt-head/",
-      "popularity": 27.0035,
+      "popularity": 27.4062,
       "number_of_seasons": 4,
       "number_of_episodes": 93,
       "first_air_date": "2022-08-04",
@@ -9796,8 +10164,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.0,
-      "vote_count": 89,
+      "vote_average": 6.98,
+      "vote_count": 90,
       "origin_country": [
         "US"
       ],
@@ -9811,7 +10179,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/the-lowdown",
-      "popularity": 18.8739,
+      "popularity": 18.9562,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-09-23",
@@ -9955,7 +10323,7 @@
         }
       ],
       "homepage": "https://www.nickjr.com/shows/rubble-crew",
-      "popularity": 31.385,
+      "popularity": 29.3043,
       "number_of_seasons": 6,
       "number_of_episodes": 163,
       "first_air_date": "2023-02-03",
@@ -10060,7 +10428,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.64,
+      "vote_average": 6.71,
       "vote_count": 58,
       "origin_country": [
         "US"
@@ -10075,7 +10443,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/treasure-island",
-      "popularity": 7.6949,
+      "popularity": 7.842,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-10-11",
@@ -10135,7 +10503,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/fire-country",
-      "popularity": 45.3267,
+      "popularity": 45.7945,
       "number_of_seasons": 5,
       "number_of_episodes": 85,
       "first_air_date": "2022-10-07",
@@ -10250,7 +10618,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/sheriff-country",
-      "popularity": 25.1252,
+      "popularity": 24.4311,
       "number_of_seasons": 2,
       "number_of_episodes": 29,
       "first_air_date": "2025-10-17",
@@ -10325,7 +10693,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/boston-blue",
-      "popularity": 21.2585,
+      "popularity": 19.7788,
       "number_of_seasons": 2,
       "number_of_episodes": 29,
       "first_air_date": "2025-10-17",
@@ -10407,7 +10775,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81674500",
-      "popularity": 13.8594,
+      "popularity": 13.7722,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2025-09-19",
@@ -10461,8 +10829,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.0,
-      "vote_count": 298,
+      "vote_average": 8.01,
+      "vote_count": 299,
       "origin_country": [
         "US"
       ],
@@ -10476,7 +10844,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/georgie-and-mandys-first-marriage",
-      "popularity": 33.8877,
+      "popularity": 33.3975,
       "number_of_seasons": 3,
       "number_of_episodes": 55,
       "first_air_date": "2024-10-17",
@@ -10563,7 +10931,7 @@
         }
       ],
       "homepage": "https://cbs.com/shows/elsbeth",
-      "popularity": 54.114,
+      "popularity": 56.1493,
       "number_of_seasons": 4,
       "number_of_episodes": 59,
       "first_air_date": "2024-02-29",
@@ -10659,7 +11027,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/cupertino",
-      "popularity": 17.8224,
+      "popularity": 17.7061,
       "number_of_seasons": 1,
       "number_of_episodes": 11,
       "first_air_date": "2026-10-08",
@@ -10718,7 +11086,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 12.1375,
+      "popularity": 11.9033,
       "number_of_seasons": 1,
       "number_of_episodes": 15,
       "first_air_date": "2026-10-08",
@@ -10781,7 +11149,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/82705687",
-      "popularity": 4.4611,
+      "popularity": 4.479,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2026-03-19",
@@ -10852,7 +11220,7 @@
         }
       ],
       "homepage": "https://abc.com/shows/abbott-elementary",
-      "popularity": 58.7573,
+      "popularity": 59.5855,
       "number_of_seasons": 6,
       "number_of_episodes": 101,
       "first_air_date": "2021-12-07",
@@ -10974,7 +11342,7 @@
         }
       ],
       "homepage": "http://www.nbc.com/chicago-med",
-      "popularity": 107.6088,
+      "popularity": 112.7316,
       "number_of_seasons": 12,
       "number_of_episodes": 229,
       "first_air_date": "2015-11-17",
@@ -11182,7 +11550,7 @@
         }
       ],
       "homepage": "http://www.nbc.com/chicago-pd",
-      "popularity": 115.2196,
+      "popularity": 117.2746,
       "number_of_seasons": 14,
       "number_of_episodes": 274,
       "first_air_date": "2014-01-08",
@@ -11410,7 +11778,7 @@
         }
       ],
       "homepage": "http://www.nbc.com/chicago-fire",
-      "popularity": 143.041,
+      "popularity": 143.8953,
       "number_of_seasons": 15,
       "number_of_episodes": 305,
       "first_air_date": "2012-10-10",
@@ -11645,7 +12013,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.2,
-      "vote_count": 670,
+      "vote_count": 672,
       "origin_country": [
         "CA",
         "US"
@@ -11659,7 +12027,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0H8R9DQHS",
-      "popularity": 19.5189,
+      "popularity": 19.9121,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-07",
@@ -11735,7 +12103,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/ncis-origins/",
-      "popularity": 31.4297,
+      "popularity": 30.2449,
       "number_of_seasons": 3,
       "number_of_episodes": 46,
       "first_air_date": "2024-10-14",
@@ -11812,7 +12180,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.6,
-      "vote_count": 2642,
+      "vote_count": 2643,
       "origin_country": [
         "US"
       ],
@@ -11826,7 +12194,7 @@
         }
       ],
       "homepage": "http://www.cbs.com/shows/ncis/",
-      "popularity": 468.7888,
+      "popularity": 417.4169,
       "number_of_seasons": 24,
       "number_of_episodes": 527,
       "first_air_date": "2003-09-23",
@@ -12190,7 +12558,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/reasonable-doubt-226c1cc5-ecc9-4d26-83a6-40131a93ed19",
-      "popularity": 25.0839,
+      "popularity": 24.4595,
       "number_of_seasons": 4,
       "number_of_episodes": 39,
       "first_air_date": "2022-09-27",
@@ -12312,7 +12680,7 @@
         }
       ],
       "homepage": "https://disneynow.com/shows/phineas-and-ferb",
-      "popularity": 162.7047,
+      "popularity": 124.9813,
       "number_of_seasons": 6,
       "number_of_episodes": 264,
       "first_air_date": "2007-08-17",
@@ -12513,7 +12881,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/ncis-new-york",
-      "popularity": 9.0136,
+      "popularity": 9.3966,
       "number_of_seasons": 1,
       "number_of_episodes": 20,
       "first_air_date": "2026-10-06",
@@ -12577,7 +12945,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/fbi/",
-      "popularity": 107.1451,
+      "popularity": 108.8485,
       "number_of_seasons": 9,
       "number_of_episodes": 167,
       "first_air_date": "2018-09-25",
@@ -12743,7 +13111,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/beyond-the-gates",
-      "popularity": 69.357,
+      "popularity": 68.0306,
       "number_of_seasons": 3,
       "number_of_episodes": 402,
       "first_air_date": "2025-02-24",
@@ -12809,8 +13177,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.31,
-      "vote_count": 145,
+      "vote_average": 8.3,
+      "vote_count": 146,
       "origin_country": [
         "US"
       ],
@@ -12824,11 +13192,11 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/cia",
-      "popularity": 32.9226,
+      "popularity": 29.9612,
       "number_of_seasons": 2,
-      "number_of_episodes": 22,
+      "number_of_episodes": 23,
       "first_air_date": "2026-02-23",
-      "last_air_date": "2026-11-16",
+      "last_air_date": "2026-12-14",
       "in_production": true,
       "status": "Returning Series",
       "adult": false,
@@ -12898,7 +13266,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/tracker/",
-      "popularity": 145.1506,
+      "popularity": 117.4171,
       "number_of_seasons": 4,
       "number_of_episodes": 65,
       "first_air_date": "2024-02-11",
@@ -13003,7 +13371,7 @@
         }
       ],
       "homepage": "https://www.cbs.com/shows/marshals",
-      "popularity": 75.8913,
+      "popularity": 62.912,
       "number_of_seasons": 2,
       "number_of_episodes": 23,
       "first_air_date": "2026-03-01",
@@ -13081,7 +13449,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/get-jiro",
-      "popularity": 8.4175,
+      "popularity": 7.6471,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-10-04",
@@ -13132,7 +13500,7 @@
         }
       ],
       "homepage": "https://abc.com/shows/celebrity-wheel-of-fortune",
-      "popularity": 19.4573,
+      "popularity": 19.6757,
       "number_of_seasons": 7,
       "number_of_episodes": 71,
       "first_air_date": "2021-01-07",
@@ -13274,8 +13642,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.8,
-      "vote_count": 36,
+      "vote_average": 8.77,
+      "vote_count": 37,
       "origin_country": [
         "US"
       ],
@@ -13294,7 +13662,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/adventure-time-side-quests-23f6ee9b-a8e3-4acc-abc0-a54897349c35",
-      "popularity": 10.6426,
+      "popularity": 10.8447,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2026-06-29",
@@ -13427,7 +13795,7 @@
         }
       ],
       "homepage": "https://www.freeform.com/show/5f96f430-1335-42f1-905d-ec784fa29f09",
-      "popularity": 14.0025,
+      "popularity": 14.2725,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-10-01",
@@ -13476,8 +13844,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.6,
-      "vote_count": 10,
+      "vote_average": 7.64,
+      "vote_count": 11,
       "origin_country": [
         "US"
       ],
@@ -13490,7 +13858,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2hc9ggvxaqddv779k4zupmrw",
-      "popularity": 5.8582,
+      "popularity": 5.6421,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-10-02",
@@ -13561,7 +13929,7 @@
         }
       ],
       "homepage": "https://upfaithandfamily.com/blue-skies/?ajs_aid=f152c810-a20c-485d-9262-dcb65a3d036a",
-      "popularity": 7.1707,
+      "popularity": 6.5765,
       "number_of_seasons": 2,
       "number_of_episodes": 24,
       "first_air_date": "2026-02-19",
@@ -13634,7 +14002,7 @@
         }
       ],
       "homepage": "https://www.bet.plus/shows/sacrifice",
-      "popularity": 5.1454,
+      "popularity": 5.3384,
       "number_of_seasons": 2,
       "number_of_episodes": 21,
       "first_air_date": "2021-11-04",
@@ -13704,7 +14072,7 @@
         }
       ],
       "homepage": "https://abc.com/show/b775fccd-63aa-4968-b23b-aec5de29d9e0",
-      "popularity": 29.5613,
+      "popularity": 28.5894,
       "number_of_seasons": 2,
       "number_of_episodes": 19,
       "first_air_date": "2026-02-25",
@@ -13791,7 +14159,7 @@
         }
       ],
       "homepage": "https://disneynow.com/show/122c3976-2dfb-4183-abd1-8ee5e1f2fb49",
-      "popularity": 12.6649,
+      "popularity": 12.4303,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2025-07-21",
@@ -13928,7 +14296,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81975233",
-      "popularity": 2.3403,
+      "popularity": 2.1174,
       "number_of_seasons": 3,
       "number_of_episodes": 12,
       "first_air_date": "2025-01-27",
@@ -14028,7 +14396,7 @@
         }
       ],
       "homepage": "https://www.fox.com/grimsburg",
-      "popularity": 13.2289,
+      "popularity": 12.6917,
       "number_of_seasons": 3,
       "number_of_episodes": 31,
       "first_air_date": "2024-01-07",
@@ -14097,8 +14465,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.28,
-      "vote_count": 88,
+      "vote_average": 6.27,
+      "vote_count": 89,
       "origin_country": [
         "US"
       ],
@@ -14112,7 +14480,7 @@
         }
       ],
       "homepage": "https://www.fox.com/animal-control/",
-      "popularity": 21.7951,
+      "popularity": 22.5674,
       "number_of_seasons": 5,
       "number_of_episodes": 56,
       "first_air_date": "2023-02-16",
@@ -14227,7 +14595,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/s-w-a-t-exiles/74649",
-      "popularity": 12.1821,
+      "popularity": 12.095,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-09-25",
@@ -14286,7 +14654,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81747525",
-      "popularity": 6.5496,
+      "popularity": 6.2812,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-09-24",
@@ -14342,7 +14710,7 @@
         }
       ],
       "homepage": "https://www.fox.com/detail/series/SER003214BDSJ/doc",
-      "popularity": 21.2567,
+      "popularity": 22.2551,
       "number_of_seasons": 3,
       "number_of_episodes": 42,
       "first_air_date": "2025-01-07",
@@ -14416,8 +14784,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.59,
-      "vote_count": 42,
+      "vote_average": 6.61,
+      "vote_count": 43,
       "origin_country": [
         "US"
       ],
@@ -14430,7 +14798,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.17g1y5mzqp92sc0ge1c0hdorg",
-      "popularity": 9.3297,
+      "popularity": 8.6368,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-22",
@@ -14479,7 +14847,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.32,
-      "vote_count": 3015,
+      "vote_count": 3017,
       "origin_country": [
         "US"
       ],
@@ -14493,7 +14861,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/tulsa-king",
-      "popularity": 199.7313,
+      "popularity": 192.3865,
       "number_of_seasons": 4,
       "number_of_episodes": 39,
       "first_air_date": "2022-11-13",
@@ -14584,7 +14952,7 @@
         }
       ],
       "homepage": "https://www.fox.com/name-that-tune/",
-      "popularity": 14.2674,
+      "popularity": 14.3866,
       "number_of_seasons": 6,
       "number_of_episodes": 77,
       "first_air_date": "2021-01-06",
@@ -14727,7 +15095,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/tyler-perrys-zatima",
-      "popularity": 15.0419,
+      "popularity": 14.5095,
       "number_of_seasons": 5,
       "number_of_episodes": 90,
       "first_air_date": "2022-09-21",
@@ -14852,7 +15220,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/line-of-fire",
-      "popularity": 8.7953,
+      "popularity": 8.1544,
       "number_of_seasons": 1,
       "number_of_episodes": 13,
       "first_air_date": "2026-09-21",
@@ -14911,7 +15279,7 @@
         }
       ],
       "homepage": "https://www.fox.com/detail/series/SER262467MJOW/best-medicine",
-      "popularity": 20.1357,
+      "popularity": 21.8396,
       "number_of_seasons": 2,
       "number_of_episodes": 24,
       "first_air_date": "2026-01-04",
@@ -14985,7 +15353,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/american-hostage",
-      "popularity": 7.8868,
+      "popularity": 7.8553,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-20",
@@ -15040,7 +15408,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/outlander-blood-of-my-blood/69342",
-      "popularity": 16.3534,
+      "popularity": 17.2774,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-08-08",
@@ -15114,7 +15482,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.68,
-      "vote_count": 1386,
+      "vote_count": 1387,
       "origin_country": [
         "GB",
         "US"
@@ -15135,7 +15503,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/mobland",
-      "popularity": 134.3519,
+      "popularity": 130.1242,
       "number_of_seasons": 3,
       "number_of_episodes": 21,
       "first_air_date": "2025-03-30",
@@ -15272,8 +15640,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.5,
-      "vote_count": 134,
+      "vote_average": 7.49,
+      "vote_count": 135,
       "origin_country": [
         "US"
       ],
@@ -15286,7 +15654,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81398721",
-      "popularity": 14.7155,
+      "popularity": 15.0808,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2026-04-23",
@@ -15362,7 +15730,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0GY916X2W",
-      "popularity": 17.3241,
+      "popularity": 16.379,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-16",
@@ -15421,7 +15789,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/golden-axe/",
-      "popularity": 3.6027,
+      "popularity": 3.884,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-09-16",
@@ -15540,7 +15908,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/82013700",
-      "popularity": 52.4584,
+      "popularity": 50.9671,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-07-21",
@@ -15619,7 +15987,7 @@
         }
       ],
       "homepage": "https://www.shudder.com/series/watch/the-creep-tapes/567b706159e95f20",
-      "popularity": 6.4648,
+      "popularity": 6.6835,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-11-15",
@@ -15692,8 +16060,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.4,
-      "vote_count": 73,
+      "vote_average": 7.39,
+      "vote_count": 76,
       "origin_country": [
         "US"
       ],
@@ -15707,7 +16075,7 @@
         }
       ],
       "homepage": "https://abc.com/show/42dc1837-dd3d-4192-8185-9cda9628808c",
-      "popularity": 16.6139,
+      "popularity": 16.6024,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2026-03-03",
@@ -15832,7 +16200,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/the-terrors-of-jordan-mendoza",
-      "popularity": 4.6301,
+      "popularity": 4.4207,
       "number_of_seasons": 1,
       "number_of_episodes": 13,
       "first_air_date": "2026-09-14",
@@ -15888,7 +16256,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/stream-tv/the-paper",
-      "popularity": 14.7462,
+      "popularity": 14.792,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-09-04",
@@ -15960,7 +16328,7 @@
         }
       ],
       "homepage": "https://www.bet.com/shows/tyler-perrys-assisted-living",
-      "popularity": 17.5224,
+      "popularity": 17.3375,
       "number_of_seasons": 7,
       "number_of_episodes": 144,
       "first_air_date": "2020-09-02",
@@ -16109,7 +16477,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/the-drop",
-      "popularity": 11.2883,
+      "popularity": 11.0301,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-08",
@@ -16182,7 +16550,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81666277",
-      "popularity": 4.455,
+      "popularity": 4.4819,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-08",
@@ -16222,7 +16590,7 @@
         }
       ],
       "type": "Reality",
-      "vote_average": 6.88,
+      "vote_average": 6.9,
       "vote_count": 101,
       "origin_country": [
         "US"
@@ -16247,7 +16615,7 @@
         }
       ],
       "homepage": "https://www.youtube.com/@GoodMythicalMorning",
-      "popularity": 229.7614,
+      "popularity": 237.3257,
       "number_of_seasons": 31,
       "number_of_episodes": 3510,
       "first_air_date": "2012-01-09",
@@ -16804,7 +17172,7 @@
         }
       ],
       "homepage": "https://www.greatamericanfamily.com/movie/crossroad-springs/",
-      "popularity": 6.3633,
+      "popularity": 6.7321,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-08-30",
@@ -16875,7 +17243,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 12.0099,
+      "popularity": 12.5747,
       "number_of_seasons": 2,
       "number_of_episodes": 39,
       "first_air_date": "2025-01-22",
@@ -16940,8 +17308,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.5,
-      "vote_count": 194,
+      "vote_average": 6.47,
+      "vote_count": 195,
       "origin_country": [
         "US"
       ],
@@ -16955,7 +17323,7 @@
         }
       ],
       "homepage": "https://www.syfy.com/the-ark",
-      "popularity": 25.9083,
+      "popularity": 25.2839,
       "number_of_seasons": 3,
       "number_of_episodes": 36,
       "first_air_date": "2023-02-01",
@@ -17035,7 +17403,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/7117a15d-128c-4c2b-a5b9-98adfa0f4505",
-      "popularity": 9.9198,
+      "popularity": 10.2871,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-09-30",
@@ -17104,7 +17472,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81764523",
-      "popularity": 23.8598,
+      "popularity": 23.2357,
       "number_of_seasons": 3,
       "number_of_episodes": 40,
       "first_air_date": "2024-10-24",
@@ -17187,7 +17555,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81752004",
-      "popularity": 8.3272,
+      "popularity": 8.2882,
       "number_of_seasons": 2,
       "number_of_episodes": 26,
       "first_air_date": "2025-07-31",
@@ -17247,8 +17615,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.8,
-      "vote_count": 911,
+      "vote_average": 7.79,
+      "vote_count": 913,
       "origin_country": [
         "US"
       ],
@@ -17261,7 +17629,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.4luj45vtqpmjsvb6sc2675oeg",
-      "popularity": 24.9684,
+      "popularity": 24.1506,
       "number_of_seasons": 2,
       "number_of_episodes": 19,
       "first_air_date": "2024-05-07",
@@ -17335,7 +17703,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/adults",
-      "popularity": 17.3694,
+      "popularity": 16.9253,
       "number_of_seasons": 3,
       "number_of_episodes": 17,
       "first_air_date": "2025-05-28",
@@ -17411,8 +17779,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.6,
-      "vote_count": 83,
+      "vote_average": 7.59,
+      "vote_count": 84,
       "origin_country": [
         "US"
       ],
@@ -17426,7 +17794,7 @@
         }
       ],
       "homepage": "http://disneynow.go.com/shows/big-city-greens",
-      "popularity": 48.7426,
+      "popularity": 49.0463,
       "number_of_seasons": 5,
       "number_of_episodes": 228,
       "first_air_date": "2018-06-18",
@@ -17545,7 +17913,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.3czcagetjq31vvbgkkyp1xiao",
-      "popularity": 11.6053,
+      "popularity": 11.4569,
       "number_of_seasons": 5,
       "number_of_episodes": 40,
       "first_air_date": "2020-12-04",
@@ -17659,7 +18027,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80236318",
-      "popularity": 40.7623,
+      "popularity": 42.5027,
       "number_of_seasons": 5,
       "number_of_episodes": 50,
       "first_air_date": "2020-04-15",
@@ -17781,7 +18149,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/average-joe",
-      "popularity": 5.0849,
+      "popularity": 4.8892,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2023-06-26",
@@ -17840,7 +18208,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.13,
-      "vote_count": 932,
+      "vote_count": 935,
       "origin_country": [
         "US"
       ],
@@ -17854,7 +18222,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/lanterns",
-      "popularity": 23.3882,
+      "popularity": 23.5847,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-08-16",
@@ -17908,7 +18276,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81758875",
-      "popularity": 14.1068,
+      "popularity": 13.5753,
       "number_of_seasons": 3,
       "number_of_episodes": 30,
       "first_air_date": "2024-05-23",
@@ -17983,7 +18351,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.12,
-      "vote_count": 3673,
+      "vote_count": 3674,
       "origin_country": [
         "US"
       ],
@@ -17996,7 +18364,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B09ML1ZF3D",
-      "popularity": 121.5433,
+      "popularity": 121.098,
       "number_of_seasons": 4,
       "number_of_episodes": 32,
       "first_air_date": "2022-02-03",
@@ -18089,7 +18457,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81426967",
-      "popularity": 22.4938,
+      "popularity": 23.2491,
       "number_of_seasons": 3,
       "number_of_episodes": 30,
       "first_air_date": "2023-12-07",
@@ -18145,8 +18513,8 @@
       ]
     },
     {
-      "name": "D.O.P.E. Unit",
-      "original_name": "D.O.P.E. Unit",
+      "name": "DOPE Unit",
+      "original_name": "DOPE Unit",
       "id": 329236,
       "imdb_id": "tt10054992",
       "genres": [
@@ -18175,7 +18543,7 @@
         }
       ],
       "homepage": "https://allblk.tv/dopeunit",
-      "popularity": 2.1529,
+      "popularity": 2.1433,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-08-06",
@@ -18213,10 +18581,6 @@
       "imdb_id": "tt35618070",
       "genres": [
         {
-          "id": 9648,
-          "name": "悬疑"
-        },
-        {
           "id": 18,
           "name": "剧情"
         }
@@ -18236,7 +18600,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0H49C7NVH",
-      "popularity": 12.9214,
+      "popularity": 12.7043,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-08-05",
@@ -18245,7 +18609,7 @@
       "status": "Returning Series",
       "adult": false,
       "poster_path": "/hYTurZ5ecVMEx5LPLSsLLPwutBV.jpg",
-      "backdrop_path": "/4qh7f5Rbg1wXUIeRNR0PdEaIvhu.jpg",
+      "backdrop_path": "/hefI7YLI8SrMaXx5Omssoq3Sh3Z.jpg",
       "overview": "",
       "seasons": [
         {
@@ -18309,7 +18673,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/the-shards",
-      "popularity": 9.9541,
+      "popularity": 9.3589,
       "number_of_seasons": 1,
       "number_of_episodes": 9,
       "first_air_date": "2026-08-05",
@@ -18372,7 +18736,7 @@
         }
       ],
       "homepage": "https://disneynow.com/show/16d9c912-7ba3-4b9b-8d6f-1246307b0cb6",
-      "popularity": 20.6713,
+      "popularity": 20.7369,
       "number_of_seasons": 3,
       "number_of_episodes": 35,
       "first_air_date": "2024-10-29",
@@ -18446,7 +18810,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.37,
-      "vote_count": 2937,
+      "vote_count": 2940,
       "origin_country": [
         "US"
       ],
@@ -18459,7 +18823,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
-      "popularity": 75.2506,
+      "popularity": 74.8204,
       "number_of_seasons": 4,
       "number_of_episodes": 44,
       "first_air_date": "2020-08-14",
@@ -18553,7 +18917,7 @@
         }
       ],
       "homepage": "https://watch.dropout.tv/crowd-control",
-      "popularity": 2.9682,
+      "popularity": 2.821,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-09-08",
@@ -18620,7 +18984,7 @@
         }
       ],
       "homepage": "https://www.tntdrama.com/shows/the-librarians-the-next-chapter",
-      "popularity": 12.0164,
+      "popularity": 12.4343,
       "number_of_seasons": 2,
       "number_of_episodes": 24,
       "first_air_date": "2025-05-25",
@@ -18679,7 +19043,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.27,
+      "vote_average": 8.3,
       "vote_count": 1791,
       "origin_country": [
         "US"
@@ -18694,7 +19058,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/lioness",
-      "popularity": 97.6483,
+      "popularity": 95.6966,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2023-07-23",
@@ -18702,7 +19066,7 @@
       "in_production": true,
       "status": "Returning Series",
       "adult": false,
-      "poster_path": "/fASiB6nkIO1GQKHh55U1fGntwdo.jpg",
+      "poster_path": "/bzPng0lOpPqkYVUsdLNY7kZhWAX.jpg",
       "backdrop_path": "/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
       "overview": "",
       "seasons": [
@@ -18770,8 +19134,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.0,
-      "vote_count": 833,
+      "vote_average": 6.97,
+      "vote_count": 834,
       "origin_country": [
         "US"
       ],
@@ -18785,7 +19149,7 @@
         }
       ],
       "homepage": "http://pawpatrol.com",
-      "popularity": 130.8244,
+      "popularity": 129.2386,
       "number_of_seasons": 14,
       "number_of_episodes": 579,
       "first_air_date": "2013-08-12",
@@ -19025,7 +19389,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/fightland/74318",
-      "popularity": 5.6245,
+      "popularity": 5.7234,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-31",
@@ -19092,7 +19456,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0CYFLCXSQ",
-      "popularity": 24.3512,
+      "popularity": 24.1351,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2024-08-01",
@@ -19167,7 +19531,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/the-proud-family-louder-and-prouder/3e1FFRyoPEOs",
-      "popularity": 15.6292,
+      "popularity": 15.7159,
       "number_of_seasons": 4,
       "number_of_episodes": 39,
       "first_air_date": "2022-02-23",
@@ -19281,7 +19645,7 @@
         }
       ],
       "homepage": "https://www.bet.plus/shows/diarra-from-detroit",
-      "popularity": 4.0976,
+      "popularity": 4.2397,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-03-21",
@@ -19360,7 +19724,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/furious-5d4924b7-1cde-47c3-8852-f30bdd7fe979",
-      "popularity": 14.23,
+      "popularity": 14.6978,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-27",
@@ -19423,7 +19787,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/the-walking-dead-dead-city--1060741",
-      "popularity": 23.0235,
+      "popularity": 23.5146,
       "number_of_seasons": 3,
       "number_of_episodes": 22,
       "first_air_date": "2023-06-18",
@@ -19512,7 +19876,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/president-curtis",
-      "popularity": 8.3905,
+      "popularity": 8.3598,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-07-26",
@@ -19571,7 +19935,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/star-trek-strange-new-worlds",
-      "popularity": 43.4551,
+      "popularity": 45.9183,
       "number_of_seasons": 5,
       "number_of_episodes": 46,
       "first_air_date": "2022-05-05",
@@ -19684,7 +20048,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81459107",
-      "popularity": 10.728,
+      "popularity": 11.3122,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2025-04-17",
@@ -19743,7 +20107,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.06,
-      "vote_count": 274,
+      "vote_count": 275,
       "origin_country": [
         "US"
       ],
@@ -19756,7 +20120,7 @@
         }
       ],
       "homepage": "https://www.hbomax.com/shows/1130c5ba-e71f-43e0-8de3-487dfdb49c11",
-      "popularity": 15.2829,
+      "popularity": 15.3567,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2026-07-23",
@@ -19993,8 +20357,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.1,
-      "vote_count": 268,
+      "vote_average": 7.07,
+      "vote_count": 270,
       "origin_country": [
         "US"
       ],
@@ -20014,7 +20378,7 @@
         }
       ],
       "homepage": "https://disneynow.com/shows/spidey-and-his-amazing-friends",
-      "popularity": 46.2424,
+      "popularity": 45.9503,
       "number_of_seasons": 5,
       "number_of_episodes": 228,
       "first_air_date": "2021-08-06",
@@ -20126,7 +20490,7 @@
         }
       ],
       "homepage": "https://www.cwtv.com/shows/all-american/",
-      "popularity": 50.045,
+      "popularity": 52.0974,
       "number_of_seasons": 8,
       "number_of_episodes": 132,
       "first_air_date": "2018-10-10",
@@ -20282,7 +20646,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/the-westies",
-      "popularity": 8.5825,
+      "popularity": 8.247,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-12",
@@ -20353,7 +20717,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81397437",
-      "popularity": 15.6046,
+      "popularity": 15.2168,
       "number_of_seasons": 7,
       "number_of_episodes": 98,
       "first_air_date": "2020-10-03",
@@ -20508,7 +20872,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81748089",
-      "popularity": 10.8402,
+      "popularity": 10.8257,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-09",
@@ -20577,7 +20941,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/stream-tv/the-five-star-weekend",
-      "popularity": 6.6716,
+      "popularity": 7.2359,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-09",
@@ -20635,7 +20999,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81354524",
-      "popularity": 8.0036,
+      "popularity": 8.145,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2023-07-13",
@@ -20712,7 +21076,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.7,
-      "vote_count": 945,
+      "vote_count": 946,
       "origin_country": [
         "US"
       ],
@@ -20725,7 +21089,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/x-men-97/vc1XIz90ZNH5",
-      "popularity": 28.5618,
+      "popularity": 30.3708,
       "number_of_seasons": 2,
       "number_of_episodes": 19,
       "first_air_date": "2024-03-20",
@@ -20814,7 +21178,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0GXC14CMG",
-      "popularity": 11.5555,
+      "popularity": 11.0981,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-07-01",
@@ -20871,7 +21235,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0739,
+      "popularity": 0.0406,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-07-01",
@@ -20911,7 +21275,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0219,
+      "popularity": 0.026,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-07-01",
@@ -20951,7 +21315,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0337,
+      "popularity": 0.017,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-07-01",
@@ -20991,7 +21355,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0327,
+      "popularity": 0.031,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-07-01",
@@ -21031,7 +21395,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.1099,
+      "popularity": 0.0535,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-07-01",
@@ -21089,7 +21453,7 @@
         }
       ],
       "homepage": "https://www.bet.plus/shows/tyler-perrys-ruthless",
-      "popularity": 20.8744,
+      "popularity": 20.4217,
       "number_of_seasons": 6,
       "number_of_episodes": 119,
       "first_air_date": "2020-03-19",
@@ -21223,7 +21587,7 @@
         }
       ],
       "homepage": "http://www.pbs.org/parents/daniel/",
-      "popularity": 34.119,
+      "popularity": 32.5265,
       "number_of_seasons": 8,
       "number_of_episodes": 307,
       "first_air_date": "2012-09-03",
@@ -21445,7 +21809,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/browse/entity-37cc90b8-a8ca-46e4-abc4-e03fa265e7fe",
-      "popularity": 4.9312,
+      "popularity": 4.905,
       "number_of_seasons": 1,
       "number_of_episodes": 22,
       "first_air_date": "2026-06-26",
@@ -21491,7 +21855,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.1,
-      "vote_count": 2103,
+      "vote_count": 2105,
       "origin_country": [
         "US"
       ],
@@ -21505,7 +21869,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/the-bear",
-      "popularity": 50.4306,
+      "popularity": 53.6182,
       "number_of_seasons": 5,
       "number_of_episodes": 46,
       "first_air_date": "2022-06-23",
@@ -21623,7 +21987,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80237957",
-      "popularity": 30.2326,
+      "popularity": 30.9776,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2024-02-22",
@@ -21722,7 +22086,7 @@
         }
       ],
       "homepage": "https://acorn.tv/harrywild",
-      "popularity": 11.2163,
+      "popularity": 11.4336,
       "number_of_seasons": 5,
       "number_of_episodes": 32,
       "first_air_date": "2022-04-04",
@@ -21842,7 +22206,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/the-agency",
-      "popularity": 27.6738,
+      "popularity": 28.377,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2024-12-01",
@@ -21904,7 +22268,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.37,
-      "vote_count": 7394,
+      "vote_count": 7396,
       "origin_country": [
         "US"
       ],
@@ -21918,7 +22282,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/house-of-the-dragon",
-      "popularity": 71.6998,
+      "popularity": 72.8364,
       "number_of_seasons": 3,
       "number_of_episodes": 26,
       "first_air_date": "2022-08-21",
@@ -22002,8 +22366,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.14,
-      "vote_count": 424,
+      "vote_average": 7.15,
+      "vote_count": 425,
       "origin_country": [
         "US"
       ],
@@ -22016,7 +22380,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.4r6q7tdquewehwvb3rzl0k3dt",
-      "popularity": 21.4549,
+      "popularity": 21.9866,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-04-04",
@@ -22154,7 +22518,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/my-adventures-with-superman",
-      "popularity": 19.4635,
+      "popularity": 20.755,
       "number_of_seasons": 3,
       "number_of_episodes": 30,
       "first_air_date": "2023-07-07",
@@ -22250,7 +22614,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/dora",
-      "popularity": 12.8839,
+      "popularity": 12.377,
       "number_of_seasons": 5,
       "number_of_episodes": 132,
       "first_air_date": "2024-04-12",
@@ -22372,7 +22736,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/power-book-iii-raising-kanan/58458",
-      "popularity": 19.6189,
+      "popularity": 19.2449,
       "number_of_seasons": 5,
       "number_of_episodes": 48,
       "first_air_date": "2021-07-18",
@@ -22476,7 +22840,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80239866",
-      "popularity": 19.3174,
+      "popularity": 18.9808,
       "number_of_seasons": 5,
       "number_of_episodes": 50,
       "first_air_date": "2020-05-19",
@@ -22591,7 +22955,7 @@
         }
       ],
       "homepage": "https://www.bet.plus/shows/all-the-queens-men",
-      "popularity": 14.7662,
+      "popularity": 14.5996,
       "number_of_seasons": 5,
       "number_of_episodes": 78,
       "first_air_date": "2021-09-09",
@@ -22703,7 +23067,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0GXTM8G3W",
-      "popularity": 8.3494,
+      "popularity": 8.1997,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-06-10",
@@ -22770,7 +23134,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/browse/entity-97b3adcf-3a9d-4032-85ca-fb29d1f13bbe",
-      "popularity": 7.2443,
+      "popularity": 6.7458,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-06-09",
@@ -22844,7 +23208,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/interview-with-the-vampire--1053259",
-      "popularity": 16.1788,
+      "popularity": 16.6969,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2022-10-02",
@@ -22986,8 +23350,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.9,
-      "vote_count": 222,
+      "vote_average": 8.94,
+      "vote_count": 223,
       "origin_country": [
         "US"
       ],
@@ -23001,7 +23365,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/among-us",
-      "popularity": 8.8878,
+      "popularity": 9.1678,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-06-05",
@@ -23109,7 +23473,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.2,
-      "vote_count": 748,
+      "vote_count": 749,
       "origin_country": [
         "US"
       ],
@@ -23122,7 +23486,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B09PZG6ZGP",
-      "popularity": 35.2789,
+      "popularity": 36.2558,
       "number_of_seasons": 4,
       "number_of_episodes": 48,
       "first_air_date": "2022-01-27",
@@ -23299,7 +23663,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/criminal_minds",
-      "popularity": 200.1553,
+      "popularity": 219.826,
       "number_of_seasons": 19,
       "number_of_episodes": 364,
       "first_air_date": "2005-09-22",
@@ -23590,7 +23954,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81750702",
-      "popularity": 13.9216,
+      "popularity": 13.7084,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-05-01",
@@ -23662,7 +24026,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/9c3eebbe-95f7-479b-b730-ca5a0633a979",
-      "popularity": 8.1914,
+      "popularity": 7.96,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-03-06",
@@ -23739,7 +24103,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2l8p785osmtmiyk64bh6tfde1",
-      "popularity": 11.4161,
+      "popularity": 11.3889,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-05-28",
@@ -23865,7 +24229,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 9.7826,
+      "popularity": 9.3783,
       "number_of_seasons": 1,
       "number_of_episodes": 26,
       "first_air_date": "2026-05-25",
@@ -23918,8 +24282,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.7,
-      "vote_count": 11680,
+      "vote_average": 8.68,
+      "vote_count": 11682,
       "origin_country": [
         "US"
       ],
@@ -23933,7 +24297,7 @@
         }
       ],
       "homepage": "http://www.adultswim.com/videos/rick-and-morty",
-      "popularity": 162.8812,
+      "popularity": 164.5201,
       "number_of_seasons": 9,
       "number_of_episodes": 91,
       "first_air_date": "2013-12-02",
@@ -24105,7 +24469,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81740857",
-      "popularity": 9.2902,
+      "popularity": 9.1518,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-05-13",
@@ -24179,7 +24543,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/the-chi",
-      "popularity": 35.7805,
+      "popularity": 37.9973,
       "number_of_seasons": 8,
       "number_of_episodes": 88,
       "first_air_date": "2018-01-07",
@@ -24335,7 +24699,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81772673",
-      "popularity": 13.526,
+      "popularity": 12.627,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-05-22",
@@ -24447,7 +24811,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.10k6tes7rmc2ti0ho1ozgwezc",
-      "popularity": 8.6187,
+      "popularity": 8.395,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-05-19",
@@ -24566,7 +24930,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0029db3",
-      "popularity": 8.6447,
+      "popularity": 9.4036,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-05-25",
@@ -24646,7 +25010,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/dutton-ranch",
-      "popularity": 23.1619,
+      "popularity": 22.789,
       "number_of_seasons": 1,
       "number_of_episodes": 9,
       "first_air_date": "2026-05-15",
@@ -24760,7 +25124,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81506915",
-      "popularity": 19.5474,
+      "popularity": 20.1017,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-04-03",
@@ -24836,7 +25200,7 @@
         }
       ],
       "homepage": "http://everyoneisdoinggreat.com",
-      "popularity": 3.7908,
+      "popularity": 4.0471,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2021-01-13",
@@ -24903,7 +25267,7 @@
       ],
       "type": "Scripted",
       "vote_average": 9.55,
-      "vote_count": 128,
+      "vote_count": 129,
       "origin_country": [
         "US"
       ],
@@ -24917,7 +25281,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 13.5233,
+      "popularity": 13.8433,
       "number_of_seasons": 2,
       "number_of_episodes": 43,
       "first_air_date": "2026-05-11",
@@ -24964,136 +25328,6 @@
       ]
     },
     {
-      "name": "Q版宇宙",
-      "original_name": "Chibiverse",
-      "id": 205683,
-      "imdb_id": "tt21248600",
-      "genres": [
-        {
-          "id": 35,
-          "name": "喜剧"
-        },
-        {
-          "id": 16,
-          "name": "动画"
-        },
-        {
-          "id": 10759,
-          "name": "动作冒险"
-        },
-        {
-          "id": 10751,
-          "name": "家庭"
-        },
-        {
-          "id": 10765,
-          "name": "Sci-Fi & Fantasy"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 6.7,
-      "vote_count": 11,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 44,
-          "logo_path": "/nKM9EnV7jTpt3MKRbhBusJ03lAY.png",
-          "name": "Disney XD",
-          "origin_country": "US"
-        },
-        {
-          "id": 54,
-          "logo_path": "/9AxUB1RdRnm0r5ki8Thb69Jo9Ma.png",
-          "name": "Disney Channel",
-          "origin_country": "US"
-        }
-      ],
-      "homepage": "https://disneynow.com/shows/chibiverse",
-      "popularity": 10.9963,
-      "number_of_seasons": 5,
-      "number_of_episodes": 31,
-      "first_air_date": "2022-07-30",
-      "last_air_date": "2026-08-08",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/n7yxY2PuaoqGURpQEApaCfclE6s.jpg",
-      "backdrop_path": "/s6BO9QBSJE2lMcUPjVJmyJeRxSY.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 300266,
-          "air_date": "2022-07-30",
-          "episode_count": 4,
-          "vote_average": 0.0,
-          "poster_path": "/t1NyoQgzl5drilHzTR0g7fHSm66.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37311293/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 339629,
-          "air_date": "2023-09-23",
-          "episode_count": 3,
-          "vote_average": 0.0,
-          "poster_path": null,
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37311294/",
-          "overview": "",
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 3 季",
-          "season_number": 3,
-          "id": 444302,
-          "air_date": "2025-01-18",
-          "episode_count": 12,
-          "vote_average": 0.0,
-          "poster_path": null,
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37311295/",
-          "overview": "",
-          "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-12-16T06:35:42+08:00"
-        },
-        {
-          "air_date": "2026-05-09",
-          "episode_count": 3,
-          "id": 509773,
-          "name": "第 4 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 4,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38439175/",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-16T06:35:49+08:00"
-        },
-        {
-          "air_date": null,
-          "episode_count": 0,
-          "id": 564701,
-          "name": "第 5 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 5,
-          "vote_average": 0.0,
-          "douban_search_count": 1
-        }
-      ]
-    },
-    {
       "name": "极地恶灵",
       "original_name": "The Terror",
       "id": 75191,
@@ -25113,8 +25347,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.39,
-      "vote_count": 1087,
+      "vote_average": 7.38,
+      "vote_count": 1089,
       "origin_country": [
         "US"
       ],
@@ -25128,7 +25362,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 18.0939,
+      "popularity": 18.7006,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2018-03-26",
@@ -25337,7 +25571,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0B8TQTZ99",
-      "popularity": 21.0221,
+      "popularity": 21.4186,
       "number_of_seasons": 2,
       "number_of_episodes": 13,
       "first_air_date": "2023-04-27",
@@ -25393,7 +25627,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0649,
+      "popularity": 0.0847,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-05-03",
@@ -25433,7 +25667,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0289,
+      "popularity": 0.0641,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-05-03",
@@ -25488,7 +25722,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81645170",
-      "popularity": 8.4271,
+      "popularity": 8.7567,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2026-04-30",
@@ -25588,7 +25822,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.0,
-      "vote_count": 656,
+      "vote_count": 658,
       "origin_country": [
         "US"
       ],
@@ -25601,7 +25835,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
-      "popularity": 24.5408,
+      "popularity": 24.6304,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-28",
@@ -25658,7 +25892,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0066,
+      "popularity": 0.0025,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-04-26",
@@ -25709,7 +25943,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81483318",
-      "popularity": 12.9706,
+      "popularity": 12.5625,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2025-02-27",
@@ -25777,7 +26011,7 @@
         }
       ],
       "homepage": "https://uptv.com/shows/sugarcreek-amish-mysteries/",
-      "popularity": 2.3678,
+      "popularity": 2.3002,
       "number_of_seasons": 1,
       "number_of_episodes": 9,
       "first_air_date": "2026-04-23",
@@ -25836,7 +26070,7 @@
         }
       ],
       "homepage": "https://thefreakbrothers.com/",
-      "popularity": 6.2444,
+      "popularity": 6.3203,
       "number_of_seasons": 3,
       "number_of_episodes": 22,
       "first_air_date": "2021-11-14",
@@ -25971,7 +26205,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.48,
-      "vote_count": 4537,
+      "vote_count": 4540,
       "origin_country": [
         "US"
       ],
@@ -25991,7 +26225,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/from",
-      "popularity": 168.0955,
+      "popularity": 168.9339,
       "number_of_seasons": 4,
       "number_of_episodes": 40,
       "first_air_date": "2022-02-20",
@@ -26119,7 +26353,7 @@
         }
       ],
       "homepage": "http://pbskids.org/cyberchase/",
-      "popularity": 35.8621,
+      "popularity": 35.3212,
       "number_of_seasons": 16,
       "number_of_episodes": 156,
       "first_air_date": "2002-01-21",
@@ -26398,7 +26632,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 8.8128,
+      "popularity": 8.7629,
       "number_of_seasons": 4,
       "number_of_episodes": 53,
       "first_air_date": "2023-06-17",
@@ -26507,7 +26741,7 @@
         }
       ],
       "homepage": "https://www.bet.com/shows/tyler-perrys-the-oval.html",
-      "popularity": 29.3718,
+      "popularity": 31.2888,
       "number_of_seasons": 7,
       "number_of_episodes": 157,
       "first_air_date": "2019-10-23",
@@ -26639,7 +26873,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.75,
+      "vote_average": 7.8,
       "vote_count": 1104,
       "origin_country": [
         "US"
@@ -26653,7 +26887,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81447461",
-      "popularity": 26.3136,
+      "popularity": 26.3366,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2023-04-06",
@@ -26724,7 +26958,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.6wgw0u6vuwydp6obbzzccup3w",
-      "popularity": 13.8887,
+      "popularity": 13.8134,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-04-14",
@@ -26767,7 +27001,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0333,
+      "popularity": 0.0476,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-04-13",
@@ -26804,8 +27038,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.3,
-      "vote_count": 11204,
+      "vote_average": 8.27,
+      "vote_count": 11206,
       "origin_country": [
         "US"
       ],
@@ -26819,7 +27053,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/euphoria",
-      "popularity": 53.697,
+      "popularity": 55.564,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2019-06-16",
@@ -26972,7 +27206,7 @@
         }
       ],
       "homepage": "https://www.hbomax.com/shows/hacks/67e940b7-aab2-46ce-a62b-c7308cde9de7",
-      "popularity": 40.2578,
+      "popularity": 42.7924,
       "number_of_seasons": 5,
       "number_of_episodes": 47,
       "first_air_date": "2021-05-13",
@@ -27083,7 +27317,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 7.6076,
+      "popularity": 7.7216,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-09",
@@ -27141,7 +27375,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81734605",
-      "popularity": 8.3147,
+      "popularity": 7.7743,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-04-09",
@@ -27186,7 +27420,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.42,
-      "vote_count": 13792,
+      "vote_count": 13794,
       "origin_country": [
         "US"
       ],
@@ -27199,7 +27433,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B07QQQHK1Y",
-      "popularity": 92.8721,
+      "popularity": 95.7567,
       "number_of_seasons": 5,
       "number_of_episodes": 40,
       "first_air_date": "2019-07-25",
@@ -27310,7 +27544,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/the-testaments-9e859f3c-4ba0-48ed-8421-37b34ceffa04",
-      "popularity": 13.0835,
+      "popularity": 13.6957,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-08",
@@ -27373,7 +27607,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.51,
-      "vote_count": 272,
+      "vote_count": 274,
       "origin_country": [
         "US"
       ],
@@ -27386,7 +27620,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/browse/entity-9ba0f41b-6173-4ff1-8967-71cad0620244",
-      "popularity": 13.1447,
+      "popularity": 13.8913,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-06",
@@ -27450,7 +27684,7 @@
         }
       ],
       "homepage": "https://www.hallmarkchannel.com/when-hope-calls",
-      "popularity": 9.0801,
+      "popularity": 9.6503,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2019-08-30",
@@ -27540,7 +27774,7 @@
         }
       ],
       "homepage": "https://www.amc.com/shows/the-audacity--1074094",
-      "popularity": 7.015,
+      "popularity": 7.1794,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-04-05",
@@ -27589,8 +27823,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.1,
-      "vote_count": 117,
+      "vote_average": 8.06,
+      "vote_count": 118,
       "origin_country": [
         "US"
       ],
@@ -27609,7 +27843,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81519765",
-      "popularity": 52.8695,
+      "popularity": 53.4162,
       "number_of_seasons": 4,
       "number_of_episodes": 80,
       "first_air_date": "2023-06-01",
@@ -27716,7 +27950,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81324724",
-      "popularity": 25.5517,
+      "popularity": 25.0119,
       "number_of_seasons": 3,
       "number_of_episodes": 26,
       "first_air_date": "2023-05-18",
@@ -27801,7 +28035,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 6.222,
+      "popularity": 6.3471,
       "number_of_seasons": 2,
       "number_of_episodes": 14,
       "first_air_date": "2024-04-07",
@@ -27956,7 +28190,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.74o37kzay0yuuub8iumddjsg",
-      "popularity": 21.8432,
+      "popularity": 22.5674,
       "number_of_seasons": 2,
       "number_of_episodes": 19,
       "first_air_date": "2025-04-10",
@@ -28026,7 +28260,7 @@
         }
       ],
       "homepage": "https://www.thewonderproject.com/house-of-david-series",
-      "popularity": 15.9111,
+      "popularity": 17.5226,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-02-27",
@@ -28172,7 +28406,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.6wsi780sz5tdbqcf11k76mkp7",
-      "popularity": 51.3039,
+      "popularity": 52.5896,
       "number_of_seasons": 5,
       "number_of_episodes": 50,
       "first_air_date": "2019-11-01",
@@ -28330,7 +28564,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.097,
+      "popularity": 0.0642,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-03-23",
@@ -28386,7 +28620,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/the-comeback",
-      "popularity": 15.0786,
+      "popularity": 15.7202,
       "number_of_seasons": 3,
       "number_of_episodes": 29,
       "first_air_date": "2005-06-05",
@@ -28468,7 +28702,7 @@
         }
       ],
       "homepage": "https://www.fox.com/detail/series/SER262502KUFT/the-faithful",
-      "popularity": 4.0659,
+      "popularity": 4.6113,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-03-22",
@@ -28519,8 +28753,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 3.5,
-      "vote_count": 15,
+      "vote_average": 3.53,
+      "vote_count": 16,
       "origin_country": [
         "US"
       ],
@@ -28534,7 +28768,7 @@
         }
       ],
       "homepage": "https://www.iyanutheseries.com",
-      "popularity": 4.7407,
+      "popularity": 4.8726,
       "number_of_seasons": 2,
       "number_of_episodes": 22,
       "first_air_date": "2025-04-05",
@@ -28606,7 +28840,7 @@
         }
       ],
       "homepage": "https://www.hallmarkchannel.com/hope-valley-1874",
-      "popularity": 3.1731,
+      "popularity": 3.1357,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-21",
@@ -28662,7 +28896,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0B8JVS7Y8",
-      "popularity": 10.2509,
+      "popularity": 12.724,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2023-04-07",
@@ -28794,7 +29028,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.dsa24wciry96i1e8dcq0b9sm",
-      "popularity": 5.7941,
+      "popularity": 5.3063,
       "number_of_seasons": 2,
       "number_of_episodes": 26,
       "first_air_date": "2024-12-12",
@@ -28867,7 +29101,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1w2rmpbqzt24879bt7109zgi6",
-      "popularity": 8.9878,
+      "popularity": 8.3326,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-17",
@@ -28910,7 +29144,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0576,
+      "popularity": 0.0888,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-03-16",
@@ -29026,7 +29260,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/the-madison",
-      "popularity": 12.5642,
+      "popularity": 12.2512,
       "number_of_seasons": 3,
       "number_of_episodes": 6,
       "first_air_date": "2026-03-14",
@@ -29094,7 +29328,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80240027",
-      "popularity": 26.8397,
+      "popularity": 27.5142,
       "number_of_seasons": 7,
       "number_of_episodes": 74,
       "first_air_date": "2019-12-06",
@@ -29236,7 +29470,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/gp/video/detail/B0GGMF3LTF",
-      "popularity": 14.0869,
+      "popularity": 14.993,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-11",
@@ -29291,7 +29525,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/rooster",
-      "popularity": 12.6501,
+      "popularity": 12.22,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-03-08",
@@ -29336,7 +29570,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.19,
-      "vote_count": 3045,
+      "vote_count": 3044,
       "origin_country": [
         "US"
       ],
@@ -29350,7 +29584,7 @@
         }
       ],
       "homepage": "https://www.starz.com/us/en/series/outlander/21796",
-      "popularity": 85.7336,
+      "popularity": 86.8686,
       "number_of_seasons": 8,
       "number_of_episodes": 101,
       "first_air_date": "2014-08-09",
@@ -29543,8 +29777,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.1,
-      "vote_count": 1209,
+      "vote_average": 8.14,
+      "vote_count": 1212,
       "origin_country": [
         "US"
       ],
@@ -29557,7 +29791,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/daredevil-born-again/6Eu8fmI0MaUk",
-      "popularity": 35.6367,
+      "popularity": 36.7756,
       "number_of_seasons": 2,
       "number_of_episodes": 17,
       "first_air_date": "2025-03-04",
@@ -29610,8 +29844,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.96,
-      "vote_count": 800,
+      "vote_average": 7.95,
+      "vote_count": 801,
       "origin_country": [
         "US"
       ],
@@ -29625,7 +29859,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/stream-tv/ted",
-      "popularity": 21.1213,
+      "popularity": 21.8459,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2024-01-11",
@@ -29682,8 +29916,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.75,
-      "vote_count": 362,
+      "vote_average": 7.73,
+      "vote_count": 363,
       "origin_country": [
         "GB",
         "US"
@@ -29697,7 +29931,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0G2BVD2YT",
-      "popularity": 17.4923,
+      "popularity": 18.8847,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-03-04",
@@ -29754,7 +29988,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0298,
+      "popularity": 0.0344,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-03-02",
@@ -29929,7 +30163,7 @@
         }
       ],
       "homepage": "https://www.mgmplus.com/series/american-classic",
-      "popularity": 5.1475,
+      "popularity": 5.4539,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-01",
@@ -29973,7 +30207,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0194,
+      "popularity": 0.026,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-03-01",
@@ -30023,7 +30257,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.77,
-      "vote_count": 592,
+      "vote_count": 593,
       "origin_country": [
         "US"
       ],
@@ -30042,7 +30276,7 @@
         }
       ],
       "homepage": "https://www.nick.com/shows/loud-house",
-      "popularity": 85.6535,
+      "popularity": 88.4914,
       "number_of_seasons": 10,
       "number_of_episodes": 407,
       "first_air_date": "2016-05-02",
@@ -30255,7 +30489,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/gp/video/detail/B0FNLZGY16",
-      "popularity": 5.1526,
+      "popularity": 4.8268,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-02-26",
@@ -30301,7 +30535,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.7,
-      "vote_count": 1454,
+      "vote_count": 1457,
       "origin_country": [
         "US"
       ],
@@ -30314,7 +30548,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.62l8x0ixrhyq3yaqa5y8yo7ew",
-      "popularity": 28.1509,
+      "popularity": 30.3086,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2023-11-16",
@@ -30372,7 +30606,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.03,
-      "vote_count": 2522,
+      "vote_count": 2524,
       "origin_country": [
         "US"
       ],
@@ -30392,7 +30626,7 @@
         }
       ],
       "homepage": "https://www.fox.com/detail/series/SER001101XODY/american-dad",
-      "popularity": 188.791,
+      "popularity": 201.5732,
       "number_of_seasons": 22,
       "number_of_episodes": 401,
       "first_air_date": "2005-02-06",
@@ -30825,7 +31059,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81450827",
-      "popularity": 46.3559,
+      "popularity": 46.4804,
       "number_of_seasons": 4,
       "number_of_episodes": 30,
       "first_air_date": "2023-03-23",
@@ -30923,7 +31157,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.5dkcy23fuhcdhw1zcmqn10rc5",
-      "popularity": 14.2218,
+      "popularity": 14.1822,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2023-04-13",
@@ -31070,7 +31304,7 @@
         }
       ],
       "homepage": "https://ask4movie.app/tvshows/robogobo-2025/",
-      "popularity": 14.8419,
+      "popularity": 14.4725,
       "number_of_seasons": 2,
       "number_of_episodes": 100,
       "first_air_date": "2025-01-17",
@@ -31153,7 +31387,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 2.5602,
+      "popularity": 2.8144,
       "number_of_seasons": 1,
       "number_of_episodes": 11,
       "first_air_date": "2026-02-14",
@@ -31215,7 +31449,7 @@
         }
       ],
       "homepage": "https://www.fxnetworks.com/shows/love-story",
-      "popularity": 10.5773,
+      "popularity": 10.9499,
       "number_of_seasons": 1,
       "number_of_episodes": 9,
       "first_air_date": "2026-02-12",
@@ -31277,7 +31511,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0D6HFBLMP",
-      "popularity": 22.4792,
+      "popularity": 24.4519,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2024-11-14",
@@ -31377,7 +31611,7 @@
         }
       ],
       "homepage": "https://roosterteeth.com/series/death-battle",
-      "popularity": 13.8496,
+      "popularity": 13.8228,
       "number_of_seasons": 13,
       "number_of_episodes": 219,
       "first_air_date": "2010-12-06",
@@ -31614,7 +31848,7 @@
         }
       ],
       "homepage": "https://www.peacocktv.com/stream-tv/the-burbs",
-      "popularity": 5.8209,
+      "popularity": 6.5015,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-02-08",
@@ -31654,8 +31888,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.24,
-      "vote_count": 1496,
+      "vote_average": 8.25,
+      "vote_count": 1495,
       "origin_country": [
         "US"
       ],
@@ -31675,7 +31909,7 @@
         }
       ],
       "homepage": "http://www.fxnetworks.com/shows/its-always-sunny-in-philadelphia",
-      "popularity": 90.2899,
+      "popularity": 92.9349,
       "number_of_seasons": 18,
       "number_of_episodes": 187,
       "first_air_date": "2005-08-04",
@@ -31958,7 +32192,7 @@
         }
       ],
       "homepage": "https://www.howitshouldhaveended.com/",
-      "popularity": 5.3428,
+      "popularity": 5.4687,
       "number_of_seasons": 18,
       "number_of_episodes": 234,
       "first_air_date": "2005-04-23",
@@ -32313,7 +32547,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.01,
+      "popularity": 0.0194,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2026-02-01",
@@ -32351,7 +32585,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.04,
-      "vote_count": 3476,
+      "vote_count": 3477,
       "origin_country": [
         "US"
       ],
@@ -32364,7 +32598,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80232398",
-      "popularity": 52.1373,
+      "popularity": 50.8932,
       "number_of_seasons": 5,
       "number_of_episodes": 32,
       "first_air_date": "2020-12-25",
@@ -32490,7 +32724,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/school-spirits/",
-      "popularity": 16.9642,
+      "popularity": 16.0354,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2023-03-09",
@@ -32575,8 +32809,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.8,
-      "vote_count": 791,
+      "vote_average": 7.83,
+      "vote_count": 792,
       "origin_country": [
         "US"
       ],
@@ -32589,7 +32823,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.apzybj6eqf6pzccd97kev7bs",
-      "popularity": 32.8733,
+      "popularity": 34.1344,
       "number_of_seasons": 3,
       "number_of_episodes": 33,
       "first_air_date": "2023-01-26",
@@ -32788,7 +33022,7 @@
         }
       ],
       "homepage": "https://pendragoncycle.com",
-      "popularity": 13.7073,
+      "popularity": 13.7559,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2026-01-22",
@@ -32814,72 +33048,6 @@
           "douban_link_verified": true,
           "douban_rating": null,
           "last_douban_rating_fetch": "2026-12-13T06:19:07+08:00"
-        }
-      ]
-    },
-    {
-      "name": "放飞吧伯特",
-      "original_name": "Free Bert",
-      "id": 307534,
-      "imdb_id": "tt37449205",
-      "genres": [
-        {
-          "id": 35,
-          "name": "喜剧"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 7.44,
-      "vote_count": 32,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 213,
-          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
-          "name": "Netflix"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/81696123",
-      "popularity": 5.7246,
-      "number_of_seasons": 2,
-      "number_of_episodes": 6,
-      "first_air_date": "2026-01-22",
-      "last_air_date": "2026-01-22",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
-      "backdrop_path": "/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "air_date": "2026-01-22",
-          "episode_count": 6,
-          "id": 488060,
-          "name": "第 1 季",
-          "overview": "",
-          "poster_path": "/hzENDSDp5QxqArnnuxL6YTJVzu6.jpg",
-          "season_number": 1,
-          "vote_average": 7.6,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37409031/",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-13T06:19:15+08:00"
-        },
-        {
-          "air_date": null,
-          "episode_count": 0,
-          "id": 536538,
-          "name": "第 2 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 2,
-          "vote_average": 0.0,
-          "douban_search_count": 1
         }
       ]
     },
@@ -32983,7 +33151,7 @@
         }
       ],
       "homepage": "https://disneynow.com/shows/playdate-with-winnie-the-pooh",
-      "popularity": 3.8914,
+      "popularity": 4.1789,
       "number_of_seasons": 3,
       "number_of_episodes": 39,
       "first_air_date": "2023-08-18",
@@ -33082,7 +33250,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.244,
+      "popularity": 3.1445,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-01-16",
@@ -33141,7 +33309,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81028174",
-      "popularity": 16.9792,
+      "popularity": 17.1363,
       "number_of_seasons": 5,
       "number_of_episodes": 60,
       "first_air_date": "2021-05-12",
@@ -33246,7 +33414,7 @@
         }
       ],
       "homepage": "https://www.fox.com/going-dutch",
-      "popularity": 7.6142,
+      "popularity": 7.5461,
       "number_of_seasons": 2,
       "number_of_episodes": 22,
       "first_air_date": "2025-01-02",
@@ -33305,8 +33473,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.4,
-      "vote_count": 269,
+      "vote_average": 5.41,
+      "vote_count": 270,
       "origin_country": [
         "US"
       ],
@@ -33320,7 +33488,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/star-trek-starfleet-academy",
-      "popularity": 10.9012,
+      "popularity": 11.1076,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-01-15",
@@ -33439,7 +33607,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/tell-me-lies-bad099c4-b88d-486a-8e83-b6a5cb1fa6d3",
-      "popularity": 15.4358,
+      "popularity": 15.3207,
       "number_of_seasons": 3,
       "number_of_episodes": 26,
       "first_air_date": "2022-09-07",
@@ -33522,7 +33690,7 @@
         }
       ],
       "homepage": "https://www.hbo.com/content/industry",
-      "popularity": 23.2818,
+      "popularity": 23.4918,
       "number_of_seasons": 4,
       "number_of_episodes": 32,
       "first_air_date": "2020-11-09",
@@ -33624,7 +33792,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 15.3158,
+      "popularity": 15.6927,
       "number_of_seasons": 2,
       "number_of_episodes": 50,
       "first_air_date": "2025-06-06",
@@ -33699,7 +33867,7 @@
         }
       ],
       "homepage": "https://www.nbc.com/the-hunting-party",
-      "popularity": 20.0702,
+      "popularity": 19.8851,
       "number_of_seasons": 2,
       "number_of_episodes": 23,
       "first_air_date": "2025-01-19",
@@ -33834,7 +34002,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/sistas",
-      "popularity": 31.2753,
+      "popularity": 32.6111,
       "number_of_seasons": 10,
       "number_of_episodes": 223,
       "first_air_date": "2019-10-23",
@@ -34047,7 +34215,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81628818",
-      "popularity": 19.0511,
+      "popularity": 18.8618,
       "number_of_seasons": 3,
       "number_of_episodes": 60,
       "first_air_date": "2023-05-15",
@@ -34160,7 +34328,7 @@
         }
       ],
       "homepage": "https://www.hallmarkchannel.com/the-way-home",
-      "popularity": 13.7109,
+      "popularity": 13.9419,
       "number_of_seasons": 4,
       "number_of_episodes": 40,
       "first_air_date": "2023-01-15",
@@ -34269,7 +34437,7 @@
         }
       ],
       "homepage": "https://www.adultswim.com/videos/primal",
-      "popularity": 16.4368,
+      "popularity": 17.0771,
       "number_of_seasons": 4,
       "number_of_episodes": 30,
       "first_air_date": "2019-10-08",
@@ -34358,7 +34526,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.1,
-      "vote_count": 2019,
+      "vote_count": 2021,
       "origin_country": [
         "US"
       ],
@@ -34371,7 +34539,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80217863",
-      "popularity": 26.2076,
+      "popularity": 27.7455,
       "number_of_seasons": 3,
       "number_of_episodes": 17,
       "first_air_date": "2023-08-31",
@@ -34516,7 +34684,7 @@
         }
       ],
       "homepage": "http://www.adultswim.com/videos/off-the-air",
-      "popularity": 2.8958,
+      "popularity": 2.8918,
       "number_of_seasons": 15,
       "number_of_episodes": 55,
       "first_air_date": "2011-01-01",
@@ -34841,7 +35009,7 @@
         }
       ],
       "homepage": "https://www.amcplus.com/shows/sanctuary-a-witch-s-tale--1065357",
-      "popularity": 6.3148,
+      "popularity": 6.8445,
       "number_of_seasons": 2,
       "number_of_episodes": 13,
       "first_air_date": "2024-01-04",
