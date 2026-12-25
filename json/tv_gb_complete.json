@@ -1,8 +1,20 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T06:04:58+08:00",
+    "last_updated": "2026-12-26T06:05:06+08:00",
     "version": "1.0.0",
     "update_log": [
+      {
+        "time": "2026-12-26T06:05:06+08:00",
+        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 1 个链接，失败 0 个链接。正常完成。"
+      },
+      {
+        "time": "2026-12-26T06:04:55+08:00",
+        "summary": "从豆瓣搜索入口更新链接，本次更新1条，本次任务正常结束。"
+      },
+      {
+        "time": "2026-12-26T06:01:22+08:00",
+        "summary": "数据更新完成：更新了 290 部正在制作中的剧集信息；添加了 1 部新剧集，搜索范围: 2026-09-04 至 2026-12-31"
+      },
       {
         "time": "2026-12-25T06:04:58+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
@@ -30,31 +42,954 @@
       {
         "time": "2026-12-23T06:05:04+08:00",
         "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
-      },
-      {
-        "time": "2026-12-23T06:04:33+08:00",
-        "summary": "从豆瓣搜索入口更新链接，本次更新0条，本次任务正常结束。"
-      },
-      {
-        "time": "2026-12-23T06:01:15+08:00",
-        "summary": "数据更新完成：更新了 290 部正在制作中的剧集信息"
-      },
-      {
-        "time": "2026-12-22T06:04:12+08:00",
-        "summary": "执行豆瓣链接验证和评分更新。本次验证成功 0 个链接，失败 0 个链接。正常完成。"
       }
     ],
-    "last_refreshed": "2026-12-25T06:01:24+08:00",
-    "total_shows": 1559,
-    "total_seasons": 3304,
+    "last_refreshed": "2026-12-26T06:01:18+08:00",
+    "total_shows": 1560,
+    "total_seasons": 3305,
     "earliest_show_date": "2000-01-09",
     "latest_show_date": "2026-12-18",
-    "total_douban_links": 2586,
-    "verified_douban_links": 2586,
-    "verified_no_rating_links": 915,
-    "last_fetched": "2026-12-06T02:01:27+08:00"
+    "total_douban_links": 2587,
+    "verified_douban_links": 2587,
+    "verified_no_rating_links": 916,
+    "last_fetched": "2026-12-26T06:01:22+08:00"
   },
   "shows": [
+    {
+      "name": "滑铁卢路",
+      "original_name": "Waterloo Road",
+      "id": 2802,
+      "imdb_id": "tt0487189",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.1,
+      "vote_count": 37,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 4,
+          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+          "name": "BBC One",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.bbc.co.uk/programmes/b006t1p7",
+      "popularity": 33.4794,
+      "number_of_seasons": 18,
+      "number_of_episodes": 262,
+      "first_air_date": "2006-03-09",
+      "last_air_date": "2026-01-27",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/gZoVJ0iVcyFDtrS8a7vFaiQfNa8.jpg",
+      "backdrop_path": "/nrPF2UwtuP7mv5pgRADJ2tXHiPG.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 9085,
+          "air_date": "2006-03-09",
+          "episode_count": 8,
+          "vote_average": 7.3,
+          "poster_path": "/MV2X0bbhnXEqikzETy1xkJbOiy.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/2279076/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 9086,
+          "air_date": "2007-01-18",
+          "episode_count": 12,
+          "vote_average": 7.3,
+          "poster_path": "/xN1Qos3U2FDnpItcYodem2AdMXc.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369261/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/36407249/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 3 季",
+          "season_number": 3,
+          "id": 9084,
+          "air_date": "2007-10-11",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/zbwBg7Hrv3pUvn7ILREz6AEoNHD.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369260/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/25819720/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 4 季",
+          "season_number": 4,
+          "id": 9087,
+          "air_date": "2009-01-07",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/3OyQfu6NYEeHJTJcbJUsET01wVV.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369259/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/37023157/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 5 季",
+          "season_number": 5,
+          "id": 9088,
+          "air_date": "2009-10-28",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/fpzXP9fYyIa7f6oUdHbAlzYNMJ9.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/36910632/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 6 季",
+          "season_number": 6,
+          "id": 9089,
+          "air_date": "2010-09-01",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/dTJjTBTX8QyUK4kBoabJ2LcmvRg.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369258/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/36910632/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 7 季",
+          "season_number": 7,
+          "id": 9090,
+          "air_date": "2011-05-04",
+          "episode_count": 30,
+          "vote_average": 0.0,
+          "poster_path": "/8rFYoci5ZUTmkblr7kO6oBwg3oh.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369257/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/36910632/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 8 季",
+          "season_number": 8,
+          "id": 9091,
+          "air_date": "2012-08-23",
+          "episode_count": 30,
+          "vote_average": 0.0,
+          "poster_path": "/vtazjFbKIY5D0KZu5UXB4vDTCov.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369256/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/2279076/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 9 季",
+          "season_number": 9,
+          "id": 9092,
+          "air_date": "2013-09-05",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/lo7qAuzP6QNitmMl3v6sezgFJeQ.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/25819720/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 10 季",
+          "season_number": 10,
+          "id": 63011,
+          "air_date": "2014-10-15",
+          "episode_count": 20,
+          "vote_average": 0.0,
+          "poster_path": "/sxLPcZ5HXxXhuEos5fh42jglJ74.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/37369255/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/36407249/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 11 季",
+          "season_number": 11,
+          "id": 345151,
+          "air_date": "2023-01-03",
+          "episode_count": 7,
+          "vote_average": 0.0,
+          "poster_path": "/vPQcCu0Zh0CPrxWwUPpSkxKB1PL.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/36163641/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 12 季",
+          "season_number": 12,
+          "id": 345152,
+          "air_date": "2023-05-16",
+          "episode_count": 7,
+          "vote_average": 0.0,
+          "poster_path": "/slaeR27RWvmrk2v6uwWevq24HTW.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/36407249/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 13 季",
+          "season_number": 13,
+          "id": 353660,
+          "air_date": "2024-01-02",
+          "episode_count": 8,
+          "vote_average": 0.0,
+          "poster_path": "/1js4jVbP2t9j1CnPF1KLFGJ8GkH.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/37023158/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:08+08:00"
+        },
+        {
+          "name": "第 14 季",
+          "season_number": 14,
+          "id": 353661,
+          "air_date": "2024-09-10",
+          "episode_count": 8,
+          "vote_average": 0.0,
+          "poster_path": "/nxtHdfhwvE1m8YBPfBAMOBXW3Gn.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/37023157/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:17+08:00"
+        },
+        {
+          "name": "第 15 季",
+          "season_number": 15,
+          "id": 425824,
+          "air_date": "2025-02-11",
+          "episode_count": 8,
+          "vote_average": 0.0,
+          "poster_path": "/bJhY8bv3qA6tVXcM00A5rwREm0Y.jpg",
+          "douban_link_google": "https://movie.douban.com/subject/37023159/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:25+08:00"
+        },
+        {
+          "name": "第 16 季",
+          "season_number": 16,
+          "id": 449274,
+          "air_date": "2025-09-23",
+          "episode_count": 0,
+          "vote_average": 0.0,
+          "poster_path": "/bMs8X3O6FOxA6k77v1k7suFMPnx.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/37303800/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:34+08:00"
+        },
+        {
+          "air_date": "2026-01-06",
+          "episode_count": 8,
+          "id": 490242,
+          "name": "第 17 季",
+          "overview": "",
+          "poster_path": "/hNuRgLCkbMbZbPABAziLQbF9D1x.jpg",
+          "season_number": 17,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37303801/",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:41+08:00"
+        },
+        {
+          "air_date": "2027-01-12",
+          "episode_count": 8,
+          "id": 565207,
+          "name": "第 18 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 18,
+          "vote_average": 0.0
+        }
+      ]
+    },
+    {
+      "name": "真的不骗你",
+      "original_name": "Would I Lie to You?",
+      "id": 4775,
+      "imdb_id": "tt1055238",
+      "genres": [
+        {
+          "id": 35,
+          "name": "喜剧"
+        }
+      ],
+      "type": "Reality",
+      "vote_average": 7.85,
+      "vote_count": 138,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 4,
+          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+          "name": "BBC One",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.bbc.co.uk/programmes/b007r3n8",
+      "popularity": 26.1628,
+      "number_of_seasons": 20,
+      "number_of_episodes": 184,
+      "first_air_date": "2007-06-16",
+      "last_air_date": "2026-05-25",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/cFaW1pAjZpQ90I42Nj4f27tAdS7.jpg",
+      "backdrop_path": "/4YNm4rg9Fu9WHBLhSYyjHLUqAQK.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 14429,
+          "air_date": "2007-06-16",
+          "episode_count": 6,
+          "vote_average": 0.0,
+          "poster_path": "/afzbPqP3VfDYwjj756WCyZwkFRD.jpg",
+          "douban_rating": "9.1",
+          "douban_link_google": "https://m.douban.com/movie/subject/5447436/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 14430,
+          "air_date": "2008-07-11",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/1U1vYVaJLXlNuRsbWAZr8yHrAoc.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/11445469/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 3 季",
+          "season_number": 3,
+          "id": 14431,
+          "air_date": "2009-08-10",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/f4C6CkeFUU13Bm7nddXdXmwCwk5.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/11638709/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 4 季",
+          "season_number": 4,
+          "id": 14432,
+          "air_date": "2010-07-23",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/nkP4R9atZIzXynw9FfJjw9UFFtL.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/11611050/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 5 季",
+          "season_number": 5,
+          "id": 14434,
+          "air_date": "2011-09-09",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/4waeaDV0bbCFe2ZasQtjSbCMomy.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/11638710/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 6 季",
+          "season_number": 6,
+          "id": 14435,
+          "air_date": "2012-04-13",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/42tlDU8GLymU6JiURqWry0r70UX.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/11638715/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 7 季",
+          "season_number": 7,
+          "id": 14436,
+          "air_date": "2013-05-03",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/dmg9oyUHEgCHIDH7uF8F0K1kL8p.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/26719236/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 8 季",
+          "season_number": 8,
+          "id": 63178,
+          "air_date": "2014-09-12",
+          "episode_count": 9,
+          "vote_average": 6.8,
+          "poster_path": "/zgVzCFhXe6K7W3WCWHlydGCvKqJ.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/26580290/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/35769137/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 1,
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 9 季",
+          "season_number": 9,
+          "id": 70299,
+          "air_date": "2015-07-31",
+          "episode_count": 9,
+          "vote_average": 7.0,
+          "poster_path": "/gDLqbesYsYBnfsNpD6b2W9QEZXo.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/26719239/",
+          "overview": "",
+          "douban_link_last_checked": "2025-08-24T22:57:15+08:00",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 10 季",
+          "season_number": 10,
+          "id": 80037,
+          "air_date": "2016-09-02",
+          "episode_count": 9,
+          "vote_average": 0.0,
+          "poster_path": "/jwa2bHo8DPtKq7AHBUE7IqMRiPs.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/26915720/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 11 季",
+          "season_number": 11,
+          "id": 95560,
+          "air_date": "2017-11-20",
+          "episode_count": 9,
+          "vote_average": 8.0,
+          "poster_path": "/xVdl2DikfnKdl5NFkauJvIVPCLr.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/33475057/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 12 季",
+          "season_number": 12,
+          "id": 111187,
+          "air_date": "2018-10-12",
+          "episode_count": 10,
+          "vote_average": 7.0,
+          "poster_path": "/tZh1SgAGMIBNqUPAoUUoGCyPPin.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/30454835/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 13 季",
+          "season_number": 13,
+          "id": 134409,
+          "air_date": "2019-10-18",
+          "episode_count": 11,
+          "vote_average": 7.1,
+          "poster_path": "/dXP0WoeMdeo1wx6MrtnuZqgoRik.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://movie.douban.com/subject/34856017/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 14 季",
+          "season_number": 14,
+          "id": 175328,
+          "air_date": "2021-01-08",
+          "episode_count": 11,
+          "vote_average": 8.0,
+          "poster_path": "/nhxo1F5NLRF76moWnaHn7nNQqKS.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/35334469/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 15 季",
+          "season_number": 15,
+          "id": 235418,
+          "air_date": "2022-01-07",
+          "episode_count": 11,
+          "vote_average": 7.0,
+          "poster_path": "/xKgm1l1x2yXmjGzawLAGYeW1iwj.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/35769137/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 16 季",
+          "season_number": 16,
+          "id": 319987,
+          "air_date": "2023-01-06",
+          "episode_count": 11,
+          "vote_average": 7.2,
+          "poster_path": "/ksENPonoU3MCUyab71ViMksCVVy.jpg",
+          "douban_rating": null,
+          "douban_link_google": null,
+          "overview": "",
+          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
+          "failed_douban_links": [
+            "https://m.douban.com/movie/subject/5447436/",
+            "https://movie.douban.com/subject/36716019/"
+          ],
+          "googlesearch_count": 1,
+          "douban_search_count": 4,
+          "douban_link_verified": false
+        },
+        {
+          "name": "第 17 季",
+          "season_number": 17,
+          "id": 368745,
+          "air_date": "2023-12-29",
+          "episode_count": 11,
+          "vote_average": 6.0,
+          "poster_path": "/vvQfxnQ2A0nSq2HSVyaluPFfuj5.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/36716019/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null
+        },
+        {
+          "name": "第 18 季",
+          "season_number": 18,
+          "id": 432950,
+          "air_date": "2025-01-10",
+          "episode_count": 11,
+          "vote_average": 0.0,
+          "poster_path": "/mV57HL51uBPZ2JxNtCr2cRVBsZu.jpg",
+          "douban_link_google": "https://movie.douban.com/subject/37200411/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:10:47+08:00"
+        },
+        {
+          "air_date": "2026-01-02",
+          "episode_count": 1,
+          "id": 487586,
+          "name": "第 19 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 19,
+          "vote_average": 0.0,
+          "douban_search_count": 1
+        },
+        {
+          "air_date": "2027-01-08",
+          "episode_count": 1,
+          "id": 563805,
+          "name": "第 20 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 20,
+          "vote_average": 0.0
+        }
+      ]
+    },
+    {
+      "name": "疯魔妻遇记",
+      "original_name": "Am I Being Unreasonable?",
+      "id": 209437,
+      "imdb_id": "tt15792042",
+      "genres": [
+        {
+          "id": 35,
+          "name": "喜剧"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.27,
+      "vote_count": 33,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 4,
+          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+          "name": "BBC One",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.bbc.co.uk/programmes/m001c3f9",
+      "popularity": 3.059,
+      "number_of_seasons": 3,
+      "number_of_episodes": 18,
+      "first_air_date": "2022-09-23",
+      "last_air_date": "2025-03-12",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
+      "backdrop_path": "/yF6Y80r6U6AjEAfwXeEjyFPX0WI.jpg",
+      "overview": "尼克很孤独，陷入婚姻，猫也不见了。她爱她的儿子，但希望从生活中得到更多。当新妈妈Jen来到镇上时，Nic的生活被照亮了。但这是有代价的。",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 307135,
+          "air_date": "2022-09-23",
+          "episode_count": 6,
+          "vote_average": 7.2,
+          "poster_path": "/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
+          "douban_rating": "8.1",
+          "douban_link_google": "https://m.douban.com/movie/subject/35773067/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 439785,
+          "air_date": "2025-02-05",
+          "episode_count": 6,
+          "vote_average": 8.3,
+          "poster_path": "/1kyl0T6kKfUM7WlwR7hAyaMtgEE.jpg",
+          "douban_rating": "7.9",
+          "douban_link_google": "https://m.douban.com/movie/subject/36347994/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "air_date": "2027-01-07",
+          "episode_count": 6,
+          "id": 563829,
+          "name": "第 3 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 3,
+          "vote_average": 0.0
+        }
+      ]
+    },
+    {
+      "name": "奇探佩辛丝",
+      "original_name": "Patience",
+      "id": 279603,
+      "imdb_id": "tt31495377",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 80,
+          "name": "犯罪"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.12,
+      "vote_count": 78,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 26,
+          "logo_path": "/7Ai64ZDaVbGDtm7f0QSZAKohjk4.png",
+          "name": "Channel 4",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.channel4.com/programmes/patience/",
+      "popularity": 12.4989,
+      "number_of_seasons": 3,
+      "number_of_episodes": 22,
+      "first_air_date": "2025-01-08",
+      "last_air_date": "2026-01-29",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/fsmdmK8STLbv7wuGs1QWyM26kJs.jpg",
+      "backdrop_path": "/5BVOw0s15KTPnBYUihtmPWqFZr4.jpg",
+      "overview": "佩辛丝·埃文斯从事文书工作，负责整理警方记录。她是一名患有自闭症的女性，对解决谜题特别感兴趣，对犯罪学有着神秘的迷恋和天赋——她独特的视角使她能够通过线索将线索串联起来，而其他人根本无法做到这一点。",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 433344,
+          "air_date": "2025-01-08",
+          "episode_count": 6,
+          "vote_average": 8.3,
+          "poster_path": "/kJAKX5QVCbQYxrdlq0jFUA45zuj.jpg",
+          "douban_rating": "7.2",
+          "douban_link_google": "https://m.douban.com/movie/subject/36795356/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "air_date": "2026-01-07",
+          "episode_count": 2,
+          "id": 490347,
+          "name": "第 2 季",
+          "overview": "",
+          "poster_path": "/hyIppoc9wNFoBiXxaLscdRaQaq7.jpg",
+          "season_number": 2,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37356320/",
+          "douban_link_verified": true,
+          "douban_rating": "7.3"
+        },
+        {
+          "air_date": "2027-01-06",
+          "episode_count": 8,
+          "id": 563655,
+          "name": "第 3 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 3,
+          "vote_average": 0.0
+        }
+      ]
+    },
+    {
+      "name": "不可遗忘",
+      "original_name": "Unforgotten",
+      "id": 62505,
+      "imdb_id": "tt4192812",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 80,
+          "name": "犯罪"
+        },
+        {
+          "id": 9648,
+          "name": "悬疑"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.5,
+      "vote_count": 209,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 9,
+          "logo_path": "/oz9pjTHnBUmlju8OkaTymhKbh6C.png",
+          "name": "ITV1",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.itv.com/watch/unforgotten/2a3372/",
+      "popularity": 22.6757,
+      "number_of_seasons": 7,
+      "number_of_episodes": 37,
+      "first_air_date": "2015-10-08",
+      "last_air_date": "2025-02-24",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/iPmvcL7WU98bAJiSQl6EmYk4Q3Z.jpg",
+      "backdrop_path": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
+      "overview": "　　ITV触屏悬疑犯罪题材，在一处建筑工地上发现一具39年前的男尸，警方不遗余力的追查，死者的身份到底是什么，又是谁造成了他的死亡...牵扯出所有人的肮脏过往，案子和凶手是谁已经不重要了，重要的是故事里面的每一个人。",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 66230,
+          "air_date": "2015-10-08",
+          "episode_count": 6,
+          "vote_average": 8.1,
+          "poster_path": "/tBJfGgZRcWXDx84Oz028faFi8Il.jpg",
+          "douban_rating": "8.4",
+          "douban_link_google": "https://m.douban.com/movie/subject/26340660/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 83429,
+          "air_date": "2017-01-05",
+          "episode_count": 6,
+          "vote_average": 8.3,
+          "poster_path": "/ffUB9nQ1z5hMwlUYP7uVeDB68aM.jpg",
+          "douban_rating": "9.3",
+          "douban_link_google": "https://m.douban.com/movie/subject/26702642/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 3 季",
+          "season_number": 3,
+          "id": 106374,
+          "air_date": "2018-07-15",
+          "episode_count": 6,
+          "vote_average": 8.1,
+          "poster_path": "/2gp1gHQAo7vLzg0iJdkZpQiION9.jpg",
+          "douban_rating": "8.7",
+          "douban_link_google": "https://m.douban.com/movie/subject/26989427/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 4 季",
+          "season_number": 4,
+          "id": 180981,
+          "air_date": "2021-02-23",
+          "episode_count": 6,
+          "vote_average": 8.1,
+          "poster_path": "/eH12dPUnGfoVtmdTvv0sueq9NVE.jpg",
+          "douban_rating": "8.6",
+          "douban_link_google": "https://m.douban.com/movie/subject/30330876/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 5 季",
+          "season_number": 5,
+          "id": 329452,
+          "air_date": "2023-02-27",
+          "episode_count": 6,
+          "vote_average": 7.2,
+          "poster_path": "/6CcsFFFRUt9rvGeODBLwaB8QJrZ.jpg",
+          "douban_rating": "7.7",
+          "douban_link_google": "https://m.douban.com/movie/subject/35580007/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 6 季",
+          "season_number": 6,
+          "id": 431802,
+          "air_date": "2025-02-09",
+          "episode_count": 6,
+          "vote_average": 7.3,
+          "poster_path": "/vwH7fjtP2XkW3zYkE3OaCLCFdo4.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/36343499/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": "8.2"
+        },
+        {
+          "air_date": "2027-01-03",
+          "episode_count": 1,
+          "id": 558727,
+          "name": "第 7 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 7,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/37252239/",
+          "douban_link_verified": true,
+          "douban_rating": null
+        }
+      ]
+    },
     {
       "name": "恐龙",
       "original_name": "Dinosaur",
@@ -88,7 +1023,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001ybcl",
-      "popularity": 2.2172,
+      "popularity": 2.5462,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-04-14",
@@ -123,6 +1058,192 @@
           "poster_path": null,
           "season_number": 2,
           "vote_average": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Bluey Compilations",
+      "original_name": "Bluey Compilations",
+      "id": 328337,
+      "imdb_id": null,
+      "genres": [
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 35,
+          "name": "喜剧"
+        },
+        {
+          "id": 10751,
+          "name": "家庭"
+        },
+        {
+          "id": 10762,
+          "name": "儿童"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 8.6,
+      "vote_count": 14,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 2739,
+          "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+          "name": "Disney+"
+        }
+      ],
+      "homepage": "https://www.disneyplus.com/browse/entity-e878689c-487f-4041-bd45-cc4551f0a2e5",
+      "popularity": 4.8197,
+      "number_of_seasons": 2,
+      "number_of_episodes": 9,
+      "first_air_date": "2026-07-02",
+      "last_air_date": "2026-07-02",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/gt5MDinPvpqLcMf6EjYLyUxyXfI.jpg",
+      "backdrop_path": "/9odRU37ksPlXjRzVpQUAbgvSob5.jpg",
+      "overview": "",
+      "seasons": [
+        {
+          "air_date": "2026-07-02",
+          "episode_count": 9,
+          "id": 529139,
+          "name": "第 1 季",
+          "overview": "",
+          "poster_path": "/9z1hRtu5V8QBW94mGdXRAplslmp.jpg",
+          "season_number": 1,
+          "vote_average": 0.0,
+          "douban_search_count": 1
+        },
+        {
+          "air_date": "2026-12-21",
+          "episode_count": 0,
+          "id": 566631,
+          "name": "第 2 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 2,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": null,
+          "douban_link_verified": false,
+          "douban_rating": null,
+          "failed_douban_links": [
+            "https://movie.douban.com/subject/35249459/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "豪船谋杀案",
+      "original_name": "The Good Ship Murder",
+      "id": 236572,
+      "imdb_id": "tt26346233",
+      "genres": [
+        {
+          "id": 9648,
+          "name": "悬疑"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 80,
+          "name": "犯罪"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 6.0,
+      "vote_count": 17,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 99,
+          "logo_path": "/tAOMutfVve2or2LTYQfIa42sc33.png",
+          "name": "5",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.channel5.com/show/the-good-ship-murder",
+      "popularity": 8.6196,
+      "number_of_seasons": 4,
+      "number_of_episodes": 24,
+      "first_air_date": "2023-10-13",
+      "last_air_date": "2026-12-18",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/4AjntsRc9qJcdK8jt7OCkr8fL0w.jpg",
+      "backdrop_path": "/3PO1O0miONTZwjmUJyoyriVC4ww.jpg",
+      "overview": "　　Channel 5八集新剧《豪船谋杀案》(The Good Ship Murder)于日前披露详情。凭借《X音素》成就歌手梦、近年来转换赛道开始参演肥皂剧的 Shayne Ward将与《视点》女主 Catherine Tyldesley 搭档，共同领街本剧。\n\n　　剧中，Shayne 将饰演Jack Grayling，他曾经是名刑事调查员，但如今在一艘豪华地中海游轮上追逐成为一名歌舞歌手的梦想。然而船上接连发生的谋杀案，让他必须重操旧业。在Catherine 饰演的大副 “Kate Woods”的帮助下，这对不着调的二人组联手侦破了一系列案件。\n\n　　被描述为“巧妙、快节奏、充满活力” 的本剧以一艘豪华游轮为背景，它的目的地是每个人都喜欢的地中海热门度假胜地；船上充满了阴谋、竞争、魅力、金钱和阶级鸿沟，但它的新晋歌舞表演歌手、曾经的侦探“Jack”（Shayne 饰演）很快发现这里暗藏汹涌。\n\n　　而刚刚被提拔为大副的Kate行事干练、具有野心，她被男性为主的船队所包围，并且想要证明自己的存在。当一名乘客在游艇第一个停靠地被发现遇害后，Kate 意识到自己的工作陷入了危险，而Jack发现自己又回到了以前作为侦探的生活。",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 359869,
+          "air_date": "2023-10-12",
+          "episode_count": 8,
+          "vote_average": 8.6,
+          "poster_path": "/xccJFmXcds23Fq9mhRKUuL7uClH.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/36571138/",
+          "overview": "",
+          "douban_link_verified": true
+        },
+        {
+          "name": "第 2 季",
+          "season_number": 2,
+          "id": 433374,
+          "air_date": "2025-01-09",
+          "episode_count": 7,
+          "vote_average": 5.1,
+          "poster_path": "/4AjntsRc9qJcdK8jt7OCkr8fL0w.jpg",
+          "douban_rating": null,
+          "douban_link_google": "https://m.douban.com/movie/subject/37183699/",
+          "overview": "",
+          "douban_link_verified": true,
+          "last_douban_rating_fetch": "2026-12-24T06:10:54+08:00"
+        },
+        {
+          "air_date": "2025-12-27",
+          "episode_count": 1,
+          "id": 491436,
+          "name": "第 3 季",
+          "overview": "",
+          "poster_path": "/5BWy4kmkTC2wwBOSrBEq4TeEH2.jpg",
+          "season_number": 3,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38399460/",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-24T06:11:01+08:00"
+        },
+        {
+          "air_date": "2026-12-18",
+          "episode_count": 1,
+          "id": 565373,
+          "name": "第 4 季",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 4,
+          "vote_average": 0.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38432427/",
+          "douban_link_verified": true,
+          "douban_rating": null,
+          "last_douban_rating_fetch": "2026-12-20T06:12:17+08:00"
         }
       ]
     },
@@ -165,7 +1286,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/channel/sky-one/the-trip-to",
-      "popularity": 7.5388,
+      "popularity": 8.403,
       "number_of_seasons": 5,
       "number_of_episodes": 30,
       "first_air_date": "2010-11-01",
@@ -255,6 +1376,72 @@
       ]
     },
     {
+      "name": "哈米什谜案",
+      "original_name": "Who the Hell Is Hamish?",
+      "id": 331480,
+      "imdb_id": "tt44082819",
+      "genres": [
+        {
+          "id": 80,
+          "name": "犯罪"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 7.6,
+      "vote_count": 8,
+      "origin_country": [
+        "AU",
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 5506,
+          "logo_path": "/wFVDi1bYoyriigHFKIRSdJ9l8kD.png",
+          "name": "Paramount+",
+          "origin_country": "AU"
+        },
+        {
+          "id": 6100,
+          "logo_path": "/fi83B1oztoS47xxcemFdPMhIzK.png",
+          "name": "Paramount+",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.paramountplus.com/shows/who-the-hell-is-hamish",
+      "popularity": 5.1434,
+      "number_of_seasons": 1,
+      "number_of_episodes": 6,
+      "first_air_date": "2026-12-10",
+      "last_air_date": "2026-12-10",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/d4sCv6vNo3A7H3SfhWS9W1yNWcv.jpg",
+      "backdrop_path": "/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "overview": "哈米什从加拿大返回澳大利亚，将目标锁定在刚离婚、育有三个儿子的单亲母亲贝克身上。当贝克逐渐发现他的言行疑点重重，一场横跨多个国家、涉案金额疑超7000万美元的诈骗骗局也随之浮出水面。取材自真实诈骗案件及诈骗犯哈米什·麦克拉伦的经历。",
+      "seasons": [
+        {
+          "air_date": "2026-12-10",
+          "episode_count": 6,
+          "id": 536016,
+          "name": "第 1 季",
+          "overview": "哈米什从加拿大返回澳大利亚，将目标锁定在刚离婚、育有三个儿子的单亲母亲贝克身上。当贝克逐渐发现他的言行疑点重重，一场横跨多个国家、涉案金额疑超7000万美元的诈骗骗局也随之浮出水面。",
+          "poster_path": "/d4sCv6vNo3A7H3SfhWS9W1yNWcv.jpg",
+          "season_number": 1,
+          "vote_average": 7.0,
+          "douban_search_count": 1,
+          "douban_link_google": "https://movie.douban.com/subject/38599952/",
+          "douban_link_verified": true,
+          "douban_rating": null
+        }
+      ]
+    },
+    {
       "name": "斯特莱克探案集：流动的墓碑",
       "original_name": "Strike",
       "id": 72748,
@@ -289,7 +1476,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "popularity": 32.3732,
+      "popularity": 32.6624,
       "number_of_seasons": 7,
       "number_of_episodes": 24,
       "first_air_date": "2017-08-27",
@@ -417,7 +1604,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.24,
-      "vote_count": 366,
+      "vote_count": 368,
       "origin_country": [
         "GB"
       ],
@@ -430,7 +1617,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0B5NPSW6C",
-      "popularity": 16.83,
+      "popularity": 16.6115,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2022-10-28",
@@ -560,8 +1747,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.03,
-      "vote_count": 91,
+      "vote_average": 6.0,
+      "vote_count": 92,
       "origin_country": [
         "GB",
         "US"
@@ -575,13 +1762,13 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81696435",
-      "popularity": 23.9991,
+      "popularity": 25.014,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2026-12-01",
       "last_air_date": "2026-12-01",
       "in_production": true,
-      "status": "Ended",
+      "status": "Returning Series",
       "adult": false,
       "poster_path": "/57HDehyGb3HDLah0infmvT8padS.jpg",
       "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
@@ -601,6 +1788,79 @@
           "douban_link_verified": true,
           "douban_rating": "5.2",
           "last_douban_rating_fetch": "2026-12-13T06:06:13+08:00"
+        }
+      ]
+    },
+    {
+      "name": "杰克·赖特的遗嘱",
+      "original_name": "I, Jack Wright",
+      "id": 262899,
+      "imdb_id": "tt31259038",
+      "genres": [
+        {
+          "id": 80,
+          "name": "犯罪"
+        },
+        {
+          "id": 9648,
+          "name": "悬疑"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "type": "Scripted",
+      "vote_average": 5.31,
+      "vote_count": 36,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "networks": [
+        {
+          "id": 3515,
+          "logo_path": "/m3nXtX3soai1LiD0GVOjmGu3mMW.png",
+          "name": "U&Alibi",
+          "origin_country": "GB"
+        }
+      ],
+      "homepage": "https://www.nowtv.com/ie/online/i-jack-wright/iYEQZ1fR3ZWGiW74iw3wCh/iYsxVPHCfSwksS9HN77iWh/seasons/1",
+      "popularity": 7.8297,
+      "number_of_seasons": 2,
+      "number_of_episodes": 12,
+      "first_air_date": "2025-04-23",
+      "last_air_date": "2026-12-01",
+      "in_production": true,
+      "status": "Returning Series",
+      "adult": false,
+      "poster_path": "/wKHgEA42YHkRZeRrv3q482f20t0.jpg",
+      "backdrop_path": "/eDB1CCNcxnFANadgiWyFlzaqvK6.jpg",
+      "overview": "本剧由两度BAFTA提名的西姆饰演格雷·赖特。当杰克·赖特最终遗嘱内容公诸于世时，其第三任妻子萨莉（阿穆卡·伯德饰）与儿子们震惊地发现，他们竟被大幅排除在巨额遗产继承权之外。随着摩根总督察与琼斯警探深入调查此案，发现杰克的死因实为谋杀。他们将调查重点转向赖特家族，揭开一场酝酿多年的家族纷争序幕。",
+      "seasons": [
+        {
+          "name": "第 1 季",
+          "season_number": 1,
+          "id": 408512,
+          "air_date": "2025-04-23",
+          "episode_count": 6,
+          "vote_average": 7.6,
+          "poster_path": "/sEwgZhopTvqObFFNcAGP1K9UKHo.jpg",
+          "douban_link_google": "https://m.douban.com/movie/subject/36707724/",
+          "overview": "",
+          "douban_link_verified": true,
+          "douban_rating": "6.7"
+        },
+        {
+          "air_date": "2026-12-01",
+          "episode_count": 6,
+          "id": 562810,
+          "name": "第 2 季",
+          "overview": "",
+          "poster_path": "/uDWXiXvKCN8eUJ3fTKI6zTIuXza.jpg",
+          "season_number": 2,
+          "vote_average": 0.0,
+          "douban_search_count": 1
         }
       ]
     },
@@ -633,7 +1893,7 @@
       "networks": [
         {
           "id": 14,
-          "logo_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png",
+          "logo_path": "/hp2Fs7AIdsMlEjiDUC1V8Ows2jM.png",
           "name": "PBS",
           "origin_country": "US"
         },
@@ -645,7 +1905,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/miss-scarlet/watch-online",
-      "popularity": 15.471,
+      "popularity": 15.6108,
       "number_of_seasons": 7,
       "number_of_episodes": 42,
       "first_air_date": "2020-03-31",
@@ -799,8 +2059,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.4,
-      "vote_count": 356,
+      "vote_average": 7.43,
+      "vote_count": 357,
       "origin_country": [
         "GB"
       ],
@@ -814,7 +2074,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b01pvmf6",
-      "popularity": 73.1376,
+      "popularity": 71.1663,
       "number_of_seasons": 15,
       "number_of_episodes": 120,
       "first_air_date": "2011-10-25",
@@ -1125,7 +2385,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0032s6v",
-      "popularity": 2.537,
+      "popularity": 2.9378,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-11-20",
@@ -1181,7 +2441,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 11.1942,
+      "popularity": 11.4448,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-11-14",
@@ -1250,7 +2510,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/p01s711r",
-      "popularity": 46.7598,
+      "popularity": 45.3423,
       "number_of_seasons": 11,
       "number_of_episodes": 62,
       "first_air_date": "2013-03-10",
@@ -1441,7 +2701,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/gp/video/detail/B0F8LWL532",
-      "popularity": 8.5252,
+      "popularity": 9.3342,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-07-25",
@@ -1521,7 +2781,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81682935",
-      "popularity": 21.8542,
+      "popularity": 21.146,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-12-05",
@@ -1599,7 +2859,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/sweetpea",
-      "popularity": 20.5669,
+      "popularity": 20.473,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-10-10",
@@ -1671,7 +2931,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0028mhs",
-      "popularity": 12.8145,
+      "popularity": 12.9697,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-03-23",
@@ -1745,7 +3005,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0030tpd",
-      "popularity": 3.7829,
+      "popularity": 3.8336,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-23",
@@ -1801,7 +3061,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/the-forsytes",
-      "popularity": 7.2114,
+      "popularity": 7.7042,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2025-10-20",
@@ -1944,7 +3204,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0c99012",
-      "popularity": 5.5087,
+      "popularity": 6.4168,
       "number_of_seasons": 2,
       "number_of_episodes": 9,
       "first_air_date": "2022-06-21",
@@ -2080,7 +3340,7 @@
         }
       ],
       "homepage": "https://acorn.tv/signoravolpe/",
-      "popularity": 5.4453,
+      "popularity": 5.9211,
       "number_of_seasons": 3,
       "number_of_episodes": 9,
       "first_air_date": "2022-05-02",
@@ -2166,7 +3426,7 @@
         }
       ],
       "homepage": "https://www.sphere-abacus.com/programme/4440/pierre",
-      "popularity": 2.1516,
+      "popularity": 3.0846,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-10-05",
@@ -2222,7 +3482,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stm3",
-      "popularity": 3.102,
+      "popularity": 2.8393,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-10-04",
@@ -2278,7 +3538,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/war",
-      "popularity": 16.8434,
+      "popularity": 17.3561,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-02",
@@ -2360,7 +3620,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 9.006,
+      "popularity": 10.0503,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-10-02",
@@ -2419,7 +3679,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.8658,
+      "popularity": 4.6889,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-30",
@@ -2464,7 +3724,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.63,
-      "vote_count": 155,
+      "vote_count": 156,
       "origin_country": [
         "GB"
       ],
@@ -2478,7 +3738,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0f2cxpr",
-      "popularity": 17.6797,
+      "popularity": 16.5723,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2023-03-27",
@@ -2589,7 +3849,7 @@
         }
       ],
       "homepage": "https://www.rte.ie/player/series/tall-tales-and-murder/10014528-00-0000",
-      "popularity": 3.1975,
+      "popularity": 3.1236,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-27",
@@ -2645,7 +3905,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b006mw70",
-      "popularity": 19.5419,
+      "popularity": 18.2737,
       "number_of_seasons": 15,
       "number_of_episodes": 104,
       "first_air_date": "2006-10-06",
@@ -2923,7 +4183,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b09trrn9",
-      "popularity": 15.8843,
+      "popularity": 14.7303,
       "number_of_seasons": 6,
       "number_of_episodes": 60,
       "first_air_date": "2018-02-26",
@@ -3047,7 +4307,7 @@
         }
       ],
       "homepage": "https://www.hbomax.com/gb/en/show/e8d516df-be68-42a3-8180-82a4b56ff589",
-      "popularity": 7.1839,
+      "popularity": 8.6042,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-09-21",
@@ -3106,7 +4366,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/the-blame/10a3705",
-      "popularity": 4.5287,
+      "popularity": 4.826,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-20",
@@ -3161,7 +4421,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002y5lq",
-      "popularity": 2.6677,
+      "popularity": 2.7248,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-20",
@@ -3207,7 +4467,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.68,
-      "vote_count": 1409,
+      "vote_count": 1411,
       "origin_country": [
         "GB",
         "US"
@@ -3228,7 +4488,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/mobland",
-      "popularity": 102.8038,
+      "popularity": 100.5089,
       "number_of_seasons": 3,
       "number_of_episodes": 21,
       "first_air_date": "2025-03-30",
@@ -3314,7 +4574,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/all-creatures-great-and-small/",
-      "popularity": 27.2472,
+      "popularity": 28.6959,
       "number_of_seasons": 7,
       "number_of_episodes": 49,
       "first_air_date": "2020-09-01",
@@ -3436,7 +4696,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.1,
-      "vote_count": 1209,
+      "vote_count": 1213,
       "origin_country": [
         "GB"
       ],
@@ -3449,7 +4709,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
-      "popularity": 69.2259,
+      "popularity": 67.1457,
       "number_of_seasons": 6,
       "number_of_episodes": 36,
       "first_air_date": "2022-04-01",
@@ -3569,7 +4829,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.3479,
+      "popularity": 4.288,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-09-15",
@@ -3624,7 +4884,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/saturday-night-live-uk",
-      "popularity": 5.6285,
+      "popularity": 5.3301,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2026-03-21",
@@ -3765,7 +5025,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/iplayer/episodes/b08bzfnh/numberblocks?seriesId=m000t16j",
-      "popularity": 20.2056,
+      "popularity": 20.8229,
       "number_of_seasons": 14,
       "number_of_episodes": 185,
       "first_air_date": "2017-01-23",
@@ -4095,7 +5355,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.88,
-      "vote_count": 1135,
+      "vote_count": 1136,
       "origin_country": [
         "GB"
       ],
@@ -4108,7 +5368,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81437051",
-      "popularity": 30.5876,
+      "popularity": 29.5062,
       "number_of_seasons": 3,
       "number_of_episodes": 16,
       "first_air_date": "2024-03-07",
@@ -4194,7 +5454,7 @@
         }
       ],
       "homepage": "https://www.itv.com/hub/trigger-point/10a0591",
-      "popularity": 7.3958,
+      "popularity": 7.5767,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2022-01-23",
@@ -4294,7 +5554,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p09pm77q",
-      "popularity": 11.1532,
+      "popularity": 12.9906,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2021-08-29",
@@ -4405,7 +5665,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/the-undeclared-war",
-      "popularity": 6.0736,
+      "popularity": 5.6487,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-06-30",
@@ -4482,7 +5742,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 14.8219,
+      "popularity": 14.3397,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-07-16",
@@ -4562,7 +5822,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0022wvz",
-      "popularity": 13.6546,
+      "popularity": 15.4203,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-09-25",
@@ -4635,7 +5895,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/hit-point/watch-online",
-      "popularity": 2.8518,
+      "popularity": 3.2479,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-08-13",
@@ -4693,7 +5953,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81658840",
-      "popularity": 3.3617,
+      "popularity": 3.5843,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-08-07",
@@ -4815,7 +6075,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/the-chelsea-detective/watch-online",
-      "popularity": 12.8186,
+      "popularity": 12.5088,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2022-02-07",
@@ -4923,7 +6183,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/benidorm-is-murder",
-      "popularity": 1.8825,
+      "popularity": 1.908,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-30",
@@ -5035,7 +6295,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0db975h",
-      "popularity": 2.7448,
+      "popularity": 2.3466,
       "number_of_seasons": 3,
       "number_of_episodes": 9,
       "first_air_date": "2022-12-01",
@@ -5122,7 +6382,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/the-crow-girl",
-      "popularity": 5.0805,
+      "popularity": 4.7908,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-01-16",
@@ -5191,7 +6451,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002xhy2",
-      "popularity": 5.4186,
+      "popularity": 5.071,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-17",
@@ -5246,7 +6506,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002xxgf",
-      "popularity": 2.23,
+      "popularity": 2.2314,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-17",
@@ -5305,7 +6565,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/insomnia/",
-      "popularity": 6.0058,
+      "popularity": 6.5072,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-05-23",
@@ -5384,7 +6644,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.0035,
+      "popularity": 3.6564,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-07-12",
@@ -5438,7 +6698,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.6muy4la7lj1omu5nci4bt2m66",
-      "popularity": 12.5736,
+      "popularity": 12.7319,
       "number_of_seasons": 5,
       "number_of_episodes": 40,
       "first_air_date": "2020-05-01",
@@ -5519,86 +6779,6 @@
       ]
     },
     {
-      "name": "Bluey Compilations",
-      "original_name": "Bluey Compilations",
-      "id": 328337,
-      "imdb_id": null,
-      "genres": [
-        {
-          "id": 16,
-          "name": "动画"
-        },
-        {
-          "id": 35,
-          "name": "喜剧"
-        },
-        {
-          "id": 10751,
-          "name": "家庭"
-        },
-        {
-          "id": 10762,
-          "name": "儿童"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 8.6,
-      "vote_count": 14,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 2739,
-          "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
-          "name": "Disney+"
-        }
-      ],
-      "homepage": "https://www.disneyplus.com/browse/entity-e878689c-487f-4041-bd45-cc4551f0a2e5",
-      "popularity": 4.6665,
-      "number_of_seasons": 2,
-      "number_of_episodes": 9,
-      "first_air_date": "2026-07-02",
-      "last_air_date": "2026-07-02",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/gt5MDinPvpqLcMf6EjYLyUxyXfI.jpg",
-      "backdrop_path": "/9odRU37ksPlXjRzVpQUAbgvSob5.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "air_date": "2026-07-02",
-          "episode_count": 9,
-          "id": 529139,
-          "name": "第 1 季",
-          "overview": "",
-          "poster_path": "/9z1hRtu5V8QBW94mGdXRAplslmp.jpg",
-          "season_number": 1,
-          "vote_average": 0.0,
-          "douban_search_count": 1
-        },
-        {
-          "air_date": "2026-12-21",
-          "episode_count": 0,
-          "id": 566631,
-          "name": "第 2 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 2,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": null,
-          "douban_link_verified": false,
-          "douban_rating": null,
-          "failed_douban_links": [
-            "https://movie.douban.com/subject/35249459/"
-          ]
-        }
-      ]
-    },
-    {
       "name": "牧师神探",
       "original_name": "Grantchester",
       "id": 61457,
@@ -5633,7 +6813,7 @@
         }
       ],
       "homepage": "https://www.itv.com/itvplayer/grantchester",
-      "popularity": 19.8972,
+      "popularity": 18.6758,
       "number_of_seasons": 11,
       "number_of_episodes": 74,
       "first_air_date": "2014-10-06",
@@ -5828,7 +7008,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/gwed/10a1909",
-      "popularity": 2.8168,
+      "popularity": 3.9689,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-02-05",
@@ -5916,7 +7096,7 @@
         }
       ],
       "homepage": "https://www.hulu.com/series/alice-and-steve-3110807c-3d09-4ab8-9644-a4147b5dad92?dl",
-      "popularity": 3.2063,
+      "popularity": 3.4674,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-06-08",
@@ -6100,7 +7280,7 @@
         }
       ],
       "homepage": "https://www.sonypicturestelevision-kids.com/brand/octonauts",
-      "popularity": 44.9132,
+      "popularity": 45.1917,
       "number_of_seasons": 11,
       "number_of_episodes": 258,
       "first_air_date": "2010-10-05",
@@ -6341,7 +7521,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81154899",
-      "popularity": 8.9559,
+      "popularity": 9.7839,
       "number_of_seasons": 6,
       "number_of_episodes": 148,
       "first_air_date": "2021-09-07",
@@ -6462,8 +7642,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.49,
-      "vote_count": 400,
+      "vote_average": 7.5,
+      "vote_count": 401,
       "origin_country": [
         "GB"
       ],
@@ -6477,7 +7657,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0020bv6",
-      "popularity": 11.7473,
+      "popularity": 11.5038,
       "number_of_seasons": 3,
       "number_of_episodes": 12,
       "first_air_date": "2024-07-10",
@@ -6614,7 +7794,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stj0",
-      "popularity": 2.8965,
+      "popularity": 2.5232,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-05-23",
@@ -6733,7 +7913,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0029db3",
-      "popularity": 6.5673,
+      "popularity": 6.4107,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-05-25",
@@ -6802,7 +7982,7 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/rivals/4MoVqX2aLYpm",
-      "popularity": 27.3362,
+      "popularity": 27.4764,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2024-10-18",
@@ -6871,7 +8051,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-hardacres",
-      "popularity": 7.7713,
+      "popularity": 7.9191,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-10-07",
@@ -6946,7 +8126,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B0H3KLZ761",
-      "popularity": 15.0711,
+      "popularity": 14.729,
       "number_of_seasons": 3,
       "number_of_episodes": 13,
       "first_air_date": "2019-05-31",
@@ -7093,7 +8273,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81708404",
-      "popularity": 7.9705,
+      "popularity": 8.2064,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-05-07",
@@ -7148,7 +8328,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0024pyy",
-      "popularity": 6.2714,
+      "popularity": 6.8572,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-05",
@@ -7221,7 +8401,7 @@
         }
       ],
       "homepage": "http://www.channel5.com/show/peppa-pig",
-      "popularity": 78.473,
+      "popularity": 74.8949,
       "number_of_seasons": 9,
       "number_of_episodes": 492,
       "first_air_date": "2004-05-31",
@@ -7429,7 +8609,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/prisoner",
-      "popularity": 6.0832,
+      "popularity": 7.2597,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-04-30",
@@ -7550,7 +8730,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/secret-service/10a3104",
-      "popularity": 6.9132,
+      "popularity": 7.5533,
       "number_of_seasons": 1,
       "number_of_episodes": 5,
       "first_air_date": "2026-04-27",
@@ -7677,7 +8857,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.2xp2k3if93s921ariv5tlhr1p",
-      "popularity": 5.5945,
+      "popularity": 5.2453,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-04-24",
@@ -7736,7 +8916,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1sbjeoma6tvxgda6l0h4bb0x3",
-      "popularity": 7.6853,
+      "popularity": 7.2423,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-01-10",
@@ -7862,7 +9042,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002stld",
-      "popularity": 2.6224,
+      "popularity": 3.2295,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-04-20",
@@ -7907,8 +9087,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 5.89,
-      "vote_count": 32,
+      "vote_average": 5.96,
+      "vote_count": 33,
       "origin_country": [
         "GB"
       ],
@@ -7922,7 +9102,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/bergerac/watch-online",
-      "popularity": 7.2383,
+      "popularity": 7.8362,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-27",
@@ -7992,7 +9172,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/big-mood",
-      "popularity": 2.2604,
+      "popularity": 2.5237,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-03-28",
@@ -8131,7 +9311,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.1117,
+      "popularity": 3.1541,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-04-07",
@@ -8193,7 +9373,7 @@
         }
       ],
       "homepage": "https://neiloseman.com/showcase/showcase-ren",
-      "popularity": 4.8492,
+      "popularity": 4.9044,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2016-03-01",
@@ -8296,7 +9476,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/the-teacher/",
-      "popularity": 5.1977,
+      "popularity": 5.771,
       "number_of_seasons": 3,
       "number_of_episodes": 12,
       "first_air_date": "2022-01-31",
@@ -8439,7 +9619,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/grace/2a7610/2a7610a0001",
-      "popularity": 13.3337,
+      "popularity": 14.9592,
       "number_of_seasons": 6,
       "number_of_episodes": 20,
       "first_air_date": "2021-03-14",
@@ -8566,7 +9746,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001jg5h",
-      "popularity": 15.4166,
+      "popularity": 15.6709,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2023-02-24",
@@ -8671,7 +9851,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002s5zy",
-      "popularity": 5.4097,
+      "popularity": 5.1129,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-22",
@@ -8731,7 +9911,7 @@
         }
       ],
       "homepage": "https://uktvplay.co.uk/shows/the-marlow-murder-club/watch-online",
-      "popularity": 7.3368,
+      "popularity": 7.2518,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2024-03-06",
@@ -8816,7 +9996,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001wjyk",
-      "popularity": 4.7895,
+      "popularity": 5.2426,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2024-02-20",
@@ -8889,8 +10069,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.3,
-      "vote_count": 60,
+      "vote_average": 8.31,
+      "vote_count": 61,
       "origin_country": [
         "GB"
       ],
@@ -8904,7 +10084,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002qkp1",
-      "popularity": 13.6498,
+      "popularity": 14.371,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2026-03-15",
@@ -8959,7 +10139,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/a-woman-of-substance",
-      "popularity": 6.0921,
+      "popularity": 5.8787,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2026-03-11",
@@ -9018,7 +10198,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/ellis",
-      "popularity": 5.9445,
+      "popularity": 6.4413,
       "number_of_seasons": 2,
       "number_of_episodes": 7,
       "first_air_date": "2024-10-31",
@@ -9080,7 +10260,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.56,
+      "vote_average": 7.6,
       "vote_count": 377,
       "origin_country": [
         "GB"
@@ -9095,7 +10275,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m00085sx",
-      "popularity": 14.3149,
+      "popularity": 14.0192,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2019-09-03",
@@ -9180,7 +10360,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/gone/10a6279/upcoming",
-      "popularity": 7.8238,
+      "popularity": 8.7837,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-03-08",
@@ -9225,7 +10405,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.73,
-      "vote_count": 365,
+      "vote_count": 366,
       "origin_country": [
         "GB",
         "US"
@@ -9239,7 +10419,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0G2BVD2YT",
-      "popularity": 14.7342,
+      "popularity": 15.4098,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2026-03-04",
@@ -9326,7 +10506,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 44.0225,
+      "popularity": 42.1982,
       "number_of_seasons": 7,
       "number_of_episodes": 182,
       "first_air_date": "2002-01-05",
@@ -9463,7 +10643,7 @@
       "networks": [
         {
           "id": 13,
-          "logo_path": "/aYkLXz4dxHgOrFNH7Jv7Cpy56Ms.png",
+          "logo_path": "/i0e7qsKhCcB6EJy0qvjhnFB2lgp.png",
           "name": "Nickelodeon",
           "origin_country": "US"
         },
@@ -9474,7 +10654,7 @@
         }
       ],
       "homepage": "https://www.nick.com/shows/loud-house",
-      "popularity": 62.4971,
+      "popularity": 55.248,
       "number_of_seasons": 10,
       "number_of_episodes": 407,
       "first_air_date": "2016-05-02",
@@ -9695,7 +10875,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0021ctf",
-      "popularity": 2.5306,
+      "popularity": 2.4872,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2024-08-19",
@@ -9778,7 +10958,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/professor-t/7a0171",
-      "popularity": 11.6834,
+      "popularity": 11.1294,
       "number_of_seasons": 5,
       "number_of_episodes": 30,
       "first_air_date": "2021-07-18",
@@ -10060,10 +11240,10 @@
       "vote_average": 7.9,
       "vote_count": 17,
       "origin_country": [
-        "FR",
         "CN",
         "GB",
-        "US"
+        "US",
+        "FR"
       ],
       "original_language": "en",
       "networks": [
@@ -10074,7 +11254,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81014532",
-      "popularity": 13.9079,
+      "popularity": 12.5979,
       "number_of_seasons": 7,
       "number_of_episodes": 77,
       "first_air_date": "2022-04-12",
@@ -10224,7 +11404,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.95,
-      "vote_count": 98,
+      "vote_count": 99,
       "origin_country": [
         "GB"
       ],
@@ -10243,7 +11423,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002q765",
-      "popularity": 8.5379,
+      "popularity": 7.8884,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-02-09",
@@ -10419,7 +11599,7 @@
         }
       ],
       "homepage": "https://simonscat.com/",
-      "popularity": 8.0599,
+      "popularity": 7.9788,
       "number_of_seasons": 19,
       "number_of_episodes": 147,
       "first_air_date": "2008-03-04",
@@ -10874,7 +12054,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 14.5231,
+      "popularity": 12.6883,
       "number_of_seasons": 14,
       "number_of_episodes": 243,
       "first_air_date": "2013-01-04",
@@ -11226,7 +12406,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/after-the-flood/10a1446",
-      "popularity": 4.6245,
+      "popularity": 4.4656,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-01-10",
@@ -11307,7 +12487,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/piglets/10a4958",
-      "popularity": 2.4753,
+      "popularity": 2.782,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-07-20",
@@ -11431,7 +12611,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.1dg08zn0g3zx52hs8npoj5qe3",
-      "popularity": 15.0006,
+      "popularity": 15.5642,
       "number_of_seasons": 2,
       "number_of_episodes": 15,
       "first_air_date": "2023-06-28",
@@ -11484,7 +12664,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.59,
+      "vote_average": 7.6,
       "vote_count": 271,
       "origin_country": [
         "GB"
@@ -11499,7 +12679,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/p0118t80",
-      "popularity": 47.5189,
+      "popularity": 44.0888,
       "number_of_seasons": 15,
       "number_of_episodes": 117,
       "first_air_date": "2012-01-15",
@@ -11724,7 +12904,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.67,
+      "vote_average": 6.7,
       "vote_count": 126,
       "origin_country": [
         "GB"
@@ -11738,13 +12918,13 @@
         }
       ],
       "homepage": "https://www.disneyplus.com/series/a-thousand-blows/u6avjk5gAMtM",
-      "popularity": 7.4749,
+      "popularity": 8.2425,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2025-02-21",
       "last_air_date": "2026-01-09",
       "in_production": true,
-      "status": "Ended",
+      "status": "Canceled",
       "adult": false,
       "poster_path": "/598wQ3wr0fxpGemkR7ZVFTuHPXg.jpg",
       "backdrop_path": "/wSGkPylFW731ZPAMP6XMAzJ5CcJ.jpg",
@@ -11801,7 +12981,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.7,
+      "vote_average": 7.68,
       "vote_count": 150,
       "origin_country": [
         "GB"
@@ -11816,7 +12996,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/b03pmw4m",
-      "popularity": 40.8472,
+      "popularity": 36.9872,
       "number_of_seasons": 13,
       "number_of_episodes": 140,
       "first_air_date": "2013-01-14",
@@ -12033,7 +13213,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0ff7v49",
-      "popularity": 3.1092,
+      "popularity": 3.5118,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2023-05-05",
@@ -12142,88 +13322,6 @@
       ]
     },
     {
-      "name": "奇探佩辛丝",
-      "original_name": "Patience",
-      "id": 279603,
-      "imdb_id": "tt31495377",
-      "genres": [
-        {
-          "id": 18,
-          "name": "剧情"
-        },
-        {
-          "id": 80,
-          "name": "犯罪"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 7.1,
-      "vote_count": 77,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 26,
-          "logo_path": "/7Ai64ZDaVbGDtm7f0QSZAKohjk4.png",
-          "name": "Channel 4",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.channel4.com/programmes/patience/",
-      "popularity": 12.2387,
-      "number_of_seasons": 3,
-      "number_of_episodes": 22,
-      "first_air_date": "2025-01-08",
-      "last_air_date": "2026-01-29",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/fsmdmK8STLbv7wuGs1QWyM26kJs.jpg",
-      "backdrop_path": "/5BVOw0s15KTPnBYUihtmPWqFZr4.jpg",
-      "overview": "佩辛丝·埃文斯从事文书工作，负责整理警方记录。她是一名患有自闭症的女性，对解决谜题特别感兴趣，对犯罪学有着神秘的迷恋和天赋——她独特的视角使她能够通过线索将线索串联起来，而其他人根本无法做到这一点。",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 433344,
-          "air_date": "2025-01-08",
-          "episode_count": 6,
-          "vote_average": 8.3,
-          "poster_path": "/kJAKX5QVCbQYxrdlq0jFUA45zuj.jpg",
-          "douban_rating": "7.2",
-          "douban_link_google": "https://m.douban.com/movie/subject/36795356/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "air_date": "2026-01-07",
-          "episode_count": 2,
-          "id": 490347,
-          "name": "第 2 季",
-          "overview": "",
-          "poster_path": "/hyIppoc9wNFoBiXxaLscdRaQaq7.jpg",
-          "season_number": 2,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37356320/",
-          "douban_link_verified": true,
-          "douban_rating": "7.3"
-        },
-        {
-          "air_date": "2027-01-06",
-          "episode_count": 8,
-          "id": 563655,
-          "name": "第 3 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 3,
-          "vote_average": 0.0
-        }
-      ]
-    },
-    {
       "name": "你能保密吗？",
       "original_name": "Can You Keep a Secret?",
       "id": 262361,
@@ -12250,7 +13348,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002hzgb",
-      "popularity": 1.8925,
+      "popularity": 1.8973,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-01-07",
@@ -12275,326 +13373,6 @@
           "douban_link_google": "https://movie.douban.com/subject/37134087/",
           "douban_link_verified": true,
           "douban_rating": "7.5"
-        }
-      ]
-    },
-    {
-      "name": "滑铁卢路",
-      "original_name": "Waterloo Road",
-      "id": 2802,
-      "imdb_id": "tt0487189",
-      "genres": [
-        {
-          "id": 18,
-          "name": "剧情"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 7.1,
-      "vote_count": 37,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 4,
-          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
-          "name": "BBC One",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.bbc.co.uk/programmes/b006t1p7",
-      "popularity": 37.6269,
-      "number_of_seasons": 18,
-      "number_of_episodes": 262,
-      "first_air_date": "2006-03-09",
-      "last_air_date": "2026-01-27",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/gZoVJ0iVcyFDtrS8a7vFaiQfNa8.jpg",
-      "backdrop_path": "/nrPF2UwtuP7mv5pgRADJ2tXHiPG.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 9085,
-          "air_date": "2006-03-09",
-          "episode_count": 8,
-          "vote_average": 7.3,
-          "poster_path": "/MV2X0bbhnXEqikzETy1xkJbOiy.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/2279076/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 9086,
-          "air_date": "2007-01-18",
-          "episode_count": 12,
-          "vote_average": 7.3,
-          "poster_path": "/xN1Qos3U2FDnpItcYodem2AdMXc.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369261/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/36407249/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 3 季",
-          "season_number": 3,
-          "id": 9084,
-          "air_date": "2007-10-11",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/zbwBg7Hrv3pUvn7ILREz6AEoNHD.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369260/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/25819720/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 4 季",
-          "season_number": 4,
-          "id": 9087,
-          "air_date": "2009-01-07",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/3OyQfu6NYEeHJTJcbJUsET01wVV.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369259/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/37023157/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 5 季",
-          "season_number": 5,
-          "id": 9088,
-          "air_date": "2009-10-28",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/fpzXP9fYyIa7f6oUdHbAlzYNMJ9.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/36910632/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 6 季",
-          "season_number": 6,
-          "id": 9089,
-          "air_date": "2010-09-01",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/dTJjTBTX8QyUK4kBoabJ2LcmvRg.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369258/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/36910632/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 7 季",
-          "season_number": 7,
-          "id": 9090,
-          "air_date": "2011-05-04",
-          "episode_count": 30,
-          "vote_average": 0.0,
-          "poster_path": "/8rFYoci5ZUTmkblr7kO6oBwg3oh.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369257/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/36910632/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 8 季",
-          "season_number": 8,
-          "id": 9091,
-          "air_date": "2012-08-23",
-          "episode_count": 30,
-          "vote_average": 0.0,
-          "poster_path": "/vtazjFbKIY5D0KZu5UXB4vDTCov.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369256/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/2279076/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 9 季",
-          "season_number": 9,
-          "id": 9092,
-          "air_date": "2013-09-05",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/lo7qAuzP6QNitmMl3v6sezgFJeQ.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/25819720/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 10 季",
-          "season_number": 10,
-          "id": 63011,
-          "air_date": "2014-10-15",
-          "episode_count": 20,
-          "vote_average": 0.0,
-          "poster_path": "/sxLPcZ5HXxXhuEos5fh42jglJ74.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/37369255/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/36407249/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 11 季",
-          "season_number": 11,
-          "id": 345151,
-          "air_date": "2023-01-03",
-          "episode_count": 7,
-          "vote_average": 0.0,
-          "poster_path": "/vPQcCu0Zh0CPrxWwUPpSkxKB1PL.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/36163641/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 12 季",
-          "season_number": 12,
-          "id": 345152,
-          "air_date": "2023-05-16",
-          "episode_count": 7,
-          "vote_average": 0.0,
-          "poster_path": "/slaeR27RWvmrk2v6uwWevq24HTW.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/36407249/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 13 季",
-          "season_number": 13,
-          "id": 353660,
-          "air_date": "2024-01-02",
-          "episode_count": 8,
-          "vote_average": 0.0,
-          "poster_path": "/1js4jVbP2t9j1CnPF1KLFGJ8GkH.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/37023158/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:08+08:00"
-        },
-        {
-          "name": "第 14 季",
-          "season_number": 14,
-          "id": 353661,
-          "air_date": "2024-09-10",
-          "episode_count": 8,
-          "vote_average": 0.0,
-          "poster_path": "/nxtHdfhwvE1m8YBPfBAMOBXW3Gn.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/37023157/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:17+08:00"
-        },
-        {
-          "name": "第 15 季",
-          "season_number": 15,
-          "id": 425824,
-          "air_date": "2025-02-11",
-          "episode_count": 8,
-          "vote_average": 0.0,
-          "poster_path": "/bJhY8bv3qA6tVXcM00A5rwREm0Y.jpg",
-          "douban_link_google": "https://movie.douban.com/subject/37023159/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:25+08:00"
-        },
-        {
-          "name": "第 16 季",
-          "season_number": 16,
-          "id": 449274,
-          "air_date": "2025-09-23",
-          "episode_count": 0,
-          "vote_average": 0.0,
-          "poster_path": "/bMs8X3O6FOxA6k77v1k7suFMPnx.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/37303800/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:34+08:00"
-        },
-        {
-          "air_date": "2026-01-06",
-          "episode_count": 8,
-          "id": 490242,
-          "name": "第 17 季",
-          "overview": "",
-          "poster_path": "/hNuRgLCkbMbZbPABAziLQbF9D1x.jpg",
-          "season_number": 17,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37303801/",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:41+08:00"
-        },
-        {
-          "air_date": "2027-01-12",
-          "episode_count": 8,
-          "id": 565207,
-          "name": "第 18 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 18,
-          "vote_average": 0.0
         }
       ]
     },
@@ -12625,7 +13403,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002hzc3",
-      "popularity": 2.3171,
+      "popularity": 2.1768,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2026-01-03",
@@ -12651,317 +13429,6 @@
           "douban_link_verified": true,
           "douban_rating": null,
           "last_douban_rating_fetch": "2026-12-20T06:12:10+08:00"
-        }
-      ]
-    },
-    {
-      "name": "真的不骗你",
-      "original_name": "Would I Lie to You?",
-      "id": 4775,
-      "imdb_id": "tt1055238",
-      "genres": [
-        {
-          "id": 35,
-          "name": "喜剧"
-        }
-      ],
-      "type": "Reality",
-      "vote_average": 7.85,
-      "vote_count": 138,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 4,
-          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
-          "name": "BBC One",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.bbc.co.uk/programmes/b007r3n8",
-      "popularity": 28.8677,
-      "number_of_seasons": 20,
-      "number_of_episodes": 184,
-      "first_air_date": "2007-06-16",
-      "last_air_date": "2026-05-25",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/cFaW1pAjZpQ90I42Nj4f27tAdS7.jpg",
-      "backdrop_path": "/4YNm4rg9Fu9WHBLhSYyjHLUqAQK.jpg",
-      "overview": "",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 14429,
-          "air_date": "2007-06-16",
-          "episode_count": 6,
-          "vote_average": 0.0,
-          "poster_path": "/afzbPqP3VfDYwjj756WCyZwkFRD.jpg",
-          "douban_rating": "9.1",
-          "douban_link_google": "https://m.douban.com/movie/subject/5447436/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 14430,
-          "air_date": "2008-07-11",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/1U1vYVaJLXlNuRsbWAZr8yHrAoc.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/11445469/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 3 季",
-          "season_number": 3,
-          "id": 14431,
-          "air_date": "2009-08-10",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/f4C6CkeFUU13Bm7nddXdXmwCwk5.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/11638709/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 4 季",
-          "season_number": 4,
-          "id": 14432,
-          "air_date": "2010-07-23",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/nkP4R9atZIzXynw9FfJjw9UFFtL.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/11611050/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 5 季",
-          "season_number": 5,
-          "id": 14434,
-          "air_date": "2011-09-09",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/4waeaDV0bbCFe2ZasQtjSbCMomy.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/11638710/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 6 季",
-          "season_number": 6,
-          "id": 14435,
-          "air_date": "2012-04-13",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/42tlDU8GLymU6JiURqWry0r70UX.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/11638715/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 7 季",
-          "season_number": 7,
-          "id": 14436,
-          "air_date": "2013-05-03",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/dmg9oyUHEgCHIDH7uF8F0K1kL8p.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/26719236/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 8 季",
-          "season_number": 8,
-          "id": 63178,
-          "air_date": "2014-09-12",
-          "episode_count": 9,
-          "vote_average": 6.8,
-          "poster_path": "/zgVzCFhXe6K7W3WCWHlydGCvKqJ.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/26580290/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/35769137/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 1,
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 9 季",
-          "season_number": 9,
-          "id": 70299,
-          "air_date": "2015-07-31",
-          "episode_count": 9,
-          "vote_average": 7.0,
-          "poster_path": "/gDLqbesYsYBnfsNpD6b2W9QEZXo.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/26719239/",
-          "overview": "",
-          "douban_link_last_checked": "2025-08-24T22:57:15+08:00",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 10 季",
-          "season_number": 10,
-          "id": 80037,
-          "air_date": "2016-09-02",
-          "episode_count": 9,
-          "vote_average": 0.0,
-          "poster_path": "/jwa2bHo8DPtKq7AHBUE7IqMRiPs.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/26915720/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 11 季",
-          "season_number": 11,
-          "id": 95560,
-          "air_date": "2017-11-20",
-          "episode_count": 9,
-          "vote_average": 8.0,
-          "poster_path": "/xVdl2DikfnKdl5NFkauJvIVPCLr.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/33475057/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 12 季",
-          "season_number": 12,
-          "id": 111187,
-          "air_date": "2018-10-12",
-          "episode_count": 10,
-          "vote_average": 7.0,
-          "poster_path": "/tZh1SgAGMIBNqUPAoUUoGCyPPin.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/30454835/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 13 季",
-          "season_number": 13,
-          "id": 134409,
-          "air_date": "2019-10-18",
-          "episode_count": 11,
-          "vote_average": 7.1,
-          "poster_path": "/dXP0WoeMdeo1wx6MrtnuZqgoRik.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://movie.douban.com/subject/34856017/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 14 季",
-          "season_number": 14,
-          "id": 175328,
-          "air_date": "2021-01-08",
-          "episode_count": 11,
-          "vote_average": 8.0,
-          "poster_path": "/nhxo1F5NLRF76moWnaHn7nNQqKS.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/35334469/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 15 季",
-          "season_number": 15,
-          "id": 235418,
-          "air_date": "2022-01-07",
-          "episode_count": 11,
-          "vote_average": 7.0,
-          "poster_path": "/xKgm1l1x2yXmjGzawLAGYeW1iwj.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/35769137/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 16 季",
-          "season_number": 16,
-          "id": 319987,
-          "air_date": "2023-01-06",
-          "episode_count": 11,
-          "vote_average": 7.2,
-          "poster_path": "/ksENPonoU3MCUyab71ViMksCVVy.jpg",
-          "douban_rating": null,
-          "douban_link_google": null,
-          "overview": "",
-          "douban_link_last_checked": "2025-08-25T01:53:05+08:00",
-          "failed_douban_links": [
-            "https://m.douban.com/movie/subject/5447436/",
-            "https://movie.douban.com/subject/36716019/"
-          ],
-          "googlesearch_count": 1,
-          "douban_search_count": 4,
-          "douban_link_verified": false
-        },
-        {
-          "name": "第 17 季",
-          "season_number": 17,
-          "id": 368745,
-          "air_date": "2023-12-29",
-          "episode_count": 11,
-          "vote_average": 6.0,
-          "poster_path": "/vvQfxnQ2A0nSq2HSVyaluPFfuj5.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/36716019/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null
-        },
-        {
-          "name": "第 18 季",
-          "season_number": 18,
-          "id": 432950,
-          "air_date": "2025-01-10",
-          "episode_count": 11,
-          "vote_average": 0.0,
-          "poster_path": "/mV57HL51uBPZ2JxNtCr2cRVBsZu.jpg",
-          "douban_link_google": "https://movie.douban.com/subject/37200411/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:10:47+08:00"
-        },
-        {
-          "air_date": "2026-01-02",
-          "episode_count": 1,
-          "id": 487586,
-          "name": "第 19 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 19,
-          "vote_average": 0.0,
-          "douban_search_count": 1
-        },
-        {
-          "air_date": "2027-01-08",
-          "episode_count": 1,
-          "id": 563805,
-          "name": "第 20 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 20,
-          "vote_average": 0.0
         }
       ]
     },
@@ -13004,7 +13471,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/red-eye/10a4437",
-      "popularity": 9.0207,
+      "popularity": 9.8272,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-04-21",
@@ -13126,7 +13593,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.73,
-      "vote_count": 1465,
+      "vote_count": 1466,
       "origin_country": [
         "GB"
       ],
@@ -13140,7 +13607,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0fty7vj",
-      "popularity": 18.1262,
+      "popularity": 17.9321,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2016-02-21",
@@ -13175,112 +13642,6 @@
           "season_number": 2,
           "vote_average": 0.0,
           "douban_search_count": 1
-        }
-      ]
-    },
-    {
-      "name": "豪船谋杀案",
-      "original_name": "The Good Ship Murder",
-      "id": 236572,
-      "imdb_id": "tt26346233",
-      "genres": [
-        {
-          "id": 9648,
-          "name": "悬疑"
-        },
-        {
-          "id": 18,
-          "name": "剧情"
-        },
-        {
-          "id": 80,
-          "name": "犯罪"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 6.0,
-      "vote_count": 17,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 99,
-          "logo_path": "/tAOMutfVve2or2LTYQfIa42sc33.png",
-          "name": "5",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.channel5.com/show/the-good-ship-murder",
-      "popularity": 9.2865,
-      "number_of_seasons": 4,
-      "number_of_episodes": 24,
-      "first_air_date": "2023-10-13",
-      "last_air_date": "2026-12-18",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/4AjntsRc9qJcdK8jt7OCkr8fL0w.jpg",
-      "backdrop_path": "/3PO1O0miONTZwjmUJyoyriVC4ww.jpg",
-      "overview": "　　Channel 5八集新剧《豪船谋杀案》(The Good Ship Murder)于日前披露详情。凭借《X音素》成就歌手梦、近年来转换赛道开始参演肥皂剧的 Shayne Ward将与《视点》女主 Catherine Tyldesley 搭档，共同领街本剧。\n\n　　剧中，Shayne 将饰演Jack Grayling，他曾经是名刑事调查员，但如今在一艘豪华地中海游轮上追逐成为一名歌舞歌手的梦想。然而船上接连发生的谋杀案，让他必须重操旧业。在Catherine 饰演的大副 “Kate Woods”的帮助下，这对不着调的二人组联手侦破了一系列案件。\n\n　　被描述为“巧妙、快节奏、充满活力” 的本剧以一艘豪华游轮为背景，它的目的地是每个人都喜欢的地中海热门度假胜地；船上充满了阴谋、竞争、魅力、金钱和阶级鸿沟，但它的新晋歌舞表演歌手、曾经的侦探“Jack”（Shayne 饰演）很快发现这里暗藏汹涌。\n\n　　而刚刚被提拔为大副的Kate行事干练、具有野心，她被男性为主的船队所包围，并且想要证明自己的存在。当一名乘客在游艇第一个停靠地被发现遇害后，Kate 意识到自己的工作陷入了危险，而Jack发现自己又回到了以前作为侦探的生活。",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 359869,
-          "air_date": "2023-10-12",
-          "episode_count": 8,
-          "vote_average": 8.6,
-          "poster_path": "/xccJFmXcds23Fq9mhRKUuL7uClH.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/36571138/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 433374,
-          "air_date": "2025-01-09",
-          "episode_count": 7,
-          "vote_average": 5.1,
-          "poster_path": "/4AjntsRc9qJcdK8jt7OCkr8fL0w.jpg",
-          "douban_rating": null,
-          "douban_link_google": "https://m.douban.com/movie/subject/37183699/",
-          "overview": "",
-          "douban_link_verified": true,
-          "last_douban_rating_fetch": "2026-12-24T06:10:54+08:00"
-        },
-        {
-          "air_date": "2025-12-27",
-          "episode_count": 1,
-          "id": 491436,
-          "name": "第 3 季",
-          "overview": "",
-          "poster_path": "/5BWy4kmkTC2wwBOSrBEq4TeEH2.jpg",
-          "season_number": 3,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38399460/",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-24T06:11:01+08:00"
-        },
-        {
-          "air_date": "2026-12-18",
-          "episode_count": 1,
-          "id": 565373,
-          "name": "第 4 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 4,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/38432427/",
-          "douban_link_verified": true,
-          "douban_rating": null,
-          "last_douban_rating_fetch": "2026-12-20T06:12:17+08:00"
         }
       ]
     },
@@ -13323,7 +13684,7 @@
         }
       ],
       "homepage": "https://www.warnerbros.com/tv/wonderfully-weird-world-gumball",
-      "popularity": 13.0248,
+      "popularity": 12.2257,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2025-10-06",
@@ -13449,7 +13810,7 @@
         }
       ],
       "homepage": "https://www.my5.tv/the-madame-blanc-mysteries/",
-      "popularity": 9.8244,
+      "popularity": 9.0308,
       "number_of_seasons": 5,
       "number_of_episodes": 35,
       "first_air_date": "2021-10-16",
@@ -13738,7 +14099,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001y669",
-      "popularity": 3.4742,
+      "popularity": 3.7927,
       "number_of_seasons": 2,
       "number_of_episodes": 7,
       "first_air_date": "2024-04-17",
@@ -13814,7 +14175,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.6338,
+      "popularity": 3.2864,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2023-06-01",
@@ -13953,7 +14314,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0021k8h",
-      "popularity": 3.3307,
+      "popularity": 3.1804,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-08-15",
@@ -14087,7 +14448,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/cooper-fry",
-      "popularity": 3.5723,
+      "popularity": 3.5882,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2025-11-18",
@@ -14142,7 +14503,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0028vw8",
-      "popularity": 3.0434,
+      "popularity": 3.0132,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-11-15",
@@ -14262,7 +14623,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/channel/sky-one/a-league-of-their-own",
-      "popularity": 19.4427,
+      "popularity": 18.2434,
       "number_of_seasons": 20,
       "number_of_episodes": 206,
       "first_air_date": "2010-03-11",
@@ -14780,7 +15141,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.3i55uxosnfpzw7rw1q525iksh",
-      "popularity": 5.9016,
+      "popularity": 7.1108,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-10-29",
@@ -14846,7 +15207,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002l4q2",
-      "popularity": 2.6222,
+      "popularity": 3.0905,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-10-21",
@@ -14908,7 +15269,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/cbbc/shows/malory-towers",
-      "popularity": 11.5998,
+      "popularity": 11.7804,
       "number_of_seasons": 7,
       "number_of_episodes": 92,
       "first_air_date": "2020-04-06",
@@ -15109,7 +15470,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002hd7x",
-      "popularity": 2.4235,
+      "popularity": 2.293,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-10-12",
@@ -15297,7 +15658,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/brassic",
-      "popularity": 15.8084,
+      "popularity": 15.9038,
       "number_of_seasons": 7,
       "number_of_episodes": 49,
       "first_air_date": "2019-08-22",
@@ -15430,7 +15791,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81664250",
-      "popularity": 5.3876,
+      "popularity": 5.6241,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-09-25",
@@ -15544,7 +15905,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0gbkx4m",
-      "popularity": 3.9971,
+      "popularity": 5.1762,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-09-18",
@@ -15743,7 +16104,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81271209",
-      "popularity": 6.0603,
+      "popularity": 5.9496,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2025-03-20",
@@ -15823,7 +16184,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/gp/video/detail/B0FB528M67",
-      "popularity": 6.1441,
+      "popularity": 7.1749,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-09-10",
@@ -15939,7 +16300,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/mitchell-and-webb-are-not-helping",
-      "popularity": 3.1718,
+      "popularity": 2.7026,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-09-05",
@@ -16117,7 +16478,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/atomic",
-      "popularity": 2.6532,
+      "popularity": 2.8269,
       "number_of_seasons": 1,
       "number_of_episodes": 5,
       "first_air_date": "2025-08-28",
@@ -16186,7 +16547,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0024pyz",
-      "popularity": 6.5266,
+      "popularity": 6.0705,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-08-24",
@@ -16309,7 +16670,7 @@
         }
       ],
       "homepage": "https://www.britbox.com/us/show/Sister_Boniface_Mysteries_73774",
-      "popularity": 16.8595,
+      "popularity": 15.9327,
       "number_of_seasons": 4,
       "number_of_episodes": 36,
       "first_air_date": "2022-03-11",
@@ -16462,7 +16823,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.53,
-      "vote_count": 1845,
+      "vote_count": 1846,
       "origin_country": [
         "GB"
       ],
@@ -16476,7 +16837,7 @@
         }
       ],
       "homepage": "https://www.cartoonnetworkhq.com/show/gumball",
-      "popularity": 214.0298,
+      "popularity": 227.7109,
       "number_of_seasons": 6,
       "number_of_episodes": 240,
       "first_air_date": "2011-05-03",
@@ -16624,7 +16985,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0byxbkn",
-      "popularity": 3.8071,
+      "popularity": 3.2618,
       "number_of_seasons": 3,
       "number_of_episodes": 19,
       "first_air_date": "2022-04-29",
@@ -16705,7 +17066,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/mr-bigstuff",
-      "popularity": 2.4013,
+      "popularity": 2.2842,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-07-17",
@@ -16774,7 +17135,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p08gpftk",
-      "popularity": 7.4825,
+      "popularity": 8.2631,
       "number_of_seasons": 4,
       "number_of_episodes": 24,
       "first_air_date": "2020-08-13",
@@ -16873,7 +17234,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/karen-pirie/10a0641",
-      "popularity": 7.1541,
+      "popularity": 7.6184,
       "number_of_seasons": 2,
       "number_of_episodes": 6,
       "first_air_date": "2022-09-25",
@@ -16944,7 +17305,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/the-couple-next-door",
-      "popularity": 7.2376,
+      "popularity": 7.9965,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-11-27",
@@ -17016,7 +17377,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81671844",
-      "popularity": 4.9998,
+      "popularity": 5.9264,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2025-07-10",
@@ -17070,7 +17431,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0gqd7m8",
-      "popularity": 2.9087,
+      "popularity": 3.1623,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-11-22",
@@ -17146,7 +17507,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/murder-most-puzzling",
-      "popularity": 3.2742,
+      "popularity": 2.7212,
       "number_of_seasons": 1,
       "number_of_episodes": 3,
       "first_air_date": "2025-06-19",
@@ -17201,7 +17562,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/outrageous/watch-online",
-      "popularity": 4.7627,
+      "popularity": 4.7442,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-06-19",
@@ -17255,7 +17616,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.g28hcpusm23xbs9zwvnwn9re",
-      "popularity": 7.5509,
+      "popularity": 7.3676,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2023-11-08",
@@ -17398,7 +17759,7 @@
         }
       ],
       "homepage": "https://www.testamentseries.tv",
-      "popularity": 2.3869,
+      "popularity": 2.7179,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-06-08",
@@ -17454,7 +17815,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m002c6nx",
-      "popularity": 3.9713,
+      "popularity": 3.4822,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-06-03",
@@ -17510,7 +17871,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0fvmzb8",
-      "popularity": 2.9558,
+      "popularity": 2.6542,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-07-28",
@@ -17572,7 +17933,7 @@
       ],
       "type": "Scripted",
       "vote_average": 7.86,
-      "vote_count": 553,
+      "vote_count": 554,
       "origin_country": [
         "GB",
         "US"
@@ -17586,7 +17947,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81487660",
-      "popularity": 12.2301,
+      "popularity": 14.0656,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2025-05-29",
@@ -17672,7 +18033,7 @@
         }
       ],
       "homepage": "http://www.shaunthesheep.com",
-      "popularity": 26.2592,
+      "popularity": 25.0579,
       "number_of_seasons": 6,
       "number_of_episodes": 170,
       "first_air_date": "2007-03-05",
@@ -17791,7 +18152,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/the-horne-section-tv-show",
-      "popularity": 2.978,
+      "popularity": 2.8912,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-11-17",
@@ -17931,7 +18292,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/code-of-silence/10a5340/upcoming",
-      "popularity": 3.5676,
+      "popularity": 4.1768,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-05-18",
@@ -18105,7 +18466,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/malpractice/10a2194/10a2194a0001",
-      "popularity": 8.2335,
+      "popularity": 7.7564,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2023-04-23",
@@ -18183,7 +18544,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p05pgjy6",
-      "popularity": 6.4075,
+      "popularity": 5.7729,
       "number_of_seasons": 5,
       "number_of_episodes": 23,
       "first_air_date": "2017-12-17",
@@ -18319,79 +18680,6 @@
       ]
     },
     {
-      "name": "杰克·赖特的遗嘱",
-      "original_name": "I, Jack Wright",
-      "id": 262899,
-      "imdb_id": "tt31259038",
-      "genres": [
-        {
-          "id": 80,
-          "name": "犯罪"
-        },
-        {
-          "id": 9648,
-          "name": "悬疑"
-        },
-        {
-          "id": 18,
-          "name": "剧情"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 5.31,
-      "vote_count": 36,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 3515,
-          "logo_path": "/m3nXtX3soai1LiD0GVOjmGu3mMW.png",
-          "name": "U&Alibi",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.nowtv.com/ie/online/i-jack-wright/iYEQZ1fR3ZWGiW74iw3wCh/iYsxVPHCfSwksS9HN77iWh/seasons/1",
-      "popularity": 7.5079,
-      "number_of_seasons": 2,
-      "number_of_episodes": 12,
-      "first_air_date": "2025-04-23",
-      "last_air_date": "2026-12-01",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/wKHgEA42YHkRZeRrv3q482f20t0.jpg",
-      "backdrop_path": "/eDB1CCNcxnFANadgiWyFlzaqvK6.jpg",
-      "overview": "本剧由两度BAFTA提名的西姆饰演格雷·赖特。当杰克·赖特最终遗嘱内容公诸于世时，其第三任妻子萨莉（阿穆卡·伯德饰）与儿子们震惊地发现，他们竟被大幅排除在巨额遗产继承权之外。随着摩根总督察与琼斯警探深入调查此案，发现杰克的死因实为谋杀。他们将调查重点转向赖特家族，揭开一场酝酿多年的家族纷争序幕。",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 408512,
-          "air_date": "2025-04-23",
-          "episode_count": 6,
-          "vote_average": 7.6,
-          "poster_path": "/sEwgZhopTvqObFFNcAGP1K9UKHo.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/36707724/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": "6.7"
-        },
-        {
-          "air_date": "2026-12-01",
-          "episode_count": 6,
-          "id": 562810,
-          "name": "第 2 季",
-          "overview": "",
-          "poster_path": "/uDWXiXvKCN8eUJ3fTKI6zTIuXza.jpg",
-          "season_number": 2,
-          "vote_average": 0.0,
-          "douban_search_count": 1
-        }
-      ]
-    },
-    {
       "name": "被偷走的女孩",
       "original_name": "The Stolen Girl",
       "id": 233256,
@@ -18466,7 +18754,7 @@
       ],
       "type": "Scripted",
       "vote_average": 6.87,
-      "vote_count": 74,
+      "vote_count": 75,
       "origin_country": [
         "GB",
         "US"
@@ -18487,7 +18775,7 @@
         }
       ],
       "homepage": "https://www.cwtv.com/shows/sherlock-and-daughter/",
-      "popularity": 9.0343,
+      "popularity": 9.5472,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-04-16",
@@ -18591,8 +18879,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.4,
-      "vote_count": 361,
+      "vote_average": 6.37,
+      "vote_count": 362,
       "origin_country": [
         "GB"
       ],
@@ -18606,7 +18894,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0gglvqn",
-      "popularity": 18.491,
+      "popularity": 18.1807,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2024-05-11",
@@ -18677,7 +18965,7 @@
         }
       ],
       "homepage": "http://www.paramountplus.com/shows/the-ex-wife/",
-      "popularity": 3.4656,
+      "popularity": 3.5359,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2022-10-12",
@@ -18739,7 +19027,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.3,
-      "vote_count": 6824,
+      "vote_count": 6827,
       "origin_country": [
         "GB"
       ],
@@ -18758,7 +19046,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/70264888",
-      "popularity": 54.7219,
+      "popularity": 55.2839,
       "number_of_seasons": 7,
       "number_of_episodes": 33,
       "first_air_date": "2011-12-04",
@@ -19095,7 +19383,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/gangs-of-london",
-      "popularity": 17.2278,
+      "popularity": 15.9267,
       "number_of_seasons": 3,
       "number_of_episodes": 25,
       "first_air_date": "2020-04-23",
@@ -19297,7 +19585,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0ff9d1l",
-      "popularity": 3.8449,
+      "popularity": 3.7598,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-05-14",
@@ -19424,7 +19712,7 @@
         }
       ],
       "homepage": "https://www.itv.com/hub/the-bay/2a5041a0012",
-      "popularity": 9.8727,
+      "popularity": 11.2577,
       "number_of_seasons": 6,
       "number_of_episodes": 30,
       "first_air_date": "2019-03-20",
@@ -19611,7 +19899,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/small-town-big-story",
-      "popularity": 4.1726,
+      "popularity": 4.4087,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-02-27",
@@ -19720,7 +20008,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/dave-gorman-modern-life-is-goodish/watch-online",
-      "popularity": 2.6046,
+      "popularity": 2.0879,
       "number_of_seasons": 6,
       "number_of_episodes": 39,
       "first_air_date": "2013-09-17",
@@ -19874,7 +20162,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0028c6h",
-      "popularity": 2.8132,
+      "popularity": 2.9307,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-02-22",
@@ -19993,7 +20281,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0027vxj",
-      "popularity": 2.2577,
+      "popularity": 3.0344,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2025-02-10",
@@ -20107,147 +20395,6 @@
       ]
     },
     {
-      "name": "不可遗忘",
-      "original_name": "Unforgotten",
-      "id": 62505,
-      "imdb_id": "tt4192812",
-      "genres": [
-        {
-          "id": 18,
-          "name": "剧情"
-        },
-        {
-          "id": 80,
-          "name": "犯罪"
-        },
-        {
-          "id": 9648,
-          "name": "悬疑"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 7.5,
-      "vote_count": 209,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 9,
-          "logo_path": "/oz9pjTHnBUmlju8OkaTymhKbh6C.png",
-          "name": "ITV1",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.itv.com/watch/unforgotten/2a3372/",
-      "popularity": 24.7486,
-      "number_of_seasons": 7,
-      "number_of_episodes": 37,
-      "first_air_date": "2015-10-08",
-      "last_air_date": "2025-02-24",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/iPmvcL7WU98bAJiSQl6EmYk4Q3Z.jpg",
-      "backdrop_path": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
-      "overview": "　　ITV触屏悬疑犯罪题材，在一处建筑工地上发现一具39年前的男尸，警方不遗余力的追查，死者的身份到底是什么，又是谁造成了他的死亡...牵扯出所有人的肮脏过往，案子和凶手是谁已经不重要了，重要的是故事里面的每一个人。",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 66230,
-          "air_date": "2015-10-08",
-          "episode_count": 6,
-          "vote_average": 8.1,
-          "poster_path": "/tBJfGgZRcWXDx84Oz028faFi8Il.jpg",
-          "douban_rating": "8.4",
-          "douban_link_google": "https://m.douban.com/movie/subject/26340660/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 83429,
-          "air_date": "2017-01-05",
-          "episode_count": 6,
-          "vote_average": 8.3,
-          "poster_path": "/ffUB9nQ1z5hMwlUYP7uVeDB68aM.jpg",
-          "douban_rating": "9.3",
-          "douban_link_google": "https://m.douban.com/movie/subject/26702642/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 3 季",
-          "season_number": 3,
-          "id": 106374,
-          "air_date": "2018-07-15",
-          "episode_count": 6,
-          "vote_average": 8.1,
-          "poster_path": "/2gp1gHQAo7vLzg0iJdkZpQiION9.jpg",
-          "douban_rating": "8.7",
-          "douban_link_google": "https://m.douban.com/movie/subject/26989427/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 4 季",
-          "season_number": 4,
-          "id": 180981,
-          "air_date": "2021-02-23",
-          "episode_count": 6,
-          "vote_average": 8.1,
-          "poster_path": "/eH12dPUnGfoVtmdTvv0sueq9NVE.jpg",
-          "douban_rating": "8.6",
-          "douban_link_google": "https://m.douban.com/movie/subject/30330876/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 5 季",
-          "season_number": 5,
-          "id": 329452,
-          "air_date": "2023-02-27",
-          "episode_count": 6,
-          "vote_average": 7.2,
-          "poster_path": "/6CcsFFFRUt9rvGeODBLwaB8QJrZ.jpg",
-          "douban_rating": "7.7",
-          "douban_link_google": "https://m.douban.com/movie/subject/35580007/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 6 季",
-          "season_number": 6,
-          "id": 431802,
-          "air_date": "2025-02-09",
-          "episode_count": 6,
-          "vote_average": 7.3,
-          "poster_path": "/vwH7fjtP2XkW3zYkE3OaCLCFdo4.jpg",
-          "douban_link_google": "https://m.douban.com/movie/subject/36343499/",
-          "overview": "",
-          "douban_link_verified": true,
-          "douban_rating": "8.2"
-        },
-        {
-          "air_date": "2027-01-03",
-          "episode_count": 1,
-          "id": 558727,
-          "name": "第 7 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 7,
-          "vote_average": 0.0,
-          "douban_search_count": 1,
-          "douban_link_google": "https://movie.douban.com/subject/37252239/",
-          "douban_link_verified": true,
-          "douban_rating": null
-        }
-      ]
-    },
-    {
       "name": "糟糕历史",
       "original_name": "Horrible Histories",
       "id": 32419,
@@ -20278,7 +20425,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/cbbc/shows/horrible-histories",
-      "popularity": 28.3183,
+      "popularity": 23.733,
       "number_of_seasons": 11,
       "number_of_episodes": 154,
       "first_air_date": "2009-04-16",
@@ -20442,87 +20589,6 @@
       ]
     },
     {
-      "name": "疯魔妻遇记",
-      "original_name": "Am I Being Unreasonable?",
-      "id": 209437,
-      "imdb_id": "tt15792042",
-      "genres": [
-        {
-          "id": 35,
-          "name": "喜剧"
-        },
-        {
-          "id": 18,
-          "name": "剧情"
-        }
-      ],
-      "type": "Scripted",
-      "vote_average": 7.27,
-      "vote_count": 33,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "networks": [
-        {
-          "id": 4,
-          "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
-          "name": "BBC One",
-          "origin_country": "GB"
-        }
-      ],
-      "homepage": "https://www.bbc.co.uk/programmes/m001c3f9",
-      "popularity": 3.1883,
-      "number_of_seasons": 3,
-      "number_of_episodes": 18,
-      "first_air_date": "2022-09-23",
-      "last_air_date": "2025-03-12",
-      "in_production": true,
-      "status": "Returning Series",
-      "adult": false,
-      "poster_path": "/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
-      "backdrop_path": "/yF6Y80r6U6AjEAfwXeEjyFPX0WI.jpg",
-      "overview": "尼克很孤独，陷入婚姻，猫也不见了。她爱她的儿子，但希望从生活中得到更多。当新妈妈Jen来到镇上时，Nic的生活被照亮了。但这是有代价的。",
-      "seasons": [
-        {
-          "name": "第 1 季",
-          "season_number": 1,
-          "id": 307135,
-          "air_date": "2022-09-23",
-          "episode_count": 6,
-          "vote_average": 7.2,
-          "poster_path": "/mr0RwhGEKVRgmUC7RHnhlr0CIFa.jpg",
-          "douban_rating": "8.1",
-          "douban_link_google": "https://m.douban.com/movie/subject/35773067/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "name": "第 2 季",
-          "season_number": 2,
-          "id": 439785,
-          "air_date": "2025-02-05",
-          "episode_count": 6,
-          "vote_average": 8.3,
-          "poster_path": "/1kyl0T6kKfUM7WlwR7hAyaMtgEE.jpg",
-          "douban_rating": "7.9",
-          "douban_link_google": "https://m.douban.com/movie/subject/36347994/",
-          "overview": "",
-          "douban_link_verified": true
-        },
-        {
-          "air_date": "2027-01-07",
-          "episode_count": 6,
-          "id": 563829,
-          "name": "第 3 季",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 3,
-          "vote_average": 0.0
-        }
-      ]
-    },
-    {
       "name": "奥斯汀小姐",
       "original_name": "Miss Austen",
       "id": 241114,
@@ -20549,7 +20615,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0027dz9",
-      "popularity": 2.8396,
+      "popularity": 2.8497,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2025-02-02",
@@ -20607,7 +20673,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "https://www.thomasandfriends.jp",
-      "popularity": 14.3939,
+      "popularity": 12.4466,
       "number_of_seasons": 4,
       "number_of_episodes": 156,
       "first_air_date": "2021-08-23",
@@ -20713,8 +20779,8 @@
           "name": "动作冒险"
         }
       ],
-      "type": "Miniseries",
-      "vote_average": 6.67,
+      "type": "Scripted",
+      "vote_average": 6.7,
       "vote_count": 149,
       "origin_country": [
         "GB"
@@ -20728,13 +20794,13 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.5hje8i3v25dzow2olljxetnus",
-      "popularity": 6.9083,
+      "popularity": 8.2496,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2025-01-22",
       "last_air_date": "2025-03-05",
       "in_production": true,
-      "status": "Ended",
+      "status": "Canceled",
       "adult": false,
       "poster_path": "/9K28CTTqyYIyrTX9hPETonAc3CJ.jpg",
       "backdrop_path": "/4LBPDopxQXtK3t6mea7CV5AWNk6.jpg",
@@ -20786,7 +20852,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m00277hx",
-      "popularity": 4.4469,
+      "popularity": 4.0597,
       "number_of_seasons": 1,
       "number_of_episodes": 30,
       "first_air_date": "2025-01-20",
@@ -20905,7 +20971,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0026zqh",
-      "popularity": 3.7948,
+      "popularity": 4.6831,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2025-01-14",
@@ -21085,7 +21151,7 @@
         }
       ],
       "homepage": "http://www.amazon.co.uk/dp/B0B8SBN6FL",
-      "popularity": 7.9803,
+      "popularity": 9.1879,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-01-06",
@@ -21221,7 +21287,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0d5z0xy",
-      "popularity": 15.1176,
+      "popularity": 14.48,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-10-30",
@@ -21586,7 +21652,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.5578,
+      "popularity": 5.4499,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-12-29",
@@ -21715,7 +21781,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001tbsj",
-      "popularity": 4.0407,
+      "popularity": 3.8074,
       "number_of_seasons": 2,
       "number_of_episodes": 5,
       "first_air_date": "2023-12-09",
@@ -21776,8 +21842,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.63,
-      "vote_count": 70,
+      "vote_average": 6.65,
+      "vote_count": 71,
       "origin_country": [
         "GB"
       ],
@@ -21791,7 +21857,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/dalgliesh",
-      "popularity": 10.3933,
+      "popularity": 10.747,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2021-11-04",
@@ -21936,7 +22002,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0b7pwbp",
-      "popularity": 3.8099,
+      "popularity": 3.2578,
       "number_of_seasons": 2,
       "number_of_episodes": 26,
       "first_air_date": "2022-02-08",
@@ -22122,7 +22188,7 @@
         }
       ],
       "homepage": "https://tv.apple.com/show/umc.cmc.14kr4vv65unannh7doqgvlh20",
-      "popularity": 9.1221,
+      "popularity": 9.8354,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2022-08-19",
@@ -22255,8 +22321,8 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 8.2,
-      "vote_count": 1478,
+      "vote_average": 8.23,
+      "vote_count": 1480,
       "origin_country": [
         "GB"
       ],
@@ -22282,7 +22348,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/the-day-of-the-jackal",
-      "popularity": 27.2293,
+      "popularity": 26.6085,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2024-11-07",
@@ -22416,7 +22482,7 @@
         }
       ],
       "homepage": "https://acorn.tv/whitstablepearl/",
-      "popularity": 6.4007,
+      "popularity": 5.6006,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2021-05-24",
@@ -22507,7 +22573,7 @@
         }
       ],
       "homepage": "https://www.tvnz.co.nz/shows/the-gone",
-      "popularity": 4.4262,
+      "popularity": 4.6456,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-05-07",
@@ -22648,7 +22714,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/everyone-else-burns",
-      "popularity": 2.6205,
+      "popularity": 2.718,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2023-01-23",
@@ -22897,7 +22963,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/curfew",
-      "popularity": 3.7989,
+      "popularity": 4.7128,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-10-10",
@@ -23026,7 +23092,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p09twdp8",
-      "popularity": 3.7878,
+      "popularity": 4.0039,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2021-10-31",
@@ -23094,7 +23160,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p09pm359",
-      "popularity": 11.9132,
+      "popularity": 11.0448,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2021-09-10",
@@ -23372,7 +23438,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-wives",
-      "popularity": 1.6168,
+      "popularity": 1.8211,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-09-16",
@@ -23437,7 +23503,7 @@
         }
       ],
       "homepage": "https://cocomelon.com/",
-      "popularity": 3.1256,
+      "popularity": 3.201,
       "number_of_seasons": 15,
       "number_of_episodes": 91,
       "first_air_date": "2020-05-31",
@@ -23727,7 +23793,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/ridley/10a1231",
-      "popularity": 5.4925,
+      "popularity": 6.8071,
       "number_of_seasons": 2,
       "number_of_episodes": 8,
       "first_air_date": "2022-08-28",
@@ -23870,7 +23936,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/title/programme/5351c63e-8dc4-4291-9ad5-7c1e098585ec",
-      "popularity": 6.7638,
+      "popularity": 6.8191,
       "number_of_seasons": 2,
       "number_of_episodes": 10,
       "first_air_date": "2023-02-09",
@@ -24141,7 +24207,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.89,
+      "vote_average": 6.9,
       "vote_count": 92,
       "origin_country": [
         "GB"
@@ -24156,7 +24222,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0c724lz",
-      "popularity": 5.7754,
+      "popularity": 5.6378,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-06-13",
@@ -24227,7 +24293,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/stags/",
-      "popularity": 3.357,
+      "popularity": 4.0389,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2024-08-15",
@@ -24290,7 +24356,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0CZJ9R8VP",
-      "popularity": 5.7646,
+      "popularity": 5.7168,
       "number_of_seasons": 3,
       "number_of_episodes": 24,
       "first_air_date": "2019-11-25",
@@ -24393,7 +24459,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m000bhqj",
-      "popularity": 11.9774,
+      "popularity": 12.1264,
       "number_of_seasons": 4,
       "number_of_episodes": 11,
       "first_air_date": "2019-11-18",
@@ -24495,7 +24561,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/hotel-portofino/watch-online",
-      "popularity": 4.9343,
+      "popularity": 5.3813,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2022-01-27",
@@ -24764,7 +24830,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/suspect",
-      "popularity": 4.6238,
+      "popularity": 4.522,
       "number_of_seasons": 2,
       "number_of_episodes": 16,
       "first_air_date": "2022-06-19",
@@ -24836,7 +24902,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0020ys7",
-      "popularity": 4.5758,
+      "popularity": 5.3461,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2024-07-15",
@@ -24890,7 +24956,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/i-literally-just-told-you",
-      "popularity": 3.0242,
+      "popularity": 2.7157,
       "number_of_seasons": 4,
       "number_of_episodes": 23,
       "first_air_date": "2021-12-16",
@@ -25013,7 +25079,7 @@
         }
       ],
       "homepage": "https://www.milkshake.tv/pip-and-posy",
-      "popularity": 4.6115,
+      "popularity": 5.0293,
       "number_of_seasons": 2,
       "number_of_episodes": 105,
       "first_air_date": "2021-03-15",
@@ -25087,7 +25153,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001zpr6",
-      "popularity": 2.4189,
+      "popularity": 2.5961,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-07-08",
@@ -25220,7 +25286,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/cbeebies/shows/hey-duggee",
-      "popularity": 27.7883,
+      "popularity": 25.8001,
       "number_of_seasons": 5,
       "number_of_episodes": 216,
       "first_air_date": "2014-12-17",
@@ -25398,7 +25464,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81316476",
-      "popularity": 4.5732,
+      "popularity": 5.0292,
       "number_of_seasons": 2,
       "number_of_episodes": 7,
       "first_air_date": "2024-06-27",
@@ -25465,7 +25531,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0bzn7k4",
-      "popularity": 2.5445,
+      "popularity": 2.3552,
       "number_of_seasons": 2,
       "number_of_episodes": 9,
       "first_air_date": "2022-04-25",
@@ -25549,7 +25615,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/queenie",
-      "popularity": 2.1434,
+      "popularity": 2.793,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2024-06-04",
@@ -25606,7 +25672,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81435566",
-      "popularity": 2.6694,
+      "popularity": 2.3959,
       "number_of_seasons": 2,
       "number_of_episodes": 18,
       "first_air_date": "2023-09-25",
@@ -25728,7 +25794,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 7.08,
+      "vote_average": 7.1,
       "vote_count": 120,
       "origin_country": [
         "GB"
@@ -25742,7 +25808,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81637842",
-      "popularity": 5.6662,
+      "popularity": 5.1628,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2024-05-30",
@@ -25898,7 +25964,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/we-are-lady-parts",
-      "popularity": 4.1035,
+      "popularity": 3.6722,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2021-05-20",
@@ -26012,7 +26078,7 @@
         }
       ],
       "type": "Scripted",
-      "vote_average": 6.5,
+      "vote_average": 6.44,
       "vote_count": 35,
       "origin_country": [
         "GB"
@@ -26027,7 +26093,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001yjr6",
-      "popularity": 3.1302,
+      "popularity": 4.2974,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-05-17",
@@ -26514,7 +26580,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/cbbc/shows/a-kind-of-spark",
-      "popularity": 3.8719,
+      "popularity": 4.0289,
       "number_of_seasons": 2,
       "number_of_episodes": 20,
       "first_air_date": "2023-04-17",
@@ -27950,7 +28016,7 @@
         }
       ],
       "homepage": "https://www.showmax.com/za/stream/series/catch-me-a-killer/c158c9f6-336f-3a63-b886-3ca653d54eb3",
-      "popularity": 3.0643,
+      "popularity": 2.7198,
       "number_of_seasons": 1,
       "number_of_episodes": 11,
       "first_air_date": "2024-02-12",
@@ -28063,7 +28129,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001vv93",
-      "popularity": 2.2048,
+      "popularity": 2.5891,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2024-01-31",
@@ -28123,7 +28189,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/shows/sexy-beast/",
-      "popularity": 2.9508,
+      "popularity": 3.1894,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2024-01-25",
@@ -28181,7 +28247,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/finders-keepers",
-      "popularity": 2.6764,
+      "popularity": 2.3729,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2024-01-17",
@@ -28407,7 +28473,7 @@
         }
       ],
       "homepage": "http://www.itv.com/lorraine",
-      "popularity": 13.4112,
+      "popularity": 11.7954,
       "number_of_seasons": 5,
       "number_of_episodes": 245,
       "first_air_date": "2001-09-03",
@@ -28793,7 +28859,7 @@
         }
       ],
       "homepage": "https://www.paramountplus.com/gb/shows/the-castaways/",
-      "popularity": 6.0118,
+      "popularity": 5.9918,
       "number_of_seasons": 1,
       "number_of_episodes": 5,
       "first_air_date": "2023-12-26",
@@ -29253,7 +29319,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b072wv8z",
-      "popularity": 4.9389,
+      "popularity": 4.5809,
       "number_of_seasons": 8,
       "number_of_episodes": 48,
       "first_air_date": "2016-04-01",
@@ -29482,7 +29548,7 @@
         }
       ],
       "homepage": "https://www.toggo.de/bo-flo--co",
-      "popularity": 8.8354,
+      "popularity": 7.5946,
       "number_of_seasons": 3,
       "number_of_episodes": 156,
       "first_air_date": "2019-11-19",
@@ -30035,7 +30101,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0gmj4tn",
-      "popularity": 4.5716,
+      "popularity": 4.6352,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2023-11-01",
@@ -30371,7 +30437,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 2.4182,
+      "popularity": 2.5599,
       "number_of_seasons": 4,
       "number_of_episodes": 43,
       "first_air_date": "2016-09-06",
@@ -30491,7 +30557,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/cobra",
-      "popularity": 5.2278,
+      "popularity": 6.0448,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2020-01-17",
@@ -30797,7 +30863,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/payback/10a2111",
-      "popularity": 4.4684,
+      "popularity": 4.8773,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2023-10-04",
@@ -31030,7 +31096,7 @@
         }
       ],
       "homepage": "https://www.itv.com/watch/irvine-welshs-crime/10a1858",
-      "popularity": 4.6763,
+      "popularity": 5.9546,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2021-11-18",
@@ -31205,7 +31271,7 @@
         }
       ],
       "homepage": "https://u.co.uk/shows/mrs-sidhu-investigates/watch-online",
-      "popularity": 2.7873,
+      "popularity": 2.5877,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2023-10-04",
@@ -31259,7 +31325,7 @@
         }
       ],
       "homepage": "https://www.itv.com/hub/tenable/2a4724",
-      "popularity": 12.528,
+      "popularity": 12.4065,
       "number_of_seasons": 7,
       "number_of_episodes": 299,
       "first_air_date": "2016-11-14",
@@ -31753,7 +31819,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-inheritance",
-      "popularity": 1.765,
+      "popularity": 1.6193,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2023-09-04",
@@ -31887,7 +31953,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0fvml17",
-      "popularity": 1.7165,
+      "popularity": 1.6969,
       "number_of_seasons": 1,
       "number_of_episodes": 5,
       "first_air_date": "2023-08-29",
@@ -32214,7 +32280,7 @@
         }
       ],
       "homepage": "https://alibi.uktv.co.uk/shows/annika/",
-      "popularity": 6.9819,
+      "popularity": 8.0605,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2021-08-17",
@@ -32774,7 +32840,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/before-we-die",
-      "popularity": 2.3554,
+      "popularity": 2.2849,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2021-05-26",
@@ -33183,7 +33249,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m001mg3k",
-      "popularity": 2.2279,
+      "popularity": 2.228,
       "number_of_seasons": 1,
       "number_of_episodes": 3,
       "first_air_date": "2023-05-31",
@@ -33347,7 +33413,7 @@
         }
       ],
       "homepage": "https://www.kittikatz.com/",
-      "popularity": 3.7363,
+      "popularity": 3.7987,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2023-05-18",
@@ -33605,7 +33671,7 @@
         }
       ],
       "homepage": "https://www.channel4.com/programmes/the-curse",
-      "popularity": 3.437,
+      "popularity": 3.687,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2022-02-06",
@@ -33829,7 +33895,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 0.8078,
+      "popularity": 0.8847,
       "number_of_seasons": 1,
       "number_of_episodes": 20,
       "first_air_date": "2023-04-15",
@@ -34283,7 +34349,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p070b9gh",
-      "popularity": 3.0801,
+      "popularity": 3.5109,
       "number_of_seasons": 3,
       "number_of_episodes": 14,
       "first_air_date": "2019-02-24",
@@ -34814,7 +34880,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/the-catch",
-      "popularity": 3.6259,
+      "popularity": 3.848,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2023-01-25",
@@ -35527,7 +35593,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/title/series/769f9f7a-36ce-4e1c-8046-c456cd2f9327",
-      "popularity": 2.4566,
+      "popularity": 2.3636,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2023-01-01",
@@ -36354,7 +36420,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0bh0ftr",
-      "popularity": 2.4409,
+      "popularity": 3.2518,
       "number_of_seasons": 2,
       "number_of_episodes": 14,
       "first_air_date": "2022-02-06",
@@ -36938,7 +37004,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p09cwbzf",
-      "popularity": 6.7165,
+      "popularity": 6.9035,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2021-05-17",
@@ -37009,7 +37075,7 @@
         }
       ],
       "homepage": "https://gold.uktv.co.uk/shows/murder-they-hope/",
-      "popularity": 3.9442,
+      "popularity": 3.7794,
       "number_of_seasons": 2,
       "number_of_episodes": 6,
       "first_air_date": "2021-05-08",
@@ -37080,7 +37146,7 @@
         }
       ],
       "homepage": "https://www.itv.com/hub/the-larkins/10a0555",
-      "popularity": 6.0336,
+      "popularity": 5.8248,
       "number_of_seasons": 2,
       "number_of_episodes": 13,
       "first_air_date": "2021-10-10",
@@ -37330,7 +37396,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m000d4w4",
-      "popularity": 1.6539,
+      "popularity": 1.8203,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2020-01-17",
@@ -37440,7 +37506,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/cbbc/shows/theodosia",
-      "popularity": 5.7835,
+      "popularity": 5.6384,
       "number_of_seasons": 2,
       "number_of_episodes": 52,
       "first_air_date": "2022-03-10",
@@ -37639,7 +37705,7 @@
         }
       ],
       "homepage": "https://www.amazon.co.uk/dp/B0B6TBS311",
-      "popularity": 1.5304,
+      "popularity": 1.6048,
       "number_of_seasons": 1,
       "number_of_episodes": 6,
       "first_air_date": "2022-09-30",
@@ -38746,7 +38812,7 @@
         }
       ],
       "homepage": "https://www.bigtreecity.co.uk/",
-      "popularity": 3.3975,
+      "popularity": 3.2734,
       "number_of_seasons": 1,
       "number_of_episodes": 15,
       "first_air_date": "2022-08-01",
@@ -39086,7 +39152,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p0c70rlw",
-      "popularity": 2.6073,
+      "popularity": 2.9383,
       "number_of_seasons": 1,
       "number_of_episodes": 7,
       "first_air_date": "2022-06-07",
@@ -39267,7 +39333,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p08d6jb0",
-      "popularity": 3.5801,
+      "popularity": 3.2256,
       "number_of_seasons": 2,
       "number_of_episodes": 11,
       "first_air_date": "2020-06-12",
@@ -39842,7 +39908,7 @@
         }
       ],
       "homepage": "https://www.channel5.com/show/compulsion",
-      "popularity": 3.5255,
+      "popularity": 3.6733,
       "number_of_seasons": 1,
       "number_of_episodes": 4,
       "first_air_date": "2022-04-12",
@@ -40175,7 +40241,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/81037539",
-      "popularity": 2.857,
+      "popularity": 2.7196,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2022-04-01",
@@ -40722,7 +40788,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 2.6644,
+      "popularity": 2.5152,
       "number_of_seasons": 1,
       "number_of_episodes": 3,
       "first_air_date": "2022-03-01",
@@ -41107,7 +41173,7 @@
         }
       ],
       "homepage": "https://warhammertv.com/details/25089?playlist_id=5",
-      "popularity": 1.8139,
+      "popularity": 1.6429,
       "number_of_seasons": 1,
       "number_of_episodes": 3,
       "first_air_date": "2022-02-16",
@@ -41241,7 +41307,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0014j3v",
-      "popularity": 2.3796,
+      "popularity": 2.4735,
       "number_of_seasons": 1,
       "number_of_episodes": 8,
       "first_air_date": "2022-02-14",
@@ -42333,7 +42399,7 @@
         }
       ],
       "homepage": "https://acorn.tv/agatharaisin",
-      "popularity": 11.3367,
+      "popularity": 11.6353,
       "number_of_seasons": 4,
       "number_of_episodes": 25,
       "first_air_date": "2016-06-07",
@@ -42601,7 +42667,7 @@
         }
       ],
       "homepage": "https://acorn.tv/queensofmystery",
-      "popularity": 3.3263,
+      "popularity": 3.7967,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2019-04-08",
@@ -44183,7 +44249,7 @@
         }
       ],
       "homepage": "https://warhammertv.com/details/25383",
-      "popularity": 5.3689,
+      "popularity": 5.0942,
       "number_of_seasons": 1,
       "number_of_episodes": 17,
       "first_air_date": "2021-08-25",
@@ -44410,7 +44476,7 @@
         }
       ],
       "homepage": "http://pjmasks.com",
-      "popularity": 27.0655,
+      "popularity": 26.0629,
       "number_of_seasons": 5,
       "number_of_episodes": 257,
       "first_air_date": "2015-09-18",
@@ -44928,7 +44994,7 @@
         }
       ],
       "homepage": "https://www.sky.com/watch/title/series/b0ed0223-c30b-42e2-ba40-2a55a41be8eb/dodo-b0ed0223-c30b-42e2-ba40-2a55a41be8eb",
-      "popularity": 3.3717,
+      "popularity": 5.3313,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2021-06-14",
@@ -45146,7 +45212,7 @@
         }
       ],
       "homepage": "https://dave.uktv.co.uk/shows/sliced/",
-      "popularity": 2.977,
+      "popularity": 3.803,
       "number_of_seasons": 2,
       "number_of_episodes": 9,
       "first_air_date": "2019-05-15",
@@ -46078,7 +46144,7 @@
       ],
       "type": "Scripted",
       "vote_average": 8.19,
-      "vote_count": 521,
+      "vote_count": 522,
       "origin_country": [
         "GB"
       ],
@@ -46098,7 +46164,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/p00yzlr0",
-      "popularity": 23.1634,
+      "popularity": 24.137,
       "number_of_seasons": 7,
       "number_of_episodes": 36,
       "first_air_date": "2012-06-26",
@@ -46231,7 +46297,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 2.7719,
+      "popularity": 2.4514,
       "number_of_seasons": 1,
       "number_of_episodes": 20,
       "first_air_date": "2021-03-15",
@@ -46413,7 +46479,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/b00vt2q1",
-      "popularity": 10.5286,
+      "popularity": 10.2246,
       "number_of_seasons": 12,
       "number_of_episodes": 65,
       "first_air_date": "2009-05-18",
@@ -46913,7 +46979,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/p06l2nvb",
-      "popularity": 1.69,
+      "popularity": 1.9501,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2017-02-11",
@@ -50661,7 +50727,7 @@
         }
       ],
       "homepage": "http://www.channel4.com/programmes/the-windsors",
-      "popularity": 6.2574,
+      "popularity": 5.4346,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2016-05-06",
@@ -51801,7 +51867,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "http://thedadlab.com",
-      "popularity": 0.311,
+      "popularity": 0.34,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2020-01-17",
@@ -52861,7 +52927,7 @@
         }
       ],
       "homepage": "https://www.bbc.co.uk/programmes/m0009tgy",
-      "popularity": 10.1292,
+      "popularity": 10.0588,
       "number_of_seasons": 2,
       "number_of_episodes": 105,
       "first_air_date": "2014-06-09",
@@ -53905,7 +53971,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "https://www.rickyzoom.fr/",
-      "popularity": 7.0462,
+      "popularity": 7.3413,
       "number_of_seasons": 2,
       "number_of_episodes": 104,
       "first_air_date": "2019-09-02",
@@ -53993,7 +54059,7 @@
         }
       ],
       "homepage": "https://www.cbeebies.com/shows/go-jetters/",
-      "popularity": 14.1626,
+      "popularity": 13.3103,
       "number_of_seasons": 3,
       "number_of_episodes": 132,
       "first_air_date": "2015-10-26",
@@ -54093,7 +54159,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B00RSGH58Y",
-      "popularity": 7.093,
+      "popularity": 6.8482,
       "number_of_seasons": 5,
       "number_of_episodes": 66,
       "first_air_date": "2016-09-01",
@@ -55878,7 +55944,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 9.4592,
+      "popularity": 10.0762,
       "number_of_seasons": 1,
       "number_of_episodes": 52,
       "first_air_date": "2019-03-18",
@@ -55997,7 +56063,7 @@
         }
       ],
       "homepage": "https://www.netflix.com/title/80147920",
-      "popularity": 4.6807,
+      "popularity": 4.9235,
       "number_of_seasons": 2,
       "number_of_episodes": 40,
       "first_air_date": "2018-10-25",
@@ -56221,7 +56287,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 6.185,
+      "popularity": 5.4175,
       "number_of_seasons": 2,
       "number_of_episodes": 12,
       "first_air_date": "2017-10-09",
@@ -61147,7 +61213,7 @@
         }
       ],
       "homepage": "http://www.pbskids.org/catinthehat/",
-      "popularity": 20.9406,
+      "popularity": 20.0613,
       "number_of_seasons": 3,
       "number_of_episodes": 160,
       "first_air_date": "2010-09-06",
@@ -64353,7 +64419,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 6.81,
+      "popularity": 9.6493,
       "number_of_seasons": 6,
       "number_of_episodes": 200,
       "first_air_date": "2015-02-23",
@@ -64496,7 +64562,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/cbbc/shows/danger-mouse",
-      "popularity": 13.6614,
+      "popularity": 12.1827,
       "number_of_seasons": 2,
       "number_of_episodes": 100,
       "first_air_date": "2015-09-28",
@@ -65714,7 +65780,7 @@
         }
       ],
       "homepage": "https://www.amazon.com/dp/B06W5H33JH",
-      "popularity": 2.994,
+      "popularity": 4.1108,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2017-03-17",
@@ -68051,7 +68117,7 @@
         }
       ],
       "homepage": "http://www.dealornodeal.co.uk/",
-      "popularity": 35.5788,
+      "popularity": 31.2164,
       "number_of_seasons": 11,
       "number_of_episodes": 1328,
       "first_air_date": "2005-10-31",
@@ -70015,7 +70081,7 @@
         }
       ],
       "homepage": "http://counterfeitcat.com/",
-      "popularity": 9.7734,
+      "popularity": 8.9828,
       "number_of_seasons": 1,
       "number_of_episodes": 52,
       "first_air_date": "2016-05-26",
@@ -71699,7 +71765,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 4.1612,
+      "popularity": 4.6563,
       "number_of_seasons": 5,
       "number_of_episodes": 72,
       "first_air_date": "2012-03-05",
@@ -71980,7 +72046,7 @@
         }
       ],
       "homepage": "http://disneyjunior.com/the-hive",
-      "popularity": 1.9812,
+      "popularity": 1.8876,
       "number_of_seasons": 2,
       "number_of_episodes": 156,
       "first_air_date": "2010-09-11",
@@ -73359,7 +73425,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.3137,
+      "popularity": 3.6644,
       "number_of_seasons": 1,
       "number_of_episodes": 46,
       "first_air_date": "2015-11-02",
@@ -78307,7 +78373,7 @@
         }
       ],
       "homepage": "http://yesterday.uktv.co.uk/shows/ancient-black-ops/",
-      "popularity": 1.158,
+      "popularity": 1.1395,
       "number_of_seasons": 1,
       "number_of_episodes": 10,
       "first_air_date": "2014-09-17",
@@ -83203,7 +83269,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 2.6377,
+      "popularity": 3.3684,
       "number_of_seasons": 3,
       "number_of_episodes": 128,
       "first_air_date": "2011-08-27",
@@ -83353,7 +83419,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b00mr0kc",
-      "popularity": 5.8426,
+      "popularity": 5.6719,
       "number_of_seasons": 2,
       "number_of_episodes": 87,
       "first_air_date": "2009-09-07",
@@ -84412,7 +84478,7 @@
       "original_language": "en",
       "networks": [],
       "homepage": "",
-      "popularity": 0.0767,
+      "popularity": 0.0953,
       "number_of_seasons": 1,
       "number_of_episodes": 1,
       "first_air_date": "2013-03-18",
@@ -85385,7 +85451,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/programmes/b006s5v8",
-      "popularity": 4.4141,
+      "popularity": 4.0321,
       "number_of_seasons": 7,
       "number_of_episodes": 153,
       "first_air_date": "2007-01-15",
@@ -88085,7 +88151,7 @@
         }
       ],
       "homepage": "https://rastamouse.com",
-      "popularity": 3.5902,
+      "popularity": 3.7093,
       "number_of_seasons": 3,
       "number_of_episodes": 78,
       "first_air_date": "2011-01-31",
@@ -100805,7 +100871,7 @@
         }
       ],
       "homepage": "http://www.bbc.co.uk/cbeebies/mistermaker/",
-      "popularity": 1.7569,
+      "popularity": 1.6057,
       "number_of_seasons": 4,
       "number_of_episodes": 80,
       "first_air_date": "2007-09-17",
@@ -109048,7 +109114,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.8891,
+      "popularity": 3.7924,
       "number_of_seasons": 16,
       "number_of_episodes": 43,
       "first_air_date": "2002-09-24",
@@ -112120,7 +112186,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.1441,
+      "popularity": 3.0761,
       "number_of_seasons": 3,
       "number_of_episodes": 18,
       "first_air_date": "2003-03-23",
@@ -112666,7 +112732,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 3.1065,
+      "popularity": 3.437,
       "number_of_seasons": 3,
       "number_of_episodes": 40,
       "first_air_date": "2002-04-26",
@@ -115772,7 +115838,7 @@
         }
       ],
       "homepage": "",
-      "popularity": 6.7723,
+      "popularity": 7.0356,
       "number_of_seasons": 1,
       "number_of_episodes": 104,
       "first_air_date": "2003-04-14",
